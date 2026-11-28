@@ -1,12 +1,86 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-11-28T10:59:13.130250+00:00",
+  "generated_at": "2026-11-28T18:45:54.389458+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "",
+      "doi": "10.1002/ctm2.70906",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-11-28T18:45:54.249680+00:00",
+      "journal": "Clinical and Translational Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43106075",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 35,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Homologous recombination deficiency extends beyond BRCA mutations in Korean high-grade serous carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106075/"
+    },
+    {
+      "abstract": "Embryonic heart formation depends on tightly coordinated signalling cascades and gene-regulatory circuits. NcRNAs were once dismissed as non-functional 'junk DNA', and they are now viewed as core organisers of regulatory circuits and include small non-coding RNA (sncRNA), linear long non-coding RNA (linear lncRNA), and circular RNA (circRNA). Drawing on recent evidence, this review examines how distinct ncRNA classes act at successive stages of cardiogenesis, including progenitor differentiation, ventricular morphogenesis and valve formation. We highlight representative molecular cases and the mechanisms involved-post-transcriptional control, epigenetic remodelling and ceRNA crosstalk-while separating experimentally confirmed ceRNA relationships from computationally predicted ones. We then survey the experimental approaches used to test whether ncRNAs are required for development, covering germline knockout, somatic cell-specific silencing, overexpression, and CRISPR-based epigenetic editing. Several obstacles persist: functional annotation of uncharacterised ncRNAs, interpretation of evolutionary conservation and construction of systematic networks. New technologies, such as single-cell sequencing, offer the potential to shed light on the mechanisms behind ncRNA-mediated cell proliferation and differentiation. Finally, we consider the main obstacles to clinical translation of ncRNA therapeutics for congenital heart disease, including cell-type specificity, RNA stability, delivery efficiency, off-target activity and species differences. These insights may speed the conversion of preclinical findings into therapies for congenital heart disease and related disorders.",
+      "doi": "10.1002/ctm2.70909",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-11-28T18:45:54.249071+00:00",
+      "journal": "Clinical and Translational Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43106080",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 59,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Non-coding RNAs in cardiac development: Molecular mechanisms and signalling pathway interactions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106080/"
+    },
+    {
+      "abstract": "This multicenter retrospective study evaluated the efficacy and recurrence patterns of neoadjuvant chemoimmunotherapy (NCIT) versus chemotherapy (NCT) in 553 patients with resectable non-small-cell lung cancer (NSCLC). Kaplan-Meier methods estimated overall survival (OS), recurrence-free survival (RFS), and post-recurrence survival (PRS), while competing risk analysis evaluated locoregional recurrence (LRR) and distant metastasis (DM). Following propensity score matching (PSM), 276 and 169 patients were included in the NCIT, and NCT groups, respectively. Compared with NCT, NCIT was associated with a higher pathological complete response (pCR) rate (33.0% vs. 8.9%, p < 0.001), as well as better OS (hazard ratio [HR] = 0.53, 95% confidence interval [CI]: 0.32-0.87, p = 0.011) and RFS (HR = 0.50, 95% CI: 0.37-0.68, p < 0.001). Additionally, the NCIT cohort had lower rates of overall recurrence (25.7% vs. 49.1%, p < 0.001) and DM (14.1% vs. 31.4%, p < 0.001), with comparable LRR rates. Multivariable analysis identified NCT, non-pCR status, positive ypN stage, and pleural invasion as independent risk factors for recurrence. After recurrence, survival outcomes were poor and comparable between regimens. A higher comorbidity burden and DM were independently associated with increased post-recurrence mortality. The association of NCIT with better RFS was consistent regardless of postoperative adjuvant therapy. In summary, NCIT is associated with a lower recurrence risk in resectable NSCLC, primarily reflecting a lower incidence of DM, which may be associated with the observed long-term survival advantage. Given the poor survival after recurrence, optimizing risk-adapted postoperative surveillance for high-risk populations warrants future prospective evaluation.",
+      "doi": "10.1002/ijc.70839",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-11-28T18:45:54.248971+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-28",
+      "pmid": "43106052",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Recurrence Patterns and Survival After Neoadjuvant Chemoimmunotherapy and Chemotherapy in Resectable Non-Small-Cell Lung Cancer: A Multicenter Real-World Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106052/"
+    },
     {
       "abstract": "Gastrointestinal neuroectodermal tumor (GNET) is an ultra-rare, aggressive sarcoma defined by EWSR1 fusions and characterized by poor responsiveness to conventional chemotherapy. Optimal systemic therapy in the metastatic setting remains undefined. This study aimed to evaluate the clinical outcomes of patients with metastatic GNET treated with various systemic therapies, including gemcitabine/docetaxel (GD). We identified five patients from two tertiary sarcoma centers who received GD as part of their treatment, including four patients with small bowel GNET and one GNET of the parapharyngeal space. Four of the five patients initially presented with localized disease and underwent surgical resection prior to presenting with metastatic disease. GD was administered in the first-line metastatic setting in four patients and as second-line therapy in one patient. GD conferred an objective response rate (ORR) of 20% (n = 1/5) and a disease control rate (DCR), defined as partial response or stable disease lasting at least 3 months, of 60% (n = 3/5). Median progression-free survival (PFS) on GD was 4.13 months (95% CI 2.7 months-not reached). Other agents, including multi-target tyrosine kinase inhibitors, checkpoint inhibitors, and PARP inhibitors, showed minimal activity. Median overall survival from the initiation of GD was 63.40 months (95% CI 7.57 months-not reached). In this small retrospective case series, GD demonstrated disease control in a subset of patients with metastatic GNET, with prolonged activity seen in the responding patient. Given the limited sample size and absence of a comparative treatment group, these findings should be considered hypothesis-generating and warrant further evaluation in larger cohorts.",
       "doi": "10.1002/cam4.72454",
@@ -2215,7 +2289,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099151/"
     },
     {
-      "abstract": "",
+      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has transformed the treatment of B-cell malignancies; however, its broader implementation remains challenged by centralized, leukapheresis-dependent manufacturing, prolonged production timelines, high costs, and access constraints. As CAR-T therapies expand toward earlier lines of treatment and additional indications, there is a growing need for simplified and decentralized manufacturing platforms that can reduce critical time to treatment and broaden patient access. We developed and evaluated a leukapheresis-free, CAR-T cell manufacturing platform based on gas-permeable rapid expansion (G-Rex) bioreactors. CD19 CAR-T cells were generated directly from small volumes of peripheral blood mononuclear cells (PBMCs) without upfront CD3+ T-cell selection. Activation, transduction, and expansion workflows were optimized, followed by GMP validation of the selected protocol using PBMCs from healthy donors and patients with diffuse large B-cell lymphoma. CAR-T products were evaluated for their in vitro characteristics and in vivo antitumor activity in an NSG xenograft CD19+ lymphoma model. The optimized Transduction-in-G-Rex workflow enabled robust (~130-fold) and reproducible generation of clinical-scale CD19 CAR-T cells within approximately 1 week using small blood volumes as starting material, thus eliminating the need for leukapheresis and high volumes of viral vector. GMP-manufactured CAR-T products demonstrated consistently high CAR expression with low vector copy number and a favorable immunophenotype enriched in naïve and memory subsets. Functionally, CAR-T cells exhibited strong proliferative capacity on restimulation, potent and antigen-specific cytokine secretion, and cytotoxicity against CD19+ targets. In vivo, CAR-T cell administration mediated sustained control of tumor burden in a CD19+ lymphoma xenograft model, accompanied by expansion of circulating human CD3+ T cells and long-term survival of 80% of treated animals. We describe a simplified and GMP-compliant CAR-T cell manufacturing platform that supports decentralized, point-of-care production of potent CD19 CAR-T cells from small blood volumes, without leukapheresis or upfront CD3+ T-cell selection. By addressing key drivers of cost, complexity, and manufacturing delays, this approach has the potential to shorten time to treatment, improve accessibility, and facilitate broader implementation of CAR-T therapy across diverse clinical settings.",
       "doi": "10.1136/jitc-2026-016195",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706653+00:00",
@@ -2224,7 +2298,7 @@
       "online_date": "2026-11-26",
       "pmid": "43098692",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
+      "priority_score": 66,
       "publication_types": [
         "Journal Article"
       ],
@@ -2239,7 +2313,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098692/"
     },
     {
-      "abstract": "",
+      "abstract": "Immune-cold tumor microenvironments limit the efficacy of programmed cell death protein 1 (PD-1) blockade in esophageal squamous cell carcinoma (ESCC), yet the tumor-intrinsic mechanisms that restrict cytotoxic lymphocyte infiltration remain incompletely understood. We integrated single-cell transcriptomics, spatial transcriptomics, bulk transcriptomics, and proteomics to identify candidate tumor-intrinsic factors associated with immune-active tumor microenvironments and response to anti-PD-1-based therapy in ESCC. In vitro and in vivo functional and mechanistic studies, together with analyses of ESCC clinical specimens, were performed to define the immunoregulatory function of phosphogluconate dehydrogenase (PGD), characterize the upstream regulation of PGD expression, and evaluate the therapeutic relevance of PGD. We identified PGD, a pentose phosphate pathway enzyme that is recurrently downregulated in ESCC, as a previously unrecognized tumor-intrinsic regulator of antitumor immunity. Mechanistically, PGD acted independently of its enzymatic activity to facilitate tripartite motif-containing protein 32-mediated lysine 63-linked ubiquitination of stimulator of interferon genes (STING), thereby sustaining STING activation and downstream type I interferon signaling. PGD loss promoted an immune-cold tumor microenvironment characterized by reduced CD8+ T cell and natural killer cell infiltration, and diminished responsiveness to PD-1 blockade. We further identified TP53 mutation-induced transforming growth factor-β (TGF-β)–SMAD family member 2 signaling as an upstream mechanism that repressed PGD transcription. In preclinical models, TGF-β pathway inhibition restored PGD expression, increased cytotoxic lymphocyte infiltration, and sensitized PGD-low tumors to PD-1 blockade. Our findings uncover a previously unrecognized non-enzymatic immunoregulatory function of PGD, support PGD-low ESCC as an immune-cold tumor context associated with diminished responsiveness to anti-PD-1-based therapy, and provide a mechanistic rationale for combining TGF-β pathway inhibition with PD-1 blockade in this setting.",
       "doi": "10.1136/jitc-2026-016387",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706650+00:00",
@@ -2248,13 +2322,14 @@
       "online_date": "2026-11-26",
       "pmid": "43098694",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
+      "priority_score": 82,
       "publication_types": [
         "Journal Article"
       ],
       "requires_oncology_context": false,
       "research_types": [
-        "other"
+        "single_cell",
+        "mechanism"
       ],
       "source": "pubmed",
       "specialty": "oncology",
@@ -2263,7 +2338,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098694/"
     },
     {
-      "abstract": "",
+      "abstract": "Immunocytokines are antibody–cytokine fusion proteins designed to trigger immune responses at tumor sites. SAR445710 (KD033) is a novel fusion molecule engineered for intravenous administration; it is a combination of a fully human, high-affinity antihuman programmed cell death ligand 1 (PD-L1) immunoglobulin G1 antibody and the sushi domain of the human interleukin (IL)-15/IL-15 receptor alpha complex. This design aims to selectively deliver IL-15 to PD-L1-expressing cells within the tumor microenvironment and subsequently enhance IL-15-driven immune activation. This first-in-human Phase 1 dose-escalation study (NCT04242147) assessed the safety, tolerability, preliminary antitumor activity, and pharmacokinetics (PK) of SAR445710 in patients with advanced solid tumors. A total of 45 patients were enrolled, and SAR445710 was administered to 44 patients using two dosing schedules: once every 2 weeks (Q2W, n=27) and once a week (QW, n=17). The study evaluated safety, tolerability, maximum tolerated dose (MTD), efficacy, PK, and immunogenicity of SAR445710. Exploratory endpoints assessed the association between the antitumor activity of SAR445710 and biomarkers, including changes in immune-cell populations in peripheral blood and tumors. SAR445710 was administered at doses of 3–400 µg/kg acorss Q2W and QW schedules in patients with colorectal cancer (n=3), non-small cell lung cancer (n=3), and other solid tumors. The MTD was established at 200 µg/kg. SAR445710 exhibited a manageable safety profile, with no life-threatening or fatal treatment-related adverse events. In Q2W, dose-limiting toxicities (DLTs) were observed at ≥200 µg/kg: pneumonitis (n=1), cytokine release syndrome (n=2). No DLTs were observed in the QW cohort. None of the patients had a complete or partial response. SAR445710 showed target-mediated drug disposition and transient induction of interferon-gamma, IL-6, IL-10, and tumor necrosis factor-alpha shortly after infusion. Tumor biopsies revealed increased CD8+ T-cell infiltration along with the upregulation of programmed cell death protein 1, PD-L1, T-cell immunoreceptor with immunoglobulin, immunoreceptor tyrosine-based inhibitory motif domains, and indoleamine 2,3-dioxygenase 1, suggesting immune activation within the tumor microenvironment and increased expression of checkpoint and exhaustion-linked markers on CD8+ T cells. SAR445710 was tolerable at 200 µg/kg, and it demonstrated manageable toxicity without any life-threatening treatment-related adverse events. While no objective response was observed, pharmacodynamic activation was consistent with the proposed mechanism of action.",
       "doi": "10.1136/jitc-2026-016686",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706647+00:00",
@@ -2272,13 +2347,13 @@
       "online_date": "2026-11-26",
       "pmid": "43098695",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
+      "priority_score": 74,
       "publication_types": [
         "Journal Article"
       ],
       "requires_oncology_context": false,
       "research_types": [
-        "other"
+        "mechanism"
       ],
       "source": "pubmed",
       "specialty": "oncology",
@@ -2287,7 +2362,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098695/"
     },
     {
-      "abstract": "",
+      "abstract": "Despite the transformative impact in oncology, immunotherapy is limited by variable clinical responses and an incomplete comprehension of dynamic immune reactions, highlighting the need for non-invasive imaging tools to monitor therapeutic efficacy. Continuous monitoring of the dynamic changes in the immune response could result in an improved understanding of the disease state and selection of the treatment modality. CD69 is an early activation marker expressed on different immune cell types and is therefore an interesting target to visualize immune activation. In this study, we have developed a novel nanobody-based immunotracer targeting CD69 to non-invasively visualize immune activation dynamics. Nanobodies against human CD69 were generated after camelid immunizations, followed by biopanning and ELISA screenings. This resulted in one lead compound, of which in vitro characteristics (binding, specificity, stability) were assessed. Further, biodistributions of the technetium-99m or gallium-68 radiolabeled anti-hCD69 nanobody were evaluated on single-photon emission CT (SPECT) or positron emission tomography (PET) imaging, either in dextran sulfate sodium-induced colitis, imiquimod-induced psoriasiform skin inflammation in hCD69 knock-in mice, or in tumor-bearing immunodeficient mice. Finally, using human CAR-T cells targeting HER2+ tumors in mice, the predictive or therapy follow-up potential of the gallium-68 labeled nanobody was evaluated. The nanobody-based immunotracer exhibited high affinity and high specificity binding to human CD69 recombinant protein and to hCD69+ cells, and activated immune cells. The SPECT and PET tracer formats of the nanobody were able to visualize hCD69 expression in vivo in both immune-mediated inflammatory and tumor models and allowed the prediction and follow-up of a CAR-T cell response. This study describes the development of the first nanobody-based human CD69-targeting immunotracer, allowing the follow-up of inflammatory and immunotherapy responses via non-invasive imaging of activated immune cells.",
       "doi": "10.1136/jitc-2026-016325",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706644+00:00",
@@ -2296,13 +2371,13 @@
       "online_date": "2026-11-26",
       "pmid": "43098696",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
+      "priority_score": 74,
       "publication_types": [
         "Journal Article"
       ],
       "requires_oncology_context": false,
       "research_types": [
-        "other"
+        "mechanism"
       ],
       "source": "pubmed",
       "specialty": "oncology",
@@ -2311,7 +2386,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098696/"
     },
     {
-      "abstract": "",
+      "abstract": "Diffuse large B-cell lymphoma (DLBCL) exhibits profound phenotypic and molecular heterogeneity, yet the metabolic cues shaping its progression and immune microenvironment remain incompletely defined. Tumor-derived lactate participates in multiple cellular processes and can be secreted into the tumor microenvironment, where it influences both tumor cells and immune cell function. However, the specific mechanism by which lactate functions in DLBCL remains largely unknown. In vitro and in vivo experiments were conducted to evaluate the effects of lactate on lymphoma progression and the immune microenvironment. Mechanistically, quantitative proteomics and RNA sequencing (RNA-seq) were used to identify lactylated proteins, which were further validated by Western blot and RT-qPCR. RNA-seq and acetylated RNA immunoprecipitation sequencing were performed to analyze dysregulated RNAs in DLBCL. Finally, a polyethyleneimine/PC7A nanoparticle system targeting N-acetyltransferase 10 (NAT10) or lactate dehydrogenase A (LDHA) was developed for therapeutic intervention. We identified tumor-derived lactate as a key metabolic driver that accelerates lymphoma progression and dampens antitumor immunity. Elevated lactate levels suppressed CD8+ T-cell infiltration and function, and mechanistic analyses revealed that lactate promotes NAT10 lactylation and increases NAT10 protein abundance. Increased NAT10 enhanced ac4C modification of LDHA mRNA, thereby increasing its stability and LDHA expression. This lactate-NAT10-LDHA axis formed a self-reinforcing metabolic circuit that further amplified lactate production. Disruption of this loop using an LDHA inhibitor markedly reduced lactate accumulation in the tumor microenvironment and restored tumor-specific CD8+ T-cell responses in vivo. Notably, pharmacologic (GSK2837808A) or nanoparticle-mediated LDHA inhibition synergized with PD-1 blockade to enhance antitumor immunity and suppress DLBCL progression. Our findings uncover lactate-driven NAT10 regulation as a critical epitranscriptomic mechanism underpinning metabolic reinforcement and immune suppression in DLBCL, highlighting lactate metabolism as an attractive target to improve immunotherapy efficacy.",
       "doi": "10.1136/jitc-2026-016285",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706641+00:00",
@@ -2320,13 +2395,13 @@
       "online_date": "2026-11-26",
       "pmid": "43098698",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
+      "priority_score": 74,
       "publication_types": [
         "Journal Article"
       ],
       "requires_oncology_context": false,
       "research_types": [
-        "other"
+        "mechanism"
       ],
       "source": "pubmed",
       "specialty": "oncology",
@@ -2504,7 +2579,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43099150/"
     },
     {
-      "abstract": "",
+      "abstract": "Immune checkpoint blockade targeting programmed cell death ligand-1 (PD-L1) is an effective cancer therapy, although responses vary widely. Macrophage recruitment within the tumor microenvironment is associated with both therapeutic response and resistance to immunotherapy. Current quantification methods of tumor-associated macrophages rely on invasive tissue biopsies. MRI using fluorine-19 (19F) nanoemulsions enables systemic labeling and non-invasive tracking of macrophages in vivo and may provide a quantitative imaging biomarker for monitoring immune responses to therapy. Thirteen C57BL/6 mice were injected with 5×105 MC38 (PD-L1+colon cancer) cells into the mammary fat pad 7 days prior to baseline imaging (D0). A 19F nanoemulsion was administered at D-2. Longitudinal MRI was performed on a 7T system at days 0 (baseline), 3, 5, 7, and 9 to measure tumor volume and 19F signal. Following baseline imaging, 10 mice started anti-PD-L1 immunotherapy and 3 received an IgG isotype control. At study endpoint, tumors were harvested for histological analyses to assess macrophage infiltration and polarization, and MRI 19F signal was correlated to macrophage infiltrates. A 50% response rate to anti-PD-L1 therapy was observed. Responding tumors exhibited significantly reduced growth by day 3 (p=0.008) and complete regression by day 9 (p=0.008). In contrast, non-responders showed progressive tumor enlargement with sustained 19F signal within the tumor periphery. Normalized 19F signal differed significantly between responders and non-responders at day 7 (p=0.05) and day 9 (p=0.03). Quantitative analyses showed that responding tumors exhibited an approximately 60% reduction in macrophage-associated 19F signal over the treatment period, whereas non-responding and untreated tumors showed progressive increases of up to ~60% and ~30%, respectively. Histological analysis supported these findings, showing increased CD80-positive cell (M1-like macrophage) infiltration and reduced CD163-positive cell (M2-like macrophage) presence in responding tumors. Similarly, PD-L1 expression decreased in responders compared with non-responders and controls. Macrophage-associated 19F signal correlated significantly with CD68-positive cells (general macrophage) across treatment types at endpoint (Spearman p=0.0027; Kendall τ p=0.0067). 19F MRI enables non-invasive, longitudinal quantification of macrophage dynamics during immune checkpoint blockade and may serve as a promising imaging biomarker for monitoring immunotherapy response in vivo.",
       "doi": "10.1136/jitc-2026-015417",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706549+00:00",
@@ -2513,7 +2588,7 @@
       "online_date": "2026-11-26",
       "pmid": "43098693",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
+      "priority_score": 74,
       "publication_types": [
         "Journal Article"
       ],
@@ -2528,7 +2603,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098693/"
     },
     {
-      "abstract": "",
+      "abstract": "While the mismatch repair-deficient (dMMR)/microsatellite instability-high (MSI-H) subset of colorectal cancer (CRC) is a promising candidate for immune checkpoint inhibitor therapy, the majority of CRC cases are microsatellite stable (MSS). Therefore, elucidating the molecular mechanisms regulating the MMR pathway is critical for converting MSS into more immunoresponsive MSI tumors. A double knockout CT26 cell line deficient in the transcriptional enhanced associate (TEA) domain (TEAD) family of transcription factors 1/4 was generated to evaluate the impact of Tead1/4 deficiency on DNA damage accumulation, DNA repair gene expression, and microsatellite stability. In multiple subcutaneous and orthotopic murine tumor models, the TEAD1 inhibitor VT103 was administered to assess its effects on tumor microsatellite status, immune cell infiltration, and anti-PD-1 therapeutic response. TEAD1/4, in conjunction with their coactivator VGLL1, primarily drives transcription of a broad set of DNA repair genes, including three core MMR genes (Msh2, Msh6, and Pms2). TEAD directly regulates the histone methyltransferase SETD1A, whose H3K4me3 modification is essential for maintaining the expression of these DNA repair genes. Tead1/4 deficiency induces MSI and activates the cyclic GMP‑AMP synthase-stimulator of interferon genes (cGAS-STING) innate immune pathway. Clinically, low TEAD1/4 expression correlates with MSI status, high immune cell infiltration, and improved prognosis following anti-PD-1 therapy. Pharmacological TEAD inhibition increases immune infiltration, thereby enhancing anti-PD-1 therapy efficacy in murine colorectal and pancreatic ductal adenocarcinoma models. These findings not only uncover a previously unknown role for TEADs in modulating DNA repair networks but also offer a druggable target for treatment of MSS tumors.",
       "doi": "10.1136/jitc-2026-014877",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-27T11:32:27.706546+00:00",
@@ -2537,7 +2612,7 @@
       "online_date": "2026-11-26",
       "pmid": "43098697",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
+      "priority_score": 74,
       "publication_types": [
         "Journal Article"
       ],
@@ -3882,7 +3957,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43085180/"
     },
     {
-      "abstract": "",
+      "abstract": "Immune checkpoint inhibitors (ICIs) are the standard of care for metastatic melanoma, yet durable responses are achieved only in a subset of patients, and immune-related adverse events (irAEs) are common. Reliable biomarkers for predicting treatment response and toxicity are limited. The gut microbiome has emerged as a promising modulator of response and as a potential therapeutic target. Here, we sought to determine if the pretreatment gut microbiome predicts ICI response or irAE status in the setting of metastatic melanoma, and whether longitudinal sampling captures microbial trends associated with outcomes not evident at baseline. We conducted a prospective, longitudinal study of patients with metastatic melanoma treated with ICIs at The Ohio State University Comprehensive Cancer Center Skin Cancer Clinic (ClinicalTrails.gov: NCT05102773). Stool samples were collected at baseline and throughout the course of treatment, including at the time of irAE onset. Treatment response was assessed at 12 weeks using Response Evaluation Criteria in Solid Tumors version 1, and irAEs were graded per Common Terminology Criteria for Adverse Events version 5.0. Metagenomic whole-genome shotgun sequencing was performed, with taxonomic profiling using MetaPhlAn 4. Associations between taxa and outcomes were evaluated at baseline and longitudinally, and predictive performance was assessed and validated. The baseline gut microbiome differed between responders and non-responders, as well as between those who experienced an irAE and those who did not, with several taxa significantly associated with both outcomes, including many Lachnospiraceae taxa. Longitudinal analyses revealed further significant taxa and identified two Phocaeicola species differentially associated with non-response and irAE occurrence. Predictive models incorporating the microbiome outperformed models with clinical information, as well as those with blood-based gene expression, for both response and irAE status. The most important taxon for predicting both outcomes, Longicatena caecimuris, was enriched in responders but depleted among participants who experienced an irAE. Our results suggest the gut microbiome can be a dual-purpose biomarker for ICI efficacy and toxicity in melanoma, superior to standard clinical or blood-based metrics. The identification of taxa like L. caecimuris, associated with both favorable response and safety, suggests a pathway to improve therapeutic indices through precision microbiome monitoring or modulation, validating the utility of longitudinal sampling. NCT05102773.",
       "doi": "10.1136/jitc-2026-015057",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-11-26T11:03:37.716990+00:00",
@@ -3891,12 +3966,13 @@
       "online_date": "2026-11-25",
       "pmid": "43085829",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
+      "priority_score": 82,
       "publication_types": [
         "Journal Article"
       ],
       "requires_oncology_context": false,
       "research_types": [
+        "machine_learning",
         "mechanism"
       ],
       "source": "pubmed",
@@ -3929,79 +4005,6 @@
       "tier": "oncology",
       "title": "ARID1A loss as a molecular vulnerability framework linking stemness, replication stress, DNA repair dependence, and rational therapeutic combinations in ovarian cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43094078/"
-    },
-    {
-      "abstract": "Glioblastoma invasion is shaped by tumor-intrinsic programs and interactions with surrounding myeloid cells. In this issue of Cancer Cell, Pallarés Moratalla et al. uncover a lipid signaling circuit between glioblastoma cells and tumor-associated microglia/macrophages that promotes invasion and reveals a potential therapeutic target.",
-      "doi": "10.1016/j.ccell.2026.11.003",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T11:03:37.716974+00:00",
-      "journal": "Cancer Cell",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43085343",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "The myeloid-tumor lipid conversation behind glioblastoma invasion.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085343/"
-    },
-    {
-      "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy has transformed the treatment landscape for hematologic malignancies and is under active clinical investigation in solid tumors that are refractory to standard therapies. However, clinical translation in solid tumors remains constrained by intratumoral antigen heterogeneity, limited trafficking and persistence, an immunosuppressive tumor microenvironment, and the potential for on-target/off-tumor toxicity and systemic immune-related adverse events. The 2026 American Society of Clinical Oncology (ASCO) Annual Meeting reported multiple early-phase clinical updates involving autologous and allogeneic CAR-T products for solid tumors. In this focused correspondence, we summarize 12 ASCO 2026 clinical studies reporting extractable efficacy and/or safety outcomes for CAR-T therapy in solid tumors. The included studies encompassed glioblastoma (GBM), hepatocellular carcinoma (HCC), gastrointestinal cancers, small-cell lung cancer (SCLC), large-cell neuroendocrine carcinoma (LCNEC), non-small-cell lung cancer (NSCLC), and colorectal peritoneal metastases. The reported strategies included dual-antigen targeting, armored CAR constructs, logic-gated receptors, regional delivery, induced pluripotent stem cell-derived allogeneic products, and mRNA-electroporated autologous CAR-T cells. Across these small, non-randomized early-phase studies, preliminary antitumor activity was observed in selected tumor types and biomarker-defined populations. However, substantial heterogeneity in patient populations, CAR designs, routes of administration, response criteria, follow-up duration, and evaluable populations precludes direct cross-trial efficacy comparisons. Larger prospective studies with longer follow-up, standardized biomarker strategies, and comparative trial designs are needed to define the clinical role of CAR-T therapy in solid tumors.",
-      "doi": "10.1186/s13045-026-01874-8",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T11:03:37.716970+00:00",
-      "journal": "Journal of Hematology & Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43087045",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 67,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial",
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Emerging advances in CAR-T therapy for solid tumors: latest clinical trial updates from the 2026 ASCO Annual Meeting.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43087045/"
-    },
-    {
-      "abstract": "Triple-negative breast cancer (TNBC) is an aggressive malignancy with limited therapies and frequent resistance. Sacituzumab govitecan (SG), a TROP-2-directed antibody-drug conjugate, improves survival in metastatic TNBC, yet determinants of response remain poorly defined. Using a biobank of patient-derived organoids (PDOs), we show that SG sensitivity in PDOs predicts patient outcomes. Multi-omics profiling of SG-resistant PDOs identifies a transcriptionally plastic epithelial subpopulation enriched for PI3K-AKT signaling and pro-survival programs, which persists after treatment and drives resistance. In preclinical models, pharmacological inhibition of PI3K with alpelisib resensitizes resistant tumors to SG, restoring treatment efficacy and prolonging survival. Our findings identify PI3K-AKT signaling as a mechanism of SG resistance in TNBC and provide a rationale for PI3K-targeted combination therapy to improve SG efficacy.",
-      "doi": "10.1016/j.xcrm.2026.103187",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T11:03:37.716949+00:00",
-      "journal": "Cell Reports Medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43085346",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 69,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Patient-derived organoids identify PI3K-AKT signaling as a therapeutic target in sacituzumab govitecan-resistant triple-negative breast cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43085346/"
     },
     {
       "abstract": "Electrolyte deficiencies and their treatment are ubiquitous in patients admitted to the intensive care unit (ICU). We sought to conduct a narrative review of hypocalcemia, hypomagnesemia, hypophosphatemia, and hypokalemia in critical care. We searched Ovid MEDLINE®, Embase®, Cochrane CENTRAL, and reference lists for information relevant to the physiology, epidemiology, and treatment of electrolyte deficiencies in adults with critical illness. We also looked for information about financial costs and environmental impact of treatment. Electrolyte deficiencies are common in patients admitted to the ICU, with prevalences of 55-88% for hypocalcemia, 27-66% for hypomagnesemia, 15-53% for hypophosphatemia, and 17-50% for hypokalemia. Neuromuscular and cardiovascular symptoms are common to all four deficiencies, and the benefits and harms of routine or protocolized treatment are uncertain. Calcium replacement is potentially fraught, with possible harm in cardiac arrest data, lack of any randomized controlled trials (RCTs) investigating replacement, and difficulties diagnosing deficiency outside of ionized calcium measurement. Prophylactic magnesium administration may prevent postoperative atrial fibrillation in patients undergoing cardiac surgery, but whether protocolized replacement reduces atrial fibrillation or mortality in patients with critical illness without cardiac problems is uncertain. Phosphate replacement may be relevant to ventilator weaning and ICU-acquired weakness, owing to its physiologic role in cellular energy and available clinical data. Potassium replacement has been investigated in large observational studies and an RCT, indicating that higher thresholds are not superior to lower ones. Enteral replacement is associated with lower costs and less environmental impact compared with the intravenous route. Electrolyte deficiencies and their treatment are common in adult patients admitted to the ICU. The impact of particular thresholds and dosing strategies for treatment on patient outcomes, resource use, and the environment remain important areas for future research.",
@@ -5399,6 +5402,54 @@
       "tier": "specialist",
       "title": "Prefrontal hemodynamic fluctuations and functional connectivity during propofol and sevoflurane anesthesia: A functional near-infrared spectroscopy study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43055373/"
+    },
+    {
+      "abstract": "Emergency abdominal surgery in frail older patients carries a high risk of mortality and cardiovascular complications. Growth differentiation factor 15 (GDF-15) is a strong prognostic marker across different patient populations and may improve perioperative risk stratification. We assessed associations between preoperative GDF-15 concentrations and postoperative outcomes in older patients undergoing emergency abdominal surgery. This preplanned secondary biomarker substudy of the ProPEL cohort included 142 patients aged ≥75 yr undergoing emergency abdominal surgery between January 2020 and April 2021. The primary endpoint was 30-day all-cause mortality. Secondary endpoints were 90-day mortality and 30-day mortality or major adverse cardiac events (MACEs). Intraoperative blood transfusion was added as a post hoc exploratory analysis. Overall, 30-day all-cause mortality was 12% (17/142). Mortality was 31% (11/36) in the highest GDF-15 quartile compared with 6% (2/35 or 2/36) in each of the lower quartiles. Each doubling of GDF-15 was associated with increased 30-day mortality (hazard ratio: 1.75, 95% confidence interval: 1.15-2.66, P=0.009) independent of age, sex, and Clinical Frailty Scale, and in a model adjusted for high-sensitivity cardiac troponin T hazard ratio 1.65 (1.03-2.65), P=0.037. GDF-15 predicted 30-day death or MACE, adjusted for age, sex, and Clinical Frailty Scale, but not after adjusting for high-sensitivity cardiac troponin T. Associations with 90-day mortality were attenuated after adjustment. A doubling of GDF-15 concentrations was associated with an adjusted odds ratio of 1.90 (95% confidence interval 1.29-2.78, P=0.001) for intraoperative blood transfusion. GDF-15 was associated with 30-day mortality and the need for blood transfusion in older adults undergoing acute abdominal surgery.",
+      "doi": "10.1016/j.bjao.2026.100894",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-11-28T18:45:54.248885+00:00",
+      "journal": "BJA open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-18",
+      "pmid": "43105364",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 45,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Prognostic value of growth differentiation factor 15 in older patients undergoing emergency abdominal surgery: a prospective observational study at a tertiary hospital.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105364/"
+    },
+    {
+      "abstract": "Acute kidney injury (AKI) is a common and serious complication after cardiac surgery, with limited preventive strategies. Glutamate supplementation may reduce AKI indirectly by enhancing recovery of post-ischaemic myocardial metabolism and function; however, its metabolic effects appear attenuated in diabetic hearts. We investigated the association between glutamate infusion and postoperative AKI in patients without diabetes mellitus undergoing coronary artery bypass grafting (CABG), according to preoperative risk and kidney function. This post hoc analysis pooled data from two randomised, double-blind, placebo-controlled GLUTAMICS trials. Patients without diabetes mellitus undergoing CABG with or without concomitant valve surgery were allocated to i.v. 0.125 M L-glutamic acid or saline. AKI was defined as a postoperative increase in plasma creatinine ≥50% from baseline (RIFLE risk stage or higher) and analysed according to European System for Cardiac Operative Risk Evaluation II (EuroSCORE II) quartiles and estimated creatinine clearance. Among 791 patients, 391 received glutamate and 400 received placebo. In the combined two highest EuroSCORE II quartiles, AKI incidence was lower with glutamate (8.0% vs 16.8%; relative risk [RR] 0.47; 95% confidence interval [CI] 0.27-0.84; P=0.011). Among patients with an estimated creatinine clearance of ≥50 ml min-1, AKI occurred in 2.7% vs 9.6% (RR 0.28; 95% CI 0.14-0.58; P<0.001). No benefit was observed with severe preoperative kidney dysfunction (estimated creatinine clearance <50 ml min-1). Significant interactions were observed between glutamate allocation and preoperative risk (P=0.025) and severe preoperative kidney dysfunction (P=0.027). Glutamate infusion was associated with a lower incidence of AKI in higher-risk patients without diabetes mellitus, particularly those without severe preoperative kidney dysfunction. These exploratory findings require prospective confirmation. ClinicalTrials.gov (NCT00489827 and NCT02592824).",
+      "doi": "10.1016/j.bjao.2026.100890",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-11-28T18:45:54.248840+00:00",
+      "journal": "BJA open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-18",
+      "pmid": "43105392",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 53,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Glutamate infusion and the incidence of acute kidney injury after coronary artery bypass grafting in relation to preoperative risk and baseline kidney function.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105392/"
     },
     {
       "abstract": "",
@@ -7213,54 +7264,6 @@
       "tier": "specialist",
       "title": "Risk factors associated with the development of a catheter-related thrombosis in patients with critical illness: a systematic review and meta-analysis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43034248/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.accpm.2026.101999",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-15T06:57:07.615013+00:00",
-      "journal": "Anaesthesia, critical care & pain medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-14",
-      "pmid": "43033845",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "From Sellick To The Ramped Position: Completing The Triangle Of Neck Pressure In The Videolaryngoscopy Era.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43033845/"
-    },
-    {
-      "abstract": "Microaxial flow pumps (mAFP) improve hemodynamics and outcomes in myocardial infarction-related cardiogenic shock (CS) but are associated with an increased risk of acute kidney injury (AKI) requiring renal replacement therapy (RRT). We aimed to determine the incidence and factors associated with RRT and evaluate its association with mortality in a real-world cohort of miscellaneous CS patients supported with mAFP. We conducted a retrospective multicentre registry including CS patients supported with mAFP across 11 European centres. The association between RRT and the primary outcome of 180-day all-cause mortality (with survival censored at heart transplantation or durable left ventricular assist device implantation) was assessed using a 1:1 propensity score-matched cohort. Factors associated with RRT were identified using multivariable logistic regression. Among 1043 patients, 972 were included, of whom 340 (35.0%) required RRT. RRT was associated with higher 180-day all-cause mortality both before (Kaplan-Meier estimates, 59.7% vs. 35.2%; HR 2.04, 95% CI 1.67-2.49; p < 0.01) and after propensity score matching (59.0% vs. 41.4%; HR 1.48, 95% CI 1.14-1.92; p < 0.01); restricted mean survival difference -25.5 days, 95% CI - 39.9 to -10.2. Factors associated with RRT included BMI ≥ 30 kg/m² (adjusted OR [aOR] 1.69; 95% CI 1.15-2.46), baseline serum creatinine (per 20 µmol/L increase: aOR 1.18; 95% CI 1.12-1.24), norepinephrine use (aOR 1.72; 95% CI 1.19-2.49), and lactate ≥4 mmol/L at implantation (aOR 1.56; 95% CI 1.11-2.20). In this large European registry of mAFP-supported CS, RRT was frequent and associated with increased 180-day mortality and greater shock severity.",
-      "doi": "10.1016/j.accpm.2026.101992",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-15T06:57:07.614972+00:00",
-      "journal": "Anaesthesia, critical care & pain medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-14",
-      "pmid": "43033843",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Renal Replacement Therapy in Cardiogenic Shock supported by microAxial Flow Pumps: A European multicentre study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43033843/"
     }
   ],
   "schema_version": "0.3",
