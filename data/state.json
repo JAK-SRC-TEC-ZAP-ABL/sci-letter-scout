@@ -1,7 +1,7 @@
 {
   "ai_calls_per_day": {},
   "crossref_cursor": 70,
-  "last_scan": "2026-12-07T04:22:51.158039+00:00",
+  "last_scan": "2026-12-07T15:53:12.196087+00:00",
   "notify_attempts_by_day": {},
   "seen": {
     "doi:10.1001/jama.2025.16073": {
@@ -5686,6 +5686,30 @@
       "title": "Cyclopiane Suppresses Gastric Cancer Invasion and Angiogenesis via the CYR61/αvβ3 Integrin/NF-κB Pathway.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42902874/"
     },
+    "doi:10.1002/cam4.72353": {
+      "abstract": "Parameters from routine blood count have been widely investigated in urothelial carcinoma (UC), but most studies use a single pretreatment measurement. Elevated absolute monocyte count (AMC) is associated with adverse outcomes. Whether monocyte dynamics during treatment carry independent prognostic information is unknown. We retrospectively analyzed patients with UC who received platinum-based chemotherapy at a single tertiary center between 2012 and 2025. The exposure was monocyte trajectory (ΔAMC), defined as the fractional change in AMC from a pretreatment baseline to an on-treatment CBC near Day 62 of treatment; patients were classified as AMC-rising (ΔAMC > 0) or AMC-falling (ΔAMC ≤ 0). The primary endpoint was overall survival (OS). Trajectories for the neutrophil-to-lymphocyte ratio (NLR), lymphocyte-to-monocyte ratio (LMR), and systemic immune-inflammation index (SII) were also analyzed. Cox hazard ratios and machine learning methods (elastic-net penalized Cox, random survival forest, and gradient-boosted survival models) were compared by nested cross-validated concordance index. Of 646 screened patients, 247 had an evaluable monocyte trajectory based on a pretreatment baseline (134 AMC-rising, 113 AMC-falling). AMC-rising patients experienced longer OS than AMC-falling patients (three-year survival 84.9% versus 72.2%; hazard ratio [HR] 0.60, 95% confidence interval [CI] 0.36 to 0.99; log-rank p = 0.044). After adjustment for age, sex, metastatic status, baseline hemoglobin, and platinum type, the effect estimate was similar and demonstrated a survival trend. An elevated baseline AMC above the cohort median was associated with shorter OS in unadjusted analysis. Trajectories of the NLR, LMR, and SII showed no association with OS. Machine-learning models did not exceed the discrimination of the Cox model. In UC treated with platinum-based chemotherapy, a rising on-treatment monocyte count and a lower pretreatment AMC were each associated with longer OS in unadjusted analysis. Our data suggest that baseline monocyte levels and dynamic changes may possess prognostic value.",
+      "doi": "10.1002/cam4.72353",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052289+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43145966",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 51,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "machine_learning"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Dynamic Change in Monocyte Count During Platinum-Based Treatment Is Associated With Clinical Outcomes in Urothelial Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145966/"
+    },
     "doi:10.1002/cam4.72355": {
       "abstract": "ABSTRACT Background Advances in molecular and cell biology have led to a paradigm shift in cancer management. We implemented next‐generation sequencing (NGS) at our community‐based academic cancer center over a decade ago. We sought to optimize the use of genomics and understand its impact in identifying actionable genomic alterations to determine therapy options in patients with advanced solid tumors for whom standard therapies had been exhausted. Methods Through a prospective non‐randomized trial, patients with advanced solid tumors who had exhausted standard therapies and who did not qualify for routine guideline‐concordant NGS at the time of the study (the study excluded at least Stage 1B lung and Stage IV colorectal cancers) underwent in‐house NGS on tumor specimens to identify actionable alterations, and pharmacogenomic testing. Our in‐house‐developed/integrated bioinformatics pipeline (Flype) was used for structured reporting and served as a molecular knowledgebase. Patients were presented at a multidisciplinary molecular tumor board. Results 251 patients underwent somatic tissue NGS. 173 patients (68.9%) had alterations targetable with FDA‐approved or currently investigational drugs. 75 patients (29.9%) had alteration(s) qualifying them for FDA‐approved drug(s) for their tumor type. An additional 61 patients (24.3%) had alterations qualifying them for “off‐label” use of FDA‐approved drugs. 40 patients (15.9%) qualified for tumor‐agnostic therapies. Of the 224 patients (89.2%) who had RNA analysis, eight (3.6%) had targetable fusions. Of the 33 patients (19.1%) who received NGS‐guided targeted therapies, 19 (57.6%) were on treatment for longer than three months. 255 patients underwent pharmacogenomics testing, with over 40% having an alteration in typical response to opioids or antidepressants. Conclusions In this real‐world study, 54.2% of patients with advanced solid tumors were identified as candidates for FDA‐approved therapies (on‐ or off‐label), supporting the utility of in‐house NGS in providing genomics‐guided care for patients.",
       "doi": "10.1002/cam4.72355",
@@ -9174,6 +9198,54 @@
       "title": "LOXL2 Promotes Ovarian Cancer Progression Involving COL11A1-Associated Extracellular Matrix Remodeling.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120883/"
     },
+    "doi:10.1002/cam4.72548": {
+      "abstract": "Resistance to rituximab, cyclophosphamide, doxorubicin, vincristine, and prednisone (R-CHOP) remains a major cause of treatment failure in diffuse large B-cell lymphoma (DLBCL). Serine metabolism supports nucleotide synthesis and redox homeostasis, but its role in R-CHOP resistance is unclear. This study investigated the clinical and functional relevance of phosphoglycerate dehydrogenase (PHGDH)-mediated serine biosynthesis in resistant DLBCL. We retrospectively analyzed 102 patients with DLBCL treated with first-line R-CHOP-based immunochemotherapy. Targeted liquid chromatography-mass spectrometry (LC-MS) was used to quantify serine-related metabolites in tumor tissues. Publicly available CTR-DB transcriptomic data (GSE173263), independent of the 102-patient cohort, were reanalyzed to identify resistance-associated metabolic pathways. PHGDH expression was evaluated by western blotting and immunohistochemistry. Associations with treatment response and survival were assessed. Acquired R-CHO-resistant DLBCL cell models were used for PHGDH overexpression, knockdown, pharmacological inhibition with NCT-503, and serine rescue experiments. R-CHOP-resistant DLBCL tissues showed increased serine and glycine abundance and enrichment of serine biosynthesis and one-carbon metabolism pathways. PHGDH was consistently upregulated in resistant samples. Compared with the PHGDH-low group, patients with PHGDH-high tumors had a lower objective response rate (44.9% vs. 81.1%) and a higher frequency of R-CHOP resistance or early treatment failure (55.1% vs. 18.9%). PHGDH-high expression was also associated with adverse clinicopathological features, including advanced stage III-IV disease (81.6% vs. 41.5%), elevated lactate dehydrogenase (LDH) (63.3% vs. 37.7%), high International Prognostic Index (IPI) score (53.1% vs. 20.8%), and Ki-67 ≥ 80% (26.5% vs. 7.5%). In multivariable Cox analysis, PHGDH-high expression remained independently associated with shorter progression-free survival (HR = 2.37, 95% CI: 1.12-6.12) and overall survival (HR = 3.62, 95% CI: 1.28-10.29). In vitro, R-CHO-resistant cells exhibited increased PHGDH expression and elevated intracellular serine/glycine levels. PHGDH overexpression reduced R-CHO sensitivity, whereas PHGDH knockdown or NCT-503 treatment restored cytotoxicity, reduced reduced-to-oxidized glutathione (GSH/GSSG) and reduced-to-oxidized nicotinamide adenine dinucleotide phosphate (NADPH/NADP+) ratios, and increased reactive oxygen species (ROS) accumulation, γH2AX expression, and apoptotic signaling. Exogenous serine partially reversed these effects. PHGDH-associated serine metabolism is associated with R-CHOP resistance and poor prognosis in DLBCL. PHGDH may protect resistant lymphoma cells by sustaining serine-dependent redox homeostasis and limiting treatment-induced oxidative stress, DNA damage, and apoptosis. Targeting PHGDH-associated metabolism may represent a potential strategy to overcome R-CHOP resistance.",
+      "doi": "10.1002/cam4.72548",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052357+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43145501",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "PHGDH-Associated Serine Metabolism and R-CHOP Resistance in Diffuse Large B-Cell Lymphoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145501/"
+    },
+    "doi:10.1002/cam4.72559": {
+      "abstract": "Assessing health-related quality of life (HRQOL) in pediatric cancer patients is crucial for optimizing treatment outcomes and patient well-being. However, longitudinal HRQOL data in children with diverse cancer diagnoses remain limited. In this cohort study (recruitment May 2020-December 2024), children and caregivers completed monthly assessments of the generic and cancer-specific Pediatric Quality of Life Inventory (PedsQL) for up to 6 months after diagnosis. The primary outcome was the longitudinal course of HRQOL over the first 6 months of therapy, and the secondary outcome was an exploratory comparison of child and caregiver PedsQL scores from our German-speaking cohort with previously published US childhood cancer data. Ninety-six children (aged 2-18 years) and 85 caregivers completed 351 self-reports and 350 observer-reports. HRQOL generally improved over time, but emotional and physical burdens were highest in the initial months of therapy (p < 0.0001). Caregivers assessed children's HRQOL approximately 5-10 points lower across all scales. Younger children (5-7 years) experienced more procedural anxiety (p = 0.0059) and treatment anxiety (p = 0.0017), while older children had greater impairments in pain and hurt (p < 0.0001), and worry (p < 0.0001). Compared with previously published self- and caregiver-reported PedsQL scores from a US cohort of children with cancer in active treatment, our cohort reported higher scores on nearly all scales of both measures. HRQOL generally improves over the first 6 months after childhood cancer diagnosis, but emotional and physical burdens are greatest during the initial phase of therapy, indicating a need for early, targeted supportive care. The consistently lower caregiver ratings compared with children's self-reports underscore the importance of routinely capturing the child's own perspective alongside proxy reports when monitoring HRQOL and planning interventions. Our data also provide preliminary contemporary PedsQL scores for German-speaking children with cancer and their caregivers, which may help to contextualize HRQOL in current practice.",
+      "doi": "10.1002/cam4.72559",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052364+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43145229",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Trajectories of Health-Related Quality of Life in Pediatric Cancer Patients.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145229/"
+    },
     "doi:10.1002/cam4.72560": {
       "abstract": "Objective measures of functional status, including step counts, are predictive of survival for patients with cancer. Longitudinal step count trajectories during chemotherapy are largely unexplored. We aimed to characterize longitudinal patterns and variability in daily step counts both within and across chemotherapy cycles in patients with advanced cancer receiving systemic therapy. This secondary analysis was conducted with step count data from two prospective, randomized controlled trials which used remote symptom and step monitoring to improve patient wellbeing. This study includes adults from both trials with advanced cancers receiving systemic therapy who were randomized to wear FitBits for 6 months. Measured outcomes included changes in daily and weekly mean step counts. Seventy-six patients (HOPE = 38; PROStep = 38; mean age 60 years; 71.1% female; 80% White; 40.8% had gastrointestinal cancers, 50.0% had gynecologic cancers) contributed 316 evaluable treatment cycles. Within chemotherapy cycles, step counts declined significantly from the day before treatment (mean 7197, 95% CI 6630-7764) to the day of treatment (mean: 5100, 95% CI 4730-5470; p < 0.01), and gradually returned to baseline over 14 days. Across cycles, mean step counts increased with successive cycles (e.g., baseline step counts were 6271 (95% CI 5541-7001), 6842 (95% CI 6509-7176) and 7447 (95% CI 7126-7767) for cycle 1, cycles 2-4 and cycles 5-8, respectively, p < 0.01), including among 14 patients who discontinued treatment after four or fewer cycles. Patients on non-chemotherapy regimens did not exhibit post-treatment declines and their step counts increased over successive cycles. Step counts decrease during chemotherapy cycles but increase with successive cycles, and declining step counts have previously been associated with a higher risk of hospitalization or death. Longitudinal step monitoring may enable earlier, patient-centered supportive care. NCT03022032 (January 16, 2017); NCT04616768 (May 11, 2020).",
       "doi": "10.1002/cam4.72560",
@@ -9294,6 +9366,30 @@
       "tier": "oncology",
       "title": "Dynamic Trajectories of Granulocyte-to-Lymphocyte and Platelet-to-Neutrophil Ratios From Pretreatment to Preoperative Stages Predict Pathological Complete Response After Neoadjuvant Therapy in Esophageal Squamous Cell Carcinoma.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43134152/"
+    },
+    "doi:10.1002/cam4.72576": {
+      "abstract": "To develop and validate a CT-based radiomic model leveraging radiomics-based body composition analysis for preoperative prognostic stratification in resectable pancreatic ductal adenocarcinoma (PDAC). This retrospective multicenter study included patients with resectable PDAC who underwent upfront surgery at three centers. Radiomic features were extracted from preoperative CT for the primary tumor and four body composition compartments, including skeletal muscle tissue (SMT). Models predicting 1-year overall survival (OS) were trained in a derivation cohort and evaluated in internal and external test sets using area under the receiver operating characteristic curve (AUC), calibration and decision-curve analysis. Patients were stratified into risk groups according to model-derived scores, and OS was compared using Kaplan-Meier analysis. Peripheral immune profiles were compared between risk groups in an independent cohort. Overall, 581 patients (338 men; median age, 61 years [interquartile range, 53-70]) were analyzed (training set, n = 318; internal test set, n = 135; external test set, n = 128). SMT radiomics outperformed tumor and other body composition features for predicting 1-year OS (AUC 0.806, 0.771 and 0.736 in the training, internal and external sets, respectively). The combined Tumor-SMT model yielded the highest performance (AUC 0.847, 0.827 and 0.803, respectively) with good calibration and net clinical benefit. High-risk patients identified by the model had significantly worse OS and showed impaired immune status. Preoperative integration of SMT and tumor radiomic signatures enables robust survival prediction and risk stratification in resectable PDAC.",
+      "doi": "10.1002/cam4.72576",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052360+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43145289",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Radiomics-Based Tumor-Skeletal Muscle Model for Prognostic Stratification in Pancreatic Ductal Adenocarcinoma: A Multi-Center Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145289/"
     },
     "doi:10.1002/ctm2.70777": {
       "abstract": "Aberrant sialoglycosylation is a hallmark of gastric cancer (GC) and has been implicated in tumour progression, immune evasion and metastasis. Among the most clinically relevant sialoglycans are sialyl-Tn (sTn) and sialyl-Lewis a (sLeA), yet their prognostic value, molecular context and functional protein carriers remain incompletely understood. Here, we analysed sTn and sLeA expression in over 200 clinically annotated GC cases, including primary tumours and matched metastases using immunohistochemistry, proximity ligation assays and lectin-enrichment glycoproteomics. Both antigens were frequently co-expressed within tumour areas and maintained in metastatic lesions. While glycan alone was not an independent predictor of outcome, their combined overexpression defined a clinically aggressive subgroup with significantly reduced survival. Importantly, the dual sTn/sLeA signature provided complementary prognostic stratification within established The Cancer Genome Atlas molecular subtypes. This effect was particularly evident among microsatellite-instable tumours. Glycoproteomic enrichment, spatial proximity assays and CEACAM5 immunoprecipitation prioritised CEACAM5 as a tumour-associated candidate carrier, with strongest support for CEACAM5-associated immature O-glycosylation consistent with sTn. CEACAM5 expression correlated with advanced disease and poor survival, remaining an independent prognostic factor in multivariate analysis. Functional studies in CRISPR-engineered GC cells supported a contribution of CEACAM5 to invasion in a context of immature O-glycosylation. Collectively, these findings define a clinically relevant sialoglycan signature that refines molecular classification and patient risk assessment in GC. Moreover, they nominate CEACAM5-associated sialoglycosylation as a candidate biomarker axis for identifying aggressive GC and guiding future glycoform-directed strategies. Dual sTn/sLeA overexpression defines a high-risk gastric cancer subgroup. The sTn/sLeA signature refines prognosis within TCGA molecular subtypes. Integrated glycoproteomic and proximity-based analyses prioritize CEACAM5 as a candidate sialoglycan carrier. CEACAM5 contributes to invasion in an immature O-glycosylation context and independently predicts poor outcome.",
@@ -13743,6 +13839,30 @@
       "title": "A Survey of Stakeholders to Assess Information Needs for Management, Prognostic Factors, or Outcomes of Oncology Patients.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43108835/"
     },
+    "doi:10.1002/ijc.70852": {
+      "abstract": "",
+      "doi": "10.1002/ijc.70852",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052300+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-07",
+      "pmid": "43145957",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Correction to \"Endoscopic Surveillance for Familial Intestinal Gastric Cancer in Low-Incidence Areas: An Effective Strategy\".",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145957/"
+    },
     "doi:10.1002/jso.70388": {
       "abstract": "Although OBS is a well-established approach, evidence regarding its long-term safety and outcomes in older women remains limited. We performed a retrospective analysis to identify patients ≥ 60 years who underwent OBS for breast cancer between 2001 and 2014. Patients were stratified into two age groups: elderly (60-74 years) and senior (≥ 75 years). Primary endpoints were disease-free survival (DFS), overall survival (OS), and local recurrence rates. Secondary endpoints included post-operative complication rates and distribution of OBS techniques according to age group. 303 patients were identified, 287 (94.7%) elderly and 16 (5.3%) senior. Most patients (60.7%) had comorbidities. Fifteen patients had bilateral tumors, for a total of 318 operated breasts. Breast cancer was staged as Tis, T0, T1, T2, and T3 respectively in 15.1%, 1.3%, 48.1%, 33.3%, and 0.9% of breasts. Multicentricity and multifocality were reported in 6.6% and 12.3% of cases, respectively. Postoperative complications were recorded in 15.2% of patients. Median follow-up time was 11.4 years. 5-year and 10-year OS were respectively 96.0% and 92.9%; 5-year and 10-year DFS were respectively 94.6% and 89.0%. Our findings support the oncologic safety and feasibility of OBS in elderly patients, demonstrating acceptable complication rates and oncologic outcomes.",
       "doi": "10.1002/jso.70388",
@@ -17132,6 +17252,31 @@
       "title": "The CD73-adenosine axis in NSCLC: expression regulation, pro-tumor mechanisms, and combination therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43120081/"
     },
+    "doi:10.1007/s00432-026-06616-4": {
+      "abstract": "Novel targeted drugs are currently available for all patients with intrahepatic cholangiocarcinoma (ICC). The goal of this study was to investigate the association between A Disintegrin and Metalloproteinase8/17 (ADAM8/17) and ICC, and to determine whether ADAM8/17 could be a novel target for ICC treatment. The expression of ADAM8/17 in ICC was analyzed using bioinformatics approaches. The occurrence and development of ADAM8/17 and its downstream pathways in ICC were analyzed using two-sample Mendelian randomization (MR) and meta-analysis. The activity of the ADAM8/17 inhibitor was evaluated using a cellular thermal shift assay (CETSA). Antitumor activity and pathway exploration were demonstrated using patient-derived organoid (PDO) models, Transwell, apoptosis assays, cell cycle assays, and western blotting. Bioinformatic analysis revealed that ADAM8 was highly expressed specifically in ICC. MR and meta-analyses have revealed that ADAM8/17 and its downstream Notch signaling pathway are closely related to the occurrence and development of ICC. Molecular docking and CETSA experiments revealed that NY-2 is a molecular inhibitor of ADAM8/17. PDO, MTT, apoptosis, and other experiments have confirmed that NY-2 inhibits the occurrence and progression of ICC. Western blotting confirmed that NY-2 regulates Notch1-HIF1α-VEGFA and Integrinα5-TGFβ-Smad signaling pathways to exert anti-ICC effects. This study revealed that high ADAM8/17 expression is associated with poor prognosis in patients with ICC, ADAM8/17 is a novel antitumor target, and NY-2, a small-molecule compound that targets ADAM8/17, significantly inhibits the occurrence and progression of ICC via Notch1-HIF1α-VEGFA and Integrinα5-TGFβ-Smad signaling pathways. Future research aims to confirm the targeting and clinical application value of compounds through gene editing and orthotopic liver tumor models.",
+      "doi": "10.1007/s00432-026-06616-4",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052275+00:00",
+      "journal": "Journal of Cancer Research and Clinical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-09-15",
+      "pmid": "43145173",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 52,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mendelian_randomization",
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Novel drug target ADAM8/17 is associated with the occurrence of intrahepatic cholangiocarcinoma via Notch1/Integrinα5 pathway.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145173/"
+    },
     "doi:10.1007/s00432-026-06629-z": {
       "abstract": "The biomedical innovation landscape is increasingly shaped by high-growth startups, particularly \"unicorns\"-privately held companies valued at over $1 billion. While these entities generate significant economic value and drive digitalization and novel therapeutic development in oncology, their creation and integration into the research ecosystem remain unevenly distributed globally. Notably, Europe lacked a single medical unicorn in oncology before 2026. This study investigates the geographical distribution, financing structures, and investment focus of global oncology unicorns to understand the factors behind their success. It further aims to explore the potential of these entities to contribute to oncology research funding and to identify the critical gaps in the European startup ecosystem that prevent their emergence. We identified 21 oncology unicorns from the CB Insights database with business models clearly linked to oncology. Data on company valuation, financing stages (early, expansion, later), geographical origin, investor composition, and cumulative investment were analyzed. The 21 oncology unicorns represent a cumulative market valuation exceeding $50 billion. Geographically, 18 (86%) were founded in the United States and 3 (14%) in China, with no representation from Europe or any other region outside the US and China. Investment analysis revealed that reaching unicorn status requires substantial cumulative investment, typically exceeding $200 million per company. The investor base is dominated by US-based institutional players who form large consortia. The primary business foci attracting investment are pharmaceutical drug research services, blood and genetic testing, and the development of proprietary pharmaceutical products. A small number of individual \"super-investors\" have participated in multiple unicorns. Oncology unicorns generate substantial value and drive innovation. Their concentration in the US suggests systemic advantages in funding, culture, and market access. The finding that over $200 million in cumulative investment is needed to build a unicorn highlights the scale of the financing gap in Europe. However, capital availability alone does not explain the translational deficit; rather, the US advantage lies in a more coherent alignment of incentives across academia, technology transfer, investors, regulators, pharmaceutical companies, and payers. A small fraction of the wealth generated by unicorns could theoretically double oncology research funding in Europe. This analysis underscores the urgent need for strategic realignment of European innovation policy-not merely to increase funding, but to create an integrated ecosystem where translational investment is sufficiently attractive for capital to remain and compound within Europe.",
       "doi": "10.1007/s00432-026-06629-z",
@@ -18187,6 +18332,30 @@
       "tier": "specialist",
       "title": "Accidental regional left subclavian artery perfusion revealed by roller pump-synchronous arterial pressure waveform during ascending aortic cannulation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42955116/"
+    },
+    "doi:10.1007/s00540-026-03943-1": {
+      "abstract": "",
+      "doi": "10.1007/s00540-026-03943-1",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052099+00:00",
+      "journal": "Journal of anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43145094",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Correction: A novel stimulating electrode attachment method designed to maintain electromyography-based neuromuscular monitoring detectability during laparoscopic surgery: a single-center randomized, double-blind, controlled pilot study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145094/"
     },
     "doi:10.1007/s00540-026-03944-0": {
       "abstract": "To identify perioperative factors associated with the ionized-to-total magnesium (iMg/tMg) ratio at intensive care unit (ICU) admission and on postoperative day (POD) 1 after major open hepatobiliary-pancreatic surgery. This single-center prospective observational study enrolled adults undergoing elective surgery. Paired iMg and tMg measurements were obtained at ICU admission and on POD 1. The primary analyses evaluated perioperative factors associated with the iMg/tMg ratio at each time point using univariable linear regression and multivariable linear regression with backward elimination. Exploratory analyses assessed temporal changes using paired t tests. Of 150 enrolled patients, 141 were analyzed. At ICU admission, the ratio was positively associated with iMg immediately after anesthesia induction (P = 0.007) and low-density lipoprotein cholesterol (P = 0.041), and negatively associated with anesthesia time (P = 0.005) and total cholesterol (P = 0.018). On POD 1, the ratio was positively associated with intraoperative non-Mg-containing fluid volume (P = 0.016), and negatively associated with operation time (P < 0.001), hypertension (P = 0.013), and albumin (P = 0.007). Model R2 values were 0.10 and 0.20 at ICU admission and on POD 1, respectively. In exploratory analyses, the mean ratio increased between postoperative measurements (0.659 to 0.713; P < 0.001). Mean iMg decreased from 0.589 mmol/L after induction to 0.545 at ICU admission, then increased to 0.640 on POD 1 (all P < 0.001). Perioperative factors associated with the iMg/tMg ratio differed between ICU admission and POD 1 after major open hepatobiliary-pancreatic surgery. Both models had limited explanatory power. These findings should be interpreted in relation to sampling time and require independent validation before informing clinical management.",
@@ -21537,7 +21706,9 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 63,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Validation Study",
+        "Randomized Controlled Trial"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -27330,6 +27501,30 @@
       "title": "Comparison of the effects of sevoflurane versus propofol anaesthesia on lactate concentrations as a marker of microvascular oxygenation during porcine cardiopulmonary bypass.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43135200/"
     },
+    "doi:10.1016/j.bjao.2026.100906": {
+      "abstract": "Chronic postsurgical pain (CPSP) is persistent pain after surgery, but operational definitions, based on International Association for the Study of Pain criteria, vary across paediatric studies. In this multicentre, prospective study, we tested the hypothesis that operational definitions would influence CPSP prevalence and differ in their associations with long-term functional recovery. In 361 adolescents (aged 13-18 yr) undergoing posterior spinal fusion or pectus excavatum repair (Nuss procedure) (June 2016 to March 2024), four CPSP definitions were evaluated using strongest (max) and average (avg) pain scores reported at 2-6 and 10-12 months after surgery. Threshold-based definitions used pain score cutoff >3/10 (T-CPSPmax, T-CPSPavg), and change-from-baseline definitions reflected worsening pain from preoperative levels (CB-CPSPmax, CB-CPSPavg). Definitions were compared for prevalence and associations with functional disability (Functional Disability Index [FDI]) and quality of life (Paediatric Quality of Life Inventory [PedsQL]). Sensitivity/specificity and odds ratios (ORs)/relative risks were calculated using PedsQL ≤74.9 as the reference standard. CPSP prevalence varied by definition (T-CPSPmax 52%, T-CPSPavg 19%, CB-CPSPmax 41%, CB-CPSPavg 33%). Threshold-based definitions showed stronger and more consistent associations with higher FDI and impaired PedsQL. At both follow-ups, T-CPSPmax demonstrated greatest sensitivity (0.74 and 0.60, respectively), and T-CPSPavg showed greatest specificity (0.91 and 0.95, respectively) for concurrent impaired PedsQL. In time-lagged analyses, T-CPSPmax at 2-6 months was most sensitive (0.65; OR 3.1; 95% confidence interval [CI] 1.7-6.0) at predicting impaired PedsQL at 10-12 months, whereas T-CPSPavg was most specific (0.89; OR 2.2; 95% CI 1.0-4.8). CPSP prevalence and impact, in adolescents undergoing posterior spinal fusion or pectus excavatum repair, varied by definition, highlighting the importance of definition selection in paediatric research. Our findings support CPSP definitions based on pain thresholds >3/10 beyond 2 months post-surgery; 'strongest pain' showed highest sensitivity and 'average pain' highest specificity for concurrent and future quality-of-life impairment.",
+      "doi": "10.1016/j.bjao.2026.100906",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052130+00:00",
+      "journal": "BJA open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-28",
+      "pmid": "43146235",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 45,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Defining high-impact chronic postsurgical pain in adolescents undergoing spine or pectus surgery: a comparison of operational definitions.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146235/"
+    },
     "doi:10.1016/j.bjao.2026.100907": {
       "abstract": "Observational studies have reported an association between inflammatory biomarkers and postoperative complications but it is unclear whether these associations are causal. It is also unknown whether postoperative outcomes share a causal architecture with chronic, all-cause disease. We performed bidirectional two-sample Mendelian randomisation to investigate potential causal effects of chronic exposure to genetically proxied concentrations of 19 inflammatory proteins (and pathway signalling) on postoperative acute kidney injury, atrial fibrillation, delirium, myocardial infarction, stroke, and surgical-site infection and their all-cause equivalents. Genetic instruments for inflammatory markers were sourced from previous genome-wide association studies of European participants with outcome data derived from UK Biobank. The primary postoperative analysis showed a protective effect of downregulated interleukin-6 (IL-6) signalling on stroke risk (odds ratio 0.26; 95% confidence interval [CI] 0.1-0.68; P=0.006). However, this was not replicated in the all-cause analysis (odds ratio 1.14; 95% CI 0.75-1.24; P=0.78), whereas a robust protective effect was seen for downregulated IL-6 with atrial fibrillation (P<0.009). In postoperative and all-cause analyses, genome-wide variants for C-reactive protein (CRP) showed a protective effect on delirium that was not present in cis-restricted analyses. We found evidence supporting a potential causal role for IL-6 signalling in perioperative stroke. However, the divergence in IL-6 effects between postoperative and all-cause outcomes suggests that the inflammatory architecture of acute postoperative complications may differ from chronic disease states. Furthermore, our findings suggest that previously reported associations between CRP and delirium likely represent horizontal pleiotropy or residual bias rather than direct causation. Future work should interrogate local tissue responses and the immediate perioperative period.",
       "doi": "10.1016/j.bjao.2026.100907",
@@ -27353,6 +27548,31 @@
       "tier": "specialist",
       "title": "Inflammatory proteins and postoperative complications after major surgery: a bidirectional two-sample Mendelian randomisation study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43107153/"
+    },
+    "doi:10.1016/j.bjao.2026.100908": {
+      "abstract": "Acute postoperative pain remains inadequately controlled in many surgical patients and may impair recovery despite contemporary multimodal analgesia. Conventional intraoperative analgesic strategies commonly rely on short-acting opioids, requiring repeated administration to maintain analgesia. Methadone provides prolonged analgesic exposure after a single dose and may reduce postoperative pain and additional opioid requirements. However, previous randomised trials have generally been small and predominantly single-centre and focused on pain intensity and opioid consumption. Whether the sustained analgesic profile of methadone translates into improved multidimensional patient-centred recovery remains uncertain. The MELODY trial is a multicentre, patient-blinded, randomised, parallel-group superiority trial enrolling 400 adults undergoing elective intermediate-risk minimally invasive urological, gynaecological, or abdominal surgery at three University of California hospitals. Patients will be randomised 1:1 to receive either i.v. methadone (0.25 mg kg-1 ideal body weight) at induction of anaesthesia or conventional intraoperative short-acting opioid administration with fentanyl, hydromorphone, or both. All patients will receive a standardised multimodal perioperative analgesic regimen. The primary outcome is quality of recovery on postoperative day 1, assessed using the 15-item Quality of Recovery (QoR-15) questionnaire. Secondary outcomes include QoR-15 on postoperative day 2, postoperative opioid consumption, pain scores, opioid-related adverse events, and health-related quality of life at 30 days. The MELODY trial will determine whether a single intraoperative dose of methadone improves early patient-centred recovery compared with conventional short-acting opioid-based anaesthesia. By evaluating multidimensional recovery rather than analgesia or opioid consumption alone, this trial aims to clarify the clinical value of intraoperative methadone in contemporary perioperative care. NCT07565870. Version 1.0.",
+      "doi": "10.1016/j.bjao.2026.100908",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052108+00:00",
+      "journal": "BJA open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-27",
+      "pmid": "43146221",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 53,
+      "publication_types": [
+        "Clinical Trial",
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Methadone for enhanced postoperative analgesia in intermediate-risk noncardiac surgery: protocol for a multicentre randomised trial (the MELODY trial).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146221/"
     },
     "doi:10.1016/j.breast.2026.104861": {
       "abstract": "",
@@ -59093,6 +59313,30 @@
       "title": "Immunotherapy in non-small cell lung cancer: from fundamental mechanisms to clinical translation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43126978/"
     },
+    "doi:10.1038/s41388-026-04035-w": {
+      "abstract": "A chromosomal rearrangement that causes aberrant expression of the ERG transcription factor is the most common genomic alteration in prostate cancer. Expression of ERG in prostate cells can promote either luminal epithelial or mesenchymal cell fates depending on the status of the PI3K/AKT signaling pathway. Phosphorylation of ERG by ERK is important for oncogenic activity and can be regulated by the TLR4 signaling pathway. Here we found that the PI3K/AKT pathway not only regulated how ERG promoted distinct cell types within prostate cells, but also altered the positive-feedback loops that drove ERG phosphorylation. Activation of AKT signaling switched the upstream pathway that promotes ERG phosphorylation from TLR4 to VEGF. Inhibition of the PI3K/AKT pathway in ERG-positive prostate cells resulted in loss of androgen receptor expression, gain of mesenchymal markers and loss of sensitivity to androgen receptor inhibition. Further, androgen depletion reduced PI3K/AKT activity while increasing MEK/ERK activity and relative ERG phosphorylation. In a xenograft model, single agent inhibition of TLR4 or VEGFA reduced ERG phosphorylation, tumor size, and luminal marker expression but increased mesenchymal marker expression. Combination TLR4/VEGFA inhibition reduced tumor size and reduced both luminal and mesenchymal markers. These findings suggest novel combinatorial treatments for ERG-positive prostate cancer.",
+      "doi": "10.1038/s41388-026-04035-w",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052234+00:00",
+      "journal": "Oncogene",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43145136",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "ERG function in prostate cells is regulated by distinct positive feedback loops depending on AKT signaling status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145136/"
+    },
     "doi:10.1038/s41388-026-04036-9": {
       "abstract": "Cancer therapies are commonly evaluated by target inhibition, pathway modulation, or initial tumor response, yet these measures do not reliably predict which treatments produce lasting disease control. Many pharmacodynamically active therapies produce transient benefit followed by relapse, while others achieve therapeutic durability despite comparable initial activity. This Perspective argues that durability is better explained by the behavior of the treated tumor system than by the depth of target suppression and distinguishes three modes of intervention behavior: buffered suppression, in which adaptive escape remains broadly accessible; adaptive constraint, in which future tumor states are narrowed without eradication; and collapse-dominant control, in which treatment drives a state transition that leaves few routes for persistence. Examples from targeted therapy, differentiation therapy, checkpoint blockade, and CAR-T therapy illustrate how the same modality can produce different intervention behaviors depending on tumor biology. A prospective sequence is also proposed for testing which behavior a candidate therapy is likely to induce.",
       "doi": "10.1038/s41388-026-04036-9",
@@ -59573,6 +59817,30 @@
       "tier": "oncology",
       "title": "Venetoclax promotes expansion of effector-like exhausted CD8⁺ T cells and enhances anti-PD-1 efficacy in venetoclax-resistant AML.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43103984/"
+    },
+    "doi:10.1038/s41388-026-04067-2": {
+      "abstract": "Solute carrier (SLC) proteins-particularly members of the SLC13 subfamily-are central to the cellular transport of metabolites. Despite this, the role of SLC13A3 in cancer biology remains poorly defined. Palmitoylation, an emerging post-translational modification, has been shown to influence the stability of target proteins. In this study, we find that SLC13A3 is overexpressed in colorectal cancer (CRC) tissues and that its protein stability is regulated by the palmitoyltransferase ZDHHC9. Functionally, SLC13A3 enables the covalent itaconation of β-catenin, which enhances β-catenin stability and contributes to tumor development. Notably, β-catenin itaconation enhances SLC13A3 expression, establishing a self-reinforcing SLC13A3-itaconate-β-catenin positive feedback loop. In addition, suppression of SLC13A3 disrupts iron homeostasis, triggering iron-dependent lipid peroxidation and ferroptosis, while activation of this feedback axis significantly reduces tumor cell susceptibility to ferroptosis. Collectively, our findings indicate that elevated SLC13A3 expression drives CRC progression by stabilizing β-catenin and suppressing ferroptotic cell death.",
+      "doi": "10.1038/s41388-026-04067-2",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052230+00:00",
+      "journal": "Oncogene",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43145137",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "SLC13A3 palmitoylation fuels a β-catenin-itaconation amplification loop to suppress ferroptosis and drive colorectal cancer progression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145137/"
     },
     "doi:10.1038/s41388-026-04069-0": {
       "abstract": "RNA-binding motif proteins (RBMs) are pivotal regulators of post-transcriptional gene expression, yet how they coordinate lipid metabolic reprogramming with metastatic progression in gastric adenocarcinoma (GAC) remains insufficiently defined. Here, using a targeted siRNA screen of 40 RBM family members under oleic acid-sensitized lipid droplet conditions, we identify RBM22 as a dominant determinant of lipid droplet (LD) accumulation in GAC. RBM22 depletion robustly diminished LD abundance across multiple GAC cell lines, whereas RBM22 overexpression enhanced lipid storage. Targeted quantification of selected long-chain fatty acids further showed that RBM22 knockdown significantly decreased the cellular abundance of C16:0, C16:1n7, C18:0, and C18:1n7. Clinically, RBM22 was upregulated in primary GAC tissues and further enriched in peritoneal metastatic lesions. High RBM22 expression was positively associated with PLIN2 expression and unfavorable overall survival. Mechanistically, RBM22 binds to TRRAP mRNA and contributes to maintaining its stability and abundance, thereby sustaining TRRAP enrichment at the SREBF1 promoter and supporting SREBF1 transcription. Collectively, our data uncover an RBM22-TRRAP-SREBF1 axis that couples SREBF1-driven lipogenesis to lipid anabolic adaptation during peritoneal dissemination and colonization, highlighting this pathway as a metabolic dependency and therapeutic vulnerability in GAC.",
@@ -61646,6 +61914,31 @@
       "title": "Bioelectric signalling: mechanisms, biological functions, diseases, diagnosis and therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43073255/"
     },
+    "doi:10.1038/s41392-026-03128-y": {
+      "abstract": "Respiratory viruses, including coronaviruses, influenza viruses, and pneumoviruses, remain a major global health threat, driving seasonal epidemics and sporadic pandemics with substantial morbidity and mortality. Vaccines have markedly reduced severe disease and public health burden, and the rapid deployment of COVID-19 vaccines demonstrated the capacity of modern platforms to accelerate responses to emerging pathogens. Current vaccines, however, still face persistent challenges, including antigenic evolution driving immune escape, limited durability of protection, and the unpredictable emergence of novel pathogens. Advances in virology, immunology, and structural biology have elucidated the molecular basis of viral entry, transmission, and host immunity, providing an essential foundation for rational vaccine design. Concurrent innovations in antigen engineering, delivery platforms, adjuvants, and artificial intelligence (AI) are accelerating next-generation vaccines with improved breadth, durability, and adaptability. In this Review, we integrate virological, immunological, and technological perspectives to provide a comprehensive overview of respiratory virus vaccines. We critically examine persistent challenges such as antigenic evolution, immune imprinting, and the mucosal-immunity gap. We highlight emerging strategies to enhance breadth, potency, and durability, and discuss how key technological advances are reshaping future vaccine development. Collectively, these insights offer a roadmap for next-generation vaccine development and strengthened preparedness against seasonal epidemics and future pandemics.",
+      "doi": "10.1038/s41392-026-03128-y",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052123+00:00",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-07",
+      "pmid": "43145073",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Vaccines against respiratory viruses: current status, challenges and future prospects.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145073/"
+    },
     "doi:10.1038/s41392-026-03133-1": {
       "abstract": "Chimeric antigen receptor T-cell (CAR-T) therapy has transformed the treatment of hematological malignancies; however, ex vivo manufacturing remains limited by individualized production, treatment delays, high costs, and complex cellular processing. In vivo CAR engineering offers an alternative by delivering CAR-encoding genetic material directly to endogenous immune cells, replacing the manufacture of predefined cellular products with targeted gene delivery. Therapeutic activity is determined by a sequence of interrelated processes, including vector biodistribution, target-cell programming, CAR expression, antigen-driven activation, cellular expansion, and subsequent persistence, contraction, or reprogramming following repeat dosing. Integrating viral vectors can enable durable CAR expression and sustained immune surveillance, whereas transient RNA-based platforms provide greater reversibility and dosing flexibility but may require repeated administration. Preclinical studies and early clinical investigations have demonstrated the feasibility of in vivo CAR engineering, particularly for hematological malignancies and autoimmune diseases. By contrast, applications targeting fibrosis and solid tumors remain predominantly at the preclinical stage. Clinical translation remains constrained by limited immune-cell selectivity, off-target biodistribution, inconsistent intracellular delivery, platform-dependent persistence, genomic and inflammatory risks, immunity to repeat dosing, and unresolved manufacturing and regulatory challenges. Disease context determines the required duration and controllability of CAR activity, ranging from sustained immune surveillance to transient target-cell depletion. Emerging approaches extend in vivo programming to natural killer cells, macrophages, and regulatory T cells, while broadening its scope beyond CAR expression to include TCR engineering, gene editing, cytokine programming, and cell-state modulation. This review integrates engineering, pharmacological, disease-specific, and translational perspectives to evaluate the current evidence and identify the requirements for reproducible clinical translation of in vivo CAR-based therapies.",
       "doi": "10.1038/s41392-026-03133-1",
@@ -61670,6 +61963,30 @@
       "tier": "core",
       "title": "In vivo chimeric antigen receptor T-cell therapy: engineering platforms and clinical translation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132778/"
+    },
+    "doi:10.1038/s41392-026-03139-9": {
+      "abstract": "Therapeutic cancer vaccines for prostate cancer (PCa) face challenges associated with Th2-biased immune escape and insufficient activation of antigen-specific T cell responses. Here, we report a modular lipid nanoparticle (LNP) vaccine platform that presents the BCG-derived TLR4 agonist DnaK on the nanoparticle surface while encapsulating the TLR9 agonist CpG-ODN and PCa-associated antigens within the LNP core. This rationally designed dual-adjuvant configuration enables concurrent TLR4/TLR9 engagement on dendritic cells (DCs), a key event that synergistically amplifies downstream signaling cascades, leading to markedly enhanced IL-12 secretion and robust Th1 polarization. In vivo, DnaK-CpG-LNP vaccine exhibited superior lymph node-targeting efficiency and significantly augmented DC uptake compared with conventional LNPs. Notably, therapeutic vaccination achieved complete tumor regression in 60% of PCa-bearing mice, with high biosafety and durable immunological memory that conferred complete protection against tumor rechallenge. Mechanistically, T-cell receptor analysis revealed a significant clonal expansion of dominant antitumor T-cell populations. Long-term immune monitoring confirmed robust and persistent antitumor immunity, characterized by the persistence of both tissue-resident memory T cells (TRM) and effector memory T cells (TEM), which may contribute to long-term immune surveillance against tumor recurrence. Collectively, these findings establish a dual-adjuvant strategy with nanoparticle engineering, and this study provides a potent strategy for suppressing PCa progression, highlighting its significant potential for clinical translation.",
+      "doi": "10.1038/s41392-026-03139-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052118+00:00",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-07",
+      "pmid": "43145111",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Dual-adjuvant lipid nanoparticle vaccine elicits potent antitumor immunity in prostate cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145111/"
     },
     "doi:10.1038/s41392-026-03159-5": {
       "abstract": "The renin-angiotensin system (RAS) functions as a checks-and-balances system, coordinating cardiovascular homeostasis through the interaction of classical and non-classical signaling axes. Under pathological activation, the classical angiotensin-converting enzyme (ACE)/angiotensin (Ang) II/Ang II type 1 receptor (AT₁R) axis promotes vasoconstriction, inflammation, oxidative stress, fibrosis, and maladaptive remodeling, thereby contributing to vascular injury, hypertension, cardiomyopathy, and heart failure (HF). In parallel, counter-regulatory branches-including the ACE2/Ang-(1-7)/Mas receptor, Ang-(1-9)/AT₂R, alamandine/Mas-related G-protein-coupled receptor D, Ang IV/AT₄R, and apelin/Elabela-apelin receptor axes-can exert vasodilatory, anti-inflammatory, and anti-fibrotic effects that preserve endothelial integrity and maintain myocardial function, although these actions are context-dependent. Together, these axes form a regulatory network essential for cardiovascular balance but susceptible to disruption under pathological stress. This review synthesizes evidence from the cardiac, vascular, renal, and immune systems to demonstrate that physiological functions and disease phenotypes are determined not by the absolute activity of any single RAS axis, but by the balance between classical and non-classical signaling. Current RAS-targeted therapies (ACE inhibitors, AT₁R blockers, AT₁R-neprilysin inhibitors, and mineralocorticoid receptor antagonists) effectively lower blood pressure and reduce mortality in HF with reduced ejection fraction, although substantial therapeutic gaps remain in conditions such as HF with preserved ejection fraction and resistant hypertension. Emerging strategies range from upstream suppression of hepatic angiotensinogen with zilebesiran to pathway-directed approaches such as AT₂R agonism with C21 and ACE2 augmentation with GSK2586881. Therefore, future therapeutic success depends on defining when, where, and in whom each RAS axis should be modulated, and on translating this knowledge into precision, context-specific interventions.",
@@ -63387,6 +63704,30 @@
       "tier": "oncology",
       "title": "Lethal clinical outcome and fibrotic contexture in refractory urothelial carcinoma harboring CCND1 amplification or Cyclin D1 overexpression.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106618/"
+    },
+    "doi:10.1038/s41416-026-03674-w": {
+      "abstract": "ALK tyrosine kinase inhibitors have markedly improved the outcomes of ALK-positive non-small cell lung cancer (NSCLC) patients. Here, we explore the clinical utility of liquid biopsies (LBs) for the management of these patients. We conducted an open-label, single-arm, phase II multicenter clinical trial (NCT04223596) including 30 ALK-positive NSCLC patients treated with brigatinib. Tumor tissue and LB fractions were analyzed. Clinical endpoints included overall response rate (ORR), progression-free survival (PFS), and overall survival (OS). The ORR was 90.0%. ALK fusion variants were detected in all tumor samples, predominantly variants 1 and 3. LB identified concordant variants and additional fusions. At baseline, elevated ctDNA levels ( > 1% MAF) correlated with significantly worse outcomes (HR-PFS:9.3, 95%CI 1.6-53; HR-OS:6.9, 95%CI 1.2-39). Similarly, high platelet counts ( > 400×10⁹/L) were associated with inferior survival (HR-PFS:4.2, 95%CI 1.5-12; HR-OS:4.2, 95%CI 1.4-13). TP53 pathogenic variants were frequent (43%) and associated with a trend towards shorter survival. At disease progression, 28.6% of samples carried secondary ALK mutations, although no actionable resistance alterations were detected. LB proved a valuable complement to tissue-based testing, enabling detection of fusion variants and co-occurring alterations. ctDNA and hematological parameters emerged as robust non-invasive biomarkers to refine risk stratification.",
+      "doi": "10.1038/s41416-026-03674-w",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052112+00:00",
+      "journal": "British Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43145132",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Non-invasive prognostic biomarkers in ALK-rearranged NSCLC under first-line ALK-TKI therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145132/"
     },
     "doi:10.1038/s41416-026-03675-9": {
       "abstract": "Expectant observation is standard for small infantile neuroblastomas, but expanding it to larger, anatomically complex (International Neuroblastoma Risk Group [INRG] L2) tumours is restricted to avoid overlooking MYCN amplification (MNA). We investigated whether a liquid biopsy-guided strategy could safely expand surveillance to this higher-risk cohort by non-invasively excluding MNA. In the prospective JN-L-16 study, we enrolled infants ( < 18 months) with localised neuroblastoma (INRG L1/L2). MYCN status was determined solely via serum-based quantitative PCR. Patients classified as non-MNA by the serum-based assay underwent active surveillance without initial tumour tissue sampling. The primary endpoint was progression-free survival (PFS) (UMIN000019894). All 46 enrolled patients were non-MNA via liquid biopsy. Forty-one patients (89%) avoided surgical or cytotoxic intervention, with 38 demonstrating tumour regression or stabilisation. The 1-year PFS was 86.8% (95% confidence interval [CI]: 75.5%-94.9%), significantly exceeding the historical benchmark (p = 0.046). Although six patients experienced progression, all were salvaged or underwent spontaneous regression. The 1-year overall survival was 100%. These findings support the feasibility of using serum-based MYCN assessment to guide active surveillance in carefully selected infants with localised NB, including those with L2 tumours. This approach may reduce surgical and cytotoxic intervention while allowing timely intervention for early progression.",
@@ -76213,6 +76554,30 @@
       "title": "Marine primary production enhances removal of hydrophobic organic contaminants from Eurasian Arctic shelf waters.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42919857/"
     },
+    "doi:10.1038/s41467-026-78868-0": {
+      "abstract": "Cancer progression is frequently accompanied by systemic inflammation and host-wide disturbances, including neuroinflammation-associated cognitive impairment, yet interventions that simultaneously target tumor growth and host dysfunction remain limited. Here we show that a ketogenic diet suppresses tumor growth while improving emotional and cognitive deficits in tumor-bearing mice. The diet elevates circulating and intratumoral uridine and enriches Flavonifractor plautii, a gut bacterium that contributes to host uridine availability. In tumor cells and patient-derived organoids, uridine cooperates with β-hydroxybutyrate to promote cytosolic DNA accumulation and activate cGAS-Sting signaling, consistent with enhanced antitumor immune activity. In parallel, ketogenic diet, uridine supplementation and F. plautii transplantation reduce systemic and hippocampal inflammatory readouts and improve neurobehavioral phenotypes. These findings identify a diet-microbiota-metabolite axis that links ketogenic metabolism to tumor immune signaling and reduced peripheral-to-brain inflammation in preclinical cancer models.",
+      "doi": "10.1038/s41467-026-78868-0",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052378+00:00",
+      "journal": "Nature Communications",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-02",
+      "pmid": "43145064",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 39,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Ketogenic diet stimulates tumor cGAS-Sting pathway and attenuates systemic inflammation via Flavonifractor plautii derived uridine.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145064/"
+    },
     "doi:10.1038/s41467-026-78877-z": {
       "abstract": "The photic environment is a key driver of fish ecology that shapes adaptations to aquatic habitats. The evolutionary history of these adaptations, however, is difficult to trace. Melanosomes, melanin-rich organelles, offer unique insights into physiology and ecology and often fossilise. Here, we present a comparative analysis of melanosomes from extant and fossil fishes to trace the evolution of ecological and physiological adaptations through deep time. Melanosomes from internal tissues of extant fishes exhibit highly conserved geometries in all major taxonomic groups examined, indicating persistent functional constraints during evolution. Larger, more abundant melanosomes in lungfish likely reflect adaptations that underpin the vertebrate water-to-land transition. In contrast, eye melanosomes exhibit lineage-specific patterns. Bony fishes possess cylindrical eye melanosomes associated with retinomotor movements, photoreceptor protection, and improved visual acuity, whereas jawless and cartilaginous fishes possess only spheroidal melanosomes, consistent with visual sensitivity and alternative light-regulation strategies including pupillary modulation. These taxonomic differences are preserved in fossils from the late Carboniferous Mazon Creek biota, indicating that links between melanosome morphology and function were established during the early evolutionary history of these lineages in the Ordovician, approximately 445 million years ago. Early innovations in melanin biology uniquely facilitated vertebrate sensory evolution and ecological diversification.",
       "doi": "10.1038/s41467-026-78877-z",
@@ -76398,6 +76763,31 @@
       "tier": "cross",
       "title": "Signaling by RasG12V requires EGFR function in vivo to trigger full downstream pathway activation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43069211/"
+    },
+    "doi:10.1038/s41467-026-78947-2": {
+      "abstract": "Precision oncology requires accurate molecular insights, yet obtaining these directly from genomics is costly and time-consuming for broad clinical use. Predicting complex molecular features and patient prognosis directly from routine whole-slide images (WSIs) remains a major challenge for current deep learning methods. Here we introduce PathLUPI, which uses transcriptomic privileged information during training to extract genome-anchored histological embeddings, enabling effective molecular prediction using only WSIs at inference. Through extensive evaluation across 49 molecular oncology tasks using 11,361 cases from 20 cohorts, PathLUPI demonstrates superior performance compared to conventional methods trained solely on WSIs. Crucially, it achieves an area under the receiver operating characteristic curve of at least 0.80 across 18 biomarker prediction and molecular subtyping tasks, and a concordance index of at least 0.70 across survival cohorts spanning five major cancer types. Moreover, PathLUPI embeddings reveal distinct cellular morphological signatures associated with specific genotypes, whose spatial fidelity is substantiated in representative high-resolution spatial transcriptomics samples. By effectively encoding molecular context to refine WSI representations, PathLUPI offers a strategy to bridge molecular insights with routine pathology workflows for wider clinical application.",
+      "doi": "10.1038/s41467-026-78947-2",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052264+00:00",
+      "journal": "Nature Communications",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-02",
+      "pmid": "43145068",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "machine_learning"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Genome-anchored foundation model embeddings improve molecular prediction from histology images.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145068/"
     },
     "doi:10.1038/s41467-026-78949-0": {
       "abstract": "",
@@ -76666,6 +77056,30 @@
       "tier": "cross",
       "title": "COVID-19 Vaccination around ICI initiation and survival in lung, kidney, and melanoma.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43132781/"
+    },
+    "doi:10.1038/s41467-026-79069-5": {
+      "abstract": "Although regulatory T (Treg) cells are vital for immune homeostasis and prevention of autoimmunity, they also exert an essential role in promoting tumor development. The mechanisms explaining why Treg cells remain functional in the hostile tumor microenvironment, while their effector counterparts become exhausted, remain incompletely understood. Here, we demonstrate that Treg-cell-specific deletion of Rbpj, the master transcription factor regulating Notch signaling, reduces tumor burden in mice. This is associated with the induction of an exhausted phenotype characterized by marked PD-1 upregulation. PD-1 deletion in Rbpj-deficient Treg cells reverses their exhausted phenotype and restores their tumor-promoting function. Finally, pharmacological inhibition of Rbpj using a novel small molecule promotes Treg cell exhaustion and reduces tumor growth. Collectively, our findings indicate that Notch-Rbpj signaling may act as an immune checkpoint pathway that hinders Treg exhaustion in tumors.",
+      "doi": "10.1038/s41467-026-79069-5",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052326+00:00",
+      "journal": "Nature Communications",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-02",
+      "pmid": "43145080",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Rbpj restrains regulatory T cell exhaustion in tumors.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145080/"
     },
     "doi:10.1038/s41467-026-79105-4": {
       "abstract": "Germline mutations in PARN cause dyskeratosis congenita (DC), an inherited bone marrow failure syndrome characterized by multilineage cytopenia and progression to myeloid disease. The mechanisms underlying this malignant transformation have not been fully elucidated. Here we show, using a loss-of-function CRISPR-Cas9 zebrafish parn mutant, hematopoietic stem and progenitor (HSPC) expansion and reduced mature hematopoietic cells across various lineages. Cholesterol biosynthesis was transcriptionally activated; a finding recapitulated in patient-derived iPSCs with PARN mutations. Inhibiting cholesterol biosynthesis rescued HSPC expansion and anemia in parn mutants. Concurrent myeloid differentiation therapy or Wnt inhibition reduced HSPCs to varying degrees. We further demonstrate a role for activated Erk signaling in impairing erythrocyte differentiation and show robust rescue with trametinib treatment. Overall, our findings uncover unrecognized roles for Parn in regulating cholesterol metabolism and Erk signaling and provide preclinical evidence for targeting these pathways to restore hematopoiesis in DC.",
@@ -95884,6 +96298,54 @@
       "title": "Association of cancer patient navigation with referral, treatment timeliness and survival among individuals with lung cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43122958/"
     },
+    "doi:10.1093/jncics/pkag136": {
+      "abstract": "Previous studies showed that sarcomas are among the childhood cancers with modest survival improvements. The aim of this study was to examine long-term trends in survival of children with sarcomas using a regional, population-based, cancer registry in Japan. All patients in the Osaka Cancer Registry aged younger than 15 years diagnosed with sarcomas during 1976-2015 and followed up to the end of 2020 were included. The primary outcome of interest was overall survival (OS) 5 years after diagnosis. Cox proportional hazards regression models were used to estimate the impact of diagnosis period on OS. A total of 669 patients were analyzed. For all diagnostic groups combined, 5-year OS increased from 55% (95% confidence interval (CI) 48-62%) in 1976-1985 to 73% (95% CI 65-80%) in 2006-2015. The association between recent diagnosis periods and decreased mortality risk was observed for the osteosarcoma (n = 190) and rhabdomyosarcoma (n = 204) groups, but not for the other sarcoma group (n = 275) (adjusted hazard ratio (95% CI) for 2006-2015 with 1976-1985 as the reference: 0.17 (0.07-0.42) for osteosarcoma, 0.44 (0.23-0.84) for rhabdomyosarcoma, and 0.57 (0.30-1.09) for other sarcomas). This trend became the most pronounced in the latest period. Survival of children with sarcomas improved over time, even with the differences in survival improvement by diagnostic group.",
+      "doi": "10.1093/jncics/pkag136",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052227+00:00",
+      "journal": "JNCI Cancer Spectrum",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-04",
+      "pmid": "43145999",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Survival trends of children with sarcomas over four decades: An observational study in Osaka.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145999/"
+    },
+    "doi:10.1093/jncics/pkag138": {
+      "abstract": "Chemotherapy-related adverse events are relevant to healthcare professionals, patients, and regulators. The Patient-Reported Outcomes version of the Common Terminology Criteria for Adverse Events (PRO-CTCAE) captures the patient experience with adverse events, but analysis methods remain limited. How diet influences patient-reported adverse events is a knowledge gap. This overview presents five distinct hypotheses about associations between diet and PRO-CTCAE outcomes. We used the Focus on Reducing Dose-limiting Toxicities in Colon Cancer with Resistance Exercise (FORCE) trial to examine associations between diet and chemotherapy-induced peripheral neuropathy (CIPN) in colon cancer survivors receiving oxaliplatin (n=132). Diet quality at study enrollment was defined using the Alternative Healthy Eating Index-2010 from a 127-item food frequency questionnaire. The PRO-CTCAE was collected at each chemotherapy cycle. The statistical analyses, clinical relevance, strengths, and limitations of each of the following hypotheses are presented, specifically examining if diet quality is associated with: (1) incident CIPN; (2) the collective symptomatic burden of CIPN; (3) the time to the onset of CIPN; (4) CIPN severity trajectories; and (5) differences in the distribution of CIPN severity. This overview presents five hypotheses and corresponding methods that may inform the design and analysis of future studies designed to understand the relationship between diet and chemotherapy-related adverse events.",
+      "doi": "10.1093/jncics/pkag138",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052223+00:00",
+      "journal": "JNCI Cancer Spectrum",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-04",
+      "pmid": "43146003",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Methodology and visualization for longitudinal patient-reported outcomes associated with nutrition in oncology trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146003/"
+    },
     "doi:10.1093/neuonc/noag077": {
       "abstract": "Central nervous system (CNS) tumors pose a major global health challenge, particularly in low- and middle-income countries (LMICs), where outcomes remain disproportionately poor. The global CONCORD-3 study (Lancet Oncology) highlighted stark disparities in five-year survival (2010-2014): from ∼15% in Thailand to 46% in Japan among adults, and from ∼ 80% in Denmark to < 40% in Brazil among children. Limited access to specialized pathology and molecular diagnostics in LMICs results in diagnostic uncertainty and restricted treatment options. DNA methylation-based tumor classification, has revolutionized CNS tumor diagnosis and got incorporated into the 2021 world health organization (WHO) CNS5 classification. However, its accessibility, feasibility, and performance in LMICs remain insufficiently explored. Importantly, several ethnic groups common in LMICs are underrepresented in current reference datasets. To address this, the Molecular Neuro-Pathology (MNP) Outreach Consortium was launched in Heidelberg, partnering with 11 countries-including nine LMICs from Asia, Africa, and South America. Early insights from Brazil, Jordan and Argentina, show methylation profiling changing diagnosis in up to 25% cases. Gains are greatest in pediatric and adolescents and young adults (AYA) populations. In addition, it reduced the designation of not otherwise specified (NOS) from 51.3% to 8.8% across 476 CNS tumours in Brazil.",
       "doi": "10.1093/neuonc/noag077",
@@ -100299,7 +100761,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 41,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Review"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -102163,6 +102626,30 @@
       "title": "Impact of ozone on paediatric peri-operative adverse events in the context of the 'Fremantle Doctor': a prospective cohort study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43074469/"
     },
+    "doi:10.1111/anae.70467": {
+      "abstract": "Trauma systems are complex sociotechnical networks. However, there is a lack of evidence to inform the determinants of appropriate trauma care in global health practice. This study aimed to understand the key predictive factors for outcomes after trauma, accounting for such complexity, through a detailed statistical analysis of a worldwide trauma laparotomy dataset. This was a planned secondary analysis of the GOAL-Trauma study, an international multicentre prospective observational study of 1769 patients across 51 countries who underwent a trauma laparotomy. The primary outcome was 30-day in-hospital mortality. Sankey diagramming was used to determine secondary morbidity outcome metrics. Structural equation modelling was used to identify patient- and system-level factors associated with these outcomes. The provision of anaesthesia by a non-physician anaesthetic provider was a significant predictor of postoperative mortality (relative to a consultant anaesthetist, OR 1.10, 95%CI 1.02-1.19, p = 0.016). Other predictors were ASA physical status (OR 1.16, 95%CI 1.09-1.23, p < 0.001); Injury Severity Score (per 10 unit increase, OR 1.05, 95%CI 1.03-1.07, p < 0.001); and systolic blood pressure on arrival (per 10 mmHg increase, OR 0.95, 95%CI 0.94-0.96, p < 0.001). For unplanned relook laparotomy and postoperative organ support, additional significant predictors included grade of surgeon and injury type. Overall, 83.5%-98.2% of variance across all outcomes remained unexplained through modelling. Multiple patient- and system-level elements were identified as predictors for mortality in trauma laparotomy but only level of anaesthetic provider was a readily modifiable factor. The majority of variance for key outcomes in trauma care remains unaccounted for. A focus towards senior anaesthesia provision is paramount to achieve improvements in global trauma care.",
+      "doi": "10.1111/anae.70467",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052079+00:00",
+      "journal": "Anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43144841",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Predictive factors for outcomes after trauma: a secondary analysis of the Global Outcomes After Laparotomy (GOAL) Trauma-study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144841/"
+    },
     "doi:10.1111/anae.70468": {
       "abstract": "",
       "doi": "10.1111/anae.70468",
@@ -102186,6 +102673,30 @@
       "tier": "specialist",
       "title": "Gender-related differences in attitudes to and self-reported practice of awake tracheal intubation: a secondary analysis of an international survey.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43068886/"
+    },
+    "doi:10.1111/anae.70470": {
+      "abstract": "Post-induction hypotension is common in older patients and is associated with adverse outcomes. While remimazolam and etomidate may offer haemodynamic advantages over propofol, previous studies have yielded conflicting results. In this single-centre, randomised, patient- and assessor-blind trial, adults aged ≥ 80 y undergoing non-cardiac surgery were allocated randomly to anaesthesia induction with propofol, remimazolam or etomidate. The primary outcome was the incidence of post-induction hypotension, defined as mean arterial pressure < 65 mmHg for ≥ 1 min from induction-to-surgical skin incision. Data were analysed from 209 patients. Post-induction hypotension occurred in 27/70 (39%), 9/70 (13%) and 13/69 (19%) patients allocated to the propofol, remimazolam and etomidate groups, respectively (p 30% from baseline was also less frequent with remimazolam and etomidate. Remimazolam (24/70, 34%) and etomidate (29/69 42%) reduced vasopressor requirements compared with propofol (43/70, 61%). Postoperative complications did not differ among groups. In adults aged ≥ 80 y, remimazolam and etomidate significantly reduced the incidence of post-induction hypotension compared with propofol. Remimazolam may offer the most favourable overall safety profile in terms of haemodynamic stability.",
+      "doi": "10.1111/anae.70470",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-07T15:53:12.052053+00:00",
+      "journal": "Anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-06",
+      "pmid": "43144702",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Effect of propofol, remimazolam and etomidate on post-induction hypotension in adults aged ≥ 80 y: a randomised clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43144702/"
     },
     "doi:10.1111/anae.70471": {
       "abstract": "",
