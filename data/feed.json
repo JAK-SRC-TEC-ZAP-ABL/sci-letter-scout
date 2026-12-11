@@ -1,12 +1,1077 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-10T20:18:18.101886+00:00",
+  "generated_at": "2026-12-11T10:25:37.030996+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Brain cancers rewire their metabolism to fuel growth and are supported by neuronal activity. In this issue of Cell, Abdullah et al. show that these paradigms are linked through a mechanism resembling an inborn error of metabolism. Metabolites secreted by tumors directly stimulate nearby neurons, in turn promoting cancer aggressiveness.",
+      "doi": "10.1016/j.cell.2026.10.043",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929799+00:00",
+      "journal": "Cell",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43166463",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 39,
+      "publication_types": [
+        "Journal Article",
+        "Comment"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Glioma metabolism rewires neuron-tumor communication to promote tumor growth.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166463/"
+    },
+    {
+      "abstract": "Antioxidant supplementation during active cancer treatment is generally discouraged because it may interfere with oxidative stress (OxS)-mediated therapeutic effects. However, the prognostic significance of OxS before and after treatment remains unclear. We examined whether systemic OxS measured near the time of colorectal cancer (CRC) diagnosis was associated with survival outcomes. Incident CRC cases were identified from two population-based cohorts. Systemic OxS was assessed using urinary 5-F2t-isoprostane (5-F2t-IsoP), a stable and specific biomarker of lipid peroxidation. Associations with overall and CRC-specific survival were evaluated using Cox proportional hazards and Fine-Gray competing-risk models, respectively. Among 143 patients with urine samples collected within 2 years before diagnosis, lower urinary 5-F2t-IsoP levels were significantly associated with poorer overall survival (log-rank p = 0.006) and CRC-specific survival (p = 0.004). These associations remained significant after adjustment for clinicopathological and treatment variables. For example, relative to the median biomarker level, adjusted hazard ratios (95% confidence intervals) for overall mortality at the 10th and 90th percentile were 1.77 (1.12-2.78) and 0.95 (0.66-1.35), respectively (p for overall association = 0.01). No significant associations were observed among 968 patients with urine samples collected more than 2 years before diagnosis. Lower systemic OxS near the time of CRC diagnosis was associated with poorer overall and CRC-specific survival, suggesting potential prognostic value for systemic OxS in CRC.",
+      "doi": "10.1002/cam4.72533",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929784+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43158629",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Association of Systemic Lipid Peroxidation With Colorectal Cancer Survival: An Exploratory Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158629/"
+    },
+    {
+      "abstract": "Lung adenocarcinoma (LUAD) remains a leading cause of cancer-related mortality, with tumor metastasis and metabolic reprogramming driving its poor prognosis. This study aims to explore the role of SKP2 in driving aerobic glycolysis during LUAD progression. Bioinformatics analysis of TCGA data (via UALCAN) evaluated clinical correlations of SKP2/NOR1. Ectopic expression plasmids and siRNAs targeting SKP2 or NOR1 were utilized to evaluate their functional roles in LUAD progression. The regulatory effect of SKP2 on NOR1 expression was evaluated using qRT-PCR, Western blot, and Immunohistochemistry. Colony formation assays, flow cytometry, wound healing assays, Transwell invasion assays, glucose assay kits, lactate assay kits, extracellular acidification rate (ECAR) assays, and xenograft experiments were utilized to measure the proliferation, apoptosis, migration, invasion, and glycolytic activity of LUAD cells in vitro and in vivo. NOR1 expression was reduced in LUAD tissues and correlated with poor survival, while SKP2 showed inverse trends. SKP2 promotes NOR1 ubiquitination and proteasomal degradation. Functionally, SKP2 knockdown inhibited LUAD growth, migration, invasion, and glycolysis, whereas NOR1 depletion reversed these effects. Mechanistically, SKP2-mediated NOR1 degradation enhanced glycolytic flux. In vivo, SKP2 silencing suppressed xenograft growth by enhancing NOR1 expression. This study identifies SKP2 as a novel E3 ligase for NOR1 degradation, establishing the SKP2/NOR1 axis as a critical regulator of LUAD growth through glycolytic reprogramming. Targeting this pathway may provide a therapeutic strategy against advanced LUAD.",
+      "doi": "10.1002/cam4.72398",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929782+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43162108",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "SKP2 Drives Aerobic Glycolysis and Growth in LUAD Through Ubiquitination and Degradation of NOR1.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162108/"
+    },
+    {
+      "abstract": "TP53 gene alterations, 17p deletion and TP53 mutations continue to be among the most powerful adverse prognostic factors in multiple myeloma (MM), despite their low frequency. However, the functional status of P53 may be disrupted by mechanisms other than coding-sequence abnormalities. To investigate this, we expanded the analysis across four dimensions (genetic, transcriptional, post-transcriptional and protein levels) of the P53 axis, assessing TP53 intronic variants, expression of P53-regulated and P53-regulating genes, P53-related microRNAs and P53 protein isoforms. Bone marrow samples from 150 newly diagnosed MM patients enrolled in the GEM2012 clinical trial were included. Random forest analysis identified a set of intronic variants, the miR-34, BRCA1 expression, and the short and TAp53β/γ P53 isoforms as highly important for disease relapse/progression across each P53 layer. This finding was supported by their significant impact on the PFS. We used integrative strategies to comprehensively evaluate the contribution to clinical outcomes of all the components of the P53 axis analyzed in this study. The optimal MOFA2 integrative model of the four P53 levels was established from seven latent factors, which explained approximately 30% of the variance in the DNA, RNA and miRNA layers. However, the protein dimension contributed minimally to the explained variance. Clustering based on these latent factors using the PAM algorithm identified three groups with distinct profiles in terms of PFS (p = 0.02). Our results highlight the potential of integrative strategies to analyze the different facets of P53. These may reveal other drivers of disease progression not captured by conventional approaches.",
+      "doi": "10.1002/hon.70299",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929590+00:00",
+      "journal": "Hematological Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43165284",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 60,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "machine_learning",
+        "clinical_trial",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Comprehensive Study of P53 in Multiple Myeloma Patients by the Combination of Target Multilayer Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165284/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1245/s10434-026-21072-7",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929705+00:00",
+      "journal": "Annals of Surgical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165105",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "ASO Author Reflections: Beyond Tumor Response: The Importance of Pretreatment Lateral Pelvic Lymph Nodes for Organ Preservation in Rectal Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165105/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1245/s10434-026-21074-5",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929702+00:00",
+      "journal": "Annals of Surgical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165106",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "ASO Author Reflections: Current Evidence on Same-Day Discharge after Mastectomy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165106/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1245/s10434-026-21075-4",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929699+00:00",
+      "journal": "Annals of Surgical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165107",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "ASO Author Reflections: Not All Clinically Node-Positive Invasive Breast Cancers are Created Equal.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165107/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.ygyno.2026.12.001",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929696+00:00",
+      "journal": "Gynecologic Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166294",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Corrigendum to \"Fertility-sparing treatment in uterine cancer: Oncological, reproductive and neonatal outcomes from a Nationwide PremEnCa cohort study\" [Gynecol. Oncol. 215 (2026) 226-233].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166294/"
+    },
+    {
+      "abstract": "GammaTile (GT), a form of brachytherapy utilizing cesium-131 seeds in a bioresorbable collagen tile, has gained popularity for recurrent intracranial tumors including high-grade meningioma. This study reports early experience utilizing GT in recurrent high-grade meningioma with a focus on perioperative safety and clinical applications. The STaRT Registry (NCT04427384) was queried for patients receiving GT for WHO Grade II-III meningiomas from January 2021 to January 2026. Patient demographics, procedure details, overall survival, recurrence, and adverse events (AEs) were analyzed. Forty-nine tumors from 44 patients (mean age 58 years, SD ± 14.7) across 20 institutions were included. Prior radiation included fractionated stereotactic radiosurgery (SRS) in 20 patients (45%), single fraction SRS in 15 (34%), and whole-brain radiotherapy in one (2%). Median tumor diameter was 4.4 cm (range 2.5-5.8). Gross total resection was achieved in 35 tumors (71%). One- and two-year overall survival (OS) were 86% and 54%, respectively. Karnofsky Performance Scale (KPS) < 80 was associated with shorter median OS (p = 0.019). Median time to local failure was 18 months, and tumor diameter < 3 cm was associated with local control (p = 0.013, 95% CI 0.031-0.661). Two patients (5%) developed asymptomatic adverse radiation effects (AREs), managed conservatively. Five AEs (11%) were reported, all CTCAE grade 3, with re-operations for surgical site infection. Three patients (7%) died from neurologic causes and five (11%) from systemic causes. GT for recurrent high-grade meningioma demonstrates favorable local control and safety, with low AREs. Greater survival and local control were associated with higher KPS and smaller tumor size, respectively.",
+      "doi": "10.1007/s11060-026-05894-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929658+00:00",
+      "journal": "Journal of Neuro-Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165066",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "GammaTile for recurrent high-grade meningioma: outcomes from a multicenter analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165066/"
+    },
+    {
+      "abstract": "Artificial Intelligence (AI) based algorithms are increasingly used for toxicity prediction after radiotherapy for pelvic tumors. Data scarcity is frequently cited as a major constraint on model performance. The aim of this study was to assess the feasibility of data-driven image based urinary toxicity prediction under realistic constraints of clinical data collection. Models were trained to predict urinary toxicity following magnetic resonance guided radiotherapy (MRgRT) using real-world data from the MOMENTUM study (NCT04075305): one of the largest available MRgRT cohorts. Learning curve analysis was performed by training on incrementally increasing dataset sizes to evaluate whether realistic dataset expansion could yield substantial performance improvements. Performance was assessed as the mean area under the receiver operating characteristic curve (AUROC), mean area under the precision-recall curve (AUPRC) and corresponding 95% confidence intervals (CI) across five runs. A maximum AUROC of 0.80 and AUPRC of 0.57 for urinary frequency and 0.74 and 0.41 for urinary urgency was achieved, providing a baseline for image based urinary toxicity prediction. Learning curve analysis demonstrated diminishing returns, with only marginal improvements in AUROC, ranging from 0.01 - 0.05, during sample size expansions from 309 to 618 patients (+36%). Routine MRgRT data contain predictive signal for image based urinary toxicity prediction, yet performance (in terms of AUROC) demonstrates diminishing returns early which suggests limitations beyond dataset size.",
+      "doi": "10.1016/j.ijrobp.2026.11.032",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929655+00:00",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166639",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Predicting Urinary Toxicity after MR-Linac Radiotherapy for Pelvic Tumors using Artificial Intelligence: A Learning Curve Analysis based on the MOMENTUM Dataset.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166639/"
+    },
+    {
+      "abstract": "Radiotherapy has undergone profound scientific and technological advancement over the past several decades, evolving into one of the safest, most extensively evidence-based, and most widely used treatments in oncology. Yet the language used to describe it has not kept pace. Persistent use of imprecise or outdated terminology, including words like \"near miss\" and \"toxicity,\" continues to shape public perception in ways that do not reflect radiotherapy's modern safety profile, precision, and curative potential. This gap between clinical reality and public understanding contributes to patient hesitancy, fear, and, in some cases, avoidance of an effective and often curative treatment option. In response, the Boards of the European Society for Radiotherapy and Oncology (ESTRO) and the American Society for Radiation Oncology (ASTRO) approved a joint initiative titled REFRAME (NextGen Cancer Language), charged with modernizing how radiotherapy is described to patients, clinicians, and the public. This position statement, issued on behalf of the REFRAME Steering Committee, outlines the initiative's rationale, objectives, governance structure, and methodology. Its principal aims are to understand how radiotherapy is currently perceived and communicated, identify terminology that reinforces negative or inaccurate perceptions, and develop multidisciplinary, evidence-informed recommendations for more balanced, patient-centered language. The initiative invites broad engagement from the radiation oncology community and allied specialties as this work proceeds.",
+      "doi": "10.1016/j.ijrobp.2026.10.023",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929652+00:00",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166640",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "REFRAME: A Joint ESTRO/ASTRO Initiative to Align the Language of Radiation Oncology with Contemporary Practice and Outcomes.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166640/"
+    },
+    {
+      "abstract": "Tumor-only serum cell-free DNA (cfDNA) sequencing can confuse clonal hematopoiesis with tumor signal. We characterized serial cfDNA findings from the phase 2 avelumab plus talazoparib trial in recurrent mismatch repair-proficient endometrial cancer. Eighty-four serum cfDNA samples from 32 patients were analyzed by tumor-only whole-exome sequencing with archival tumor OncoPanel matching, PPM1D and TP53 variant review, and retrospective exploratory exposure and outcome analyses. Truncating PPM1D variants compatible with clonal hematopoiesis (CH) occurred in 16 of 32 patients (50%), including 9 carriers with at least 2 distinct variants. In 13 of the 16 carriers, the first positive sample was collected after baseline, i.e., during treatment. PPM1D positivity was more frequent after any prior radiation (11 of 13 vs 5 of 19, odds ratio 15.4, 95% confidence interval [CI] 2.5-95.1, Fisher exact P = 0.003). TP53 review identified 9 tumor-concordant calls in 7 of 24 patients and 5 likely CH-associated calls in 3 patients. Baseline detection of putative tumor-derived cfDNA was associated with shorter time to progression (unadjusted hazard ratio [HR] 2.51, 95% CI 1.13-5.60). After adjustment for tumor burden and platinum-free interval, the HR was 1.77 (95% CI 0.78-4.04). Truncating PPM1D variants were frequent in serial tumor-only serum cfDNA although their cellular origin could not be definitely established without matched leukocyte sequencing. These findings highlight the importance of incorporating matched leukocyte sequencing and protocol-defined plasma collection into future correlative studies. ClinicalTrials.govNCT02912572.",
+      "doi": "10.1016/j.ygyno.2026.12.002",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929634+00:00",
+      "journal": "Gynecologic Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166295",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Truncating PPM1D variants in recurrent endometrial cancer: Correlative findings from a phase 2 trial of avelumab and talazoparib.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166295/"
+    },
+    {
+      "abstract": "Colorectal cancer (CRC) metastasis remains a major cause of mortality. Although bacterial dysbiosis has been widely implicated in CRC progression, the contribution of fungi is poorly understood. Here, we show that the commensal fungus Malassezia restricta (M. restricta) is enriched in CRC patients with metastasis. Further, M. restricta enhances tumor cell migration, invasion and metastasis both in vitro and in vivo. Mechanistically, M. restricta activates PI3K-AKT signaling, induces epithelial-mesenchymal transition (EMT) to promote CRC metastasis, which can be attenuated by pharmacologic inhibition of AKT. Metabolomic analyses implicate M. restricta-derived oleic acid, produced via the lipase Mrlip1, as a mediator of PI3K-AKT activation and EMT induction. These findings identify M. restricta as a contributor to CRC metastasis and suggest that targeting fungal-tumor interactions or their metabolites may represent a complementary therapeutic strategy.",
+      "doi": "10.1016/j.canlet.2026.219032",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929621+00:00",
+      "journal": "Cancer Letters",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166624",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Malassezia restricta promotes colorectal cancer metastasis through Mrlip1-mediated oleic acid generation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166624/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.esmoop.2026.108635",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929615+00:00",
+      "journal": "ESMO Open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165941",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article",
+        "Practice Guideline"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Thymic epithelial tumours: ESMO Clinical Practice Guideline for diagnosis, treatment and follow-up.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165941/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1001/jamaoncol.2026.5182",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929609+00:00",
+      "journal": "JAMA Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165167",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Large Pedunculated Axillary Mass in a Patient With Neurofibromatosis Type 1.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165167/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1001/jamaoncol.2026.5179",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929606+00:00",
+      "journal": "JAMA Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165199",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Target Trial Emulation After Accelerated Approval for Oncology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165199/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/S1470-2045(26)00679-0",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929603+00:00",
+      "journal": "The Lancet Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166516",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "England to introduce routine genomic liquid biopsy to identify cancers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166516/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/S1470-2045(26)00681-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929600+00:00",
+      "journal": "The Lancet Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166517",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Cervical cancer in the Caribbean.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166517/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/S1470-2045(26)00680-7",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929597+00:00",
+      "journal": "The Lancet Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166518",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Growing concerns over cancer medicines-related support.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166518/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.xgen.2026.101487",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929585+00:00",
+      "journal": "Cell Genomics",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166487",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 61,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Single-cell analysis of Barrett's esophagus and carcinoma reveals cell types conferring risk via genetic predisposition.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166487/"
+    },
+    {
+      "abstract": "Cuproptosis is a recently identified form of copper-dependent cell death implicated in tumor suppression and cancer therapy. Here, we identify metabolites associated with catecholamine metabolism as sensitizers of cuproptosis in cancer cells and tumors. Mechanistically, metabolites containing a catechol moiety-such as L-DOPA and dopamine-increase intracellular levels of monovalent copper (Cu+), likely by facilitating the reduction of divalent copper (Cu2+) to Cu+. Consequently, elevated Cu+ levels promote cuproptosis triggered by copper ionophores or radiotherapy. Conversely, inhibition of tyrosine hydroxylase (TH), the rate-limiting enzyme in catecholamine biosynthesis, confers resistance to cuproptosis. Treatment with FDA-approved catechol-containing metabolites (L-DOPA or dopamine) and/or with β-blockers (which elevate endogenous catecholamines through systemic feedback) sensitizes radioresistant tumors to radiotherapy, at least in part by enhancing cuproptosis. Our findings reveal a functional link between catecholamine metabolism and cuproptosis and suggest a therapeutic strategy to reverse tumor radioresistance by potentiating cuproptosis.",
+      "doi": "10.1016/j.cell.2026.11.024",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929576+00:00",
+      "journal": "Cell",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166480",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 61,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166480/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.accpm.2026.102017",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929563+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166675",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Editorial"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Silence is safe - until it isn't: speaking up about bullying, harassment and misconduct.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166675/"
+    },
+    {
+      "abstract": "Definitive conventional radiation therapy (RT) provides modest local control (LC) for unresectable soft tissue sarcoma (STS). To our knowledge, no prospective trials have evaluated dose-escalated ultrahypofractionated RT (UHFRT) for intact primary STS. We hypothesized that dose-escalated UHFRT for intact primary or metastatic STS could improve LC compared with historical conventional RT. In this single-institution prospective phase II trial, patients with unresectable primary or metastatic STS received up to 60 Gy in 3-8 fractions. The primary endpoint was 2-year patient-level LC. Secondary endpoints included toxicity, rates of complete response, progression free survival (PFS) and overall survival (OS). Forty-eight patients were enrolled, 16 with non-metastatic localized disease and 32 with metastatic disease; 46 completed protocol therapy. Median dose was 50 Gy in six fractions; median volume of treated disease was 356 cc. At a median follow-up of 56 months, five patients experienced local failure. The 2-year patient-level local control rate was 89.1% (95% CI, 79.9-98.2%). Acute grade ≥3 toxicity occurred in 4%. The 2-year cumulative incidence of late grade ≥3 toxicity was 24.4% (95% CI, 11.0-37.8%). Median PFS and OS were 6.1 and 19.8 months, respectively. UHFRT achieved high and durable LC in this prospective trial of patients with large intact primary and metastatic STS. Clinically significant late toxicity occurred in one-quarter of patients, demonstrating the importance of patient selection and normal-tissue sparing when using dose-escalated UHFRT.",
+      "doi": "10.1016/j.ijrobp.2026.11.031",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929561+00:00",
+      "journal": "International Journal of Radiation Oncology, Biology, Physics",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166638",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Phase 2 Clinical Trial of Ultrahypofractionated Radiotherapy for Soft Tissue Sarcomas.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166638/"
+    },
+    {
+      "abstract": "The tumor microenvironment (TME) is a dynamic ecosystem composed of heterogeneous cellular populations and intricate intercellular communication networks. Although tumor-associated macrophages (TAMs) are recognized as pivotal drivers of malignant progression, the regulatory mechanisms underlying exosome-mediated crosstalk between bladder cancer (BCa) cells and TAMs remain poorly understood. Here, we demonstrate that CCR4 is aberrantly overexpressed in BCa and correlates with poor patient prognosis. Mechanistically, the CCL17/CCR4 axis in BCa cells upregulates exosomal miR-513b-5p levels via Jak2-STAT3 signaling activation. These BCa-derived exosomes deliver miR-513b-5p to TAMs, where it suppresses TTC3 expression. This molecular cascade attenuates ubiquitin-mediated degradation of p-AKT in TAMs, thereby driving their M2 polarization. Strikingly, activated M2 macrophages in turn secrete CCL17, establishing a positive feedback loop that exacerbates BCa cell lung metastasis. Clinically, CCL17 and CCR4 were significantly upregulated in BCa tissues, with particularly elevated expression in specimens from patients with pulmonary metastases. Together, our findings reveal tumor-derived exosomal miR-513b-5p as a critical mediator of BCa progression via M2 polarization induction. This study uncovers a novel metastatic mechanism in BCa and highlights the therapeutic potential of targeting the CCL17-CCR4-miR-513b-5p axis to alleviate the immunosuppressive TME.",
+      "doi": "10.1016/j.tranon.2026.103144",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929547+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165948",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Tumor-derived exosomal miR-513b-5p-induced M2 polarization of TAM promotes bladder cancer metastasis via the CCL17/CCR4 axis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165948/"
+    },
+    {
+      "abstract": "Treatment-induced neuroendocrine prostate cancer (t-NEPC) is a lethal form of advanced prostate cancer that can emerge from adenocarcinoma under androgen receptor pathway inhibition, but tumor-cell states and regulators underlying this transition remain incompletely defined. Here, we analyzed longitudinal single-cell RNA sequencing data from the LTL331/331R patient-derived xenograft model across seven disease stages, comprising 32,269 tumor-cell transcriptomes from treatment-naive adenocarcinoma, post-castration regression, and relapsed NEPC. We identified an ARlow/NElow intermediate state that emerged after castration and before overt relapse, as well as two transcriptionally distinct terminal NEPC states marked by ASCL1high/FOXA2low and ASCL1low/FOXA2high programs. RUNX1T1 was induced in the intermediate state and remained elevated across both terminal states. RUNX1T1 enhanced NE-associated features and cell viability during enzalutamide treatment in V16D adenocarcinoma cells, whereas its knockdown in NCI-H660 cells reduced NE-associated transcriptional programs, proliferation, and survival and induced an enrichment of an intermediate-state gene signature. Chromatin interactome analysis linked RUNX1T1 to G9A/LASP1-containing chromatin repressor complexes. These findings identify an early and sustained RUNX1T1 expression pattern during treatment-associated NEPC progression and link RUNX1T1 to NE-associated transcriptional programs and NEPC cell survival. Together, these results suggest a role for RUNX1T1 in supporting NEPC-associated phenotypes and provide insights into the molecular regulation of NEPC progression.. Whether RUNX1T1 directly regulates lineage transitions, and how the associated chromatin proteins contribute, remain to be established.",
+      "doi": "10.1016/j.canlet.2026.219033",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929532+00:00",
+      "journal": "Cancer Letters",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166623",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "RUNX1T1 links treatment-induced lineage transition to maintenance of the neuroendocrine prostate cancer state.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166623/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1136/rapm-2026-108843",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929525+00:00",
+      "journal": "Regional anesthesia and pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167043",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Medial elbow sparing after supraclavicular block: anatomy, timing, and a practical remedy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167043/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.bja.2026.09.062",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929521+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167174",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Optimising positive end-expiratory pressure in acute respiratory distress syndrome. Response to Br J Anaesth 2026; 137: 1314-5.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167174/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.bja.2026.09.052",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929517+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167175",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Sugammadex hypersensitivity: contrasting Belgian and Japanese experiences reveal two potential sensitisation pathways with divergence between host-guest neoepitope and side-chain sensitisation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167175/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.bja.2026.09.048",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929513+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167177",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "The Video Classification of Intubation (VCI) score for videolaryngoscopy: accuracy and clinical utility remain uncertain. Response to Br J Anaesth 2026; 137: 307-8.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167177/"
+    },
+    {
+      "abstract": "Invasive lobular carcinoma (ILC) differs biologically from invasive ductal carcinoma (IDC) and has been associated with delayed recurrence. However, long-term patterns of breast cancer-specific mortality (BCSM) remain incompletely characterized. To evaluate the temporal association between histologic type and BCSM over extended follow-up. This population-based cohort study used the Surveillance, Epidemiology, and End Results program. Women diagnosed with stage I to III IDC or ILC between January 1990 and December 2012 were included. Data were analyzed from December 2025 to September 2026. The primary exposure was histologic type, categorized as IDC or ILC. Hormone receptor status was classified as positive, negative, or unknown. Covariates included age at diagnosis, year of diagnosis, race and ethnicity, tumor size, nodal status, tumor grade, surgery, radiation therapy, and chemotherapy. BCSM was the primary end point, with non-BCSM treated as a competing event. Cumulative incidence functions were estimated by histologic type. Fine-Gray models evaluated associations between histologic type and BCSM overall and by hormone receptor status, with the histologic type association allowed to vary across prespecified follow-up intervals. Among 616 562 women (median [IQR] age, 60 [50-71] years for IDC and 65 [54-75] years for ILC) there were 62 674 (10.2%) with ILC and 553 888 (89.8%) with IDC. Median (IQR) follow-up was 17.3 (13.3-22.0) years for IDC and 17.3 [13.3-21.9] years for ILC. Adjusted BCSM was lower for ILC than IDC at 5 years (7.2% vs 8.7%) but higher at 30 years (24.3% vs 21.0%). The adjusted subdistribution hazard ratio for ILC vs IDC was 0.79 (95% CI, 0.77-0.82) during follow-up years 0 to 5, 1.29 (95% CI, 1.25-1.34) after 5 years through 10 years, and 1.47 (95% CI, 1.31-1.65) after 20 years through 25 years. Associations differed by hormone receptor status; in hormone receptor-positive disease, adjusted BCSM was 5.7% vs 6.0% at 5 years and 21.3% vs 19.2% at 30 years for ILC vs IDC. In this cohort study of women with stage I to III breast cancer, ILC was associated with a distinct time-dependent pattern of BCSM compared with IDC, with lower early mortality overall followed by higher mortality during later follow-up. The prognostic significance of lobular histologic type differed by hormone receptor status, reflecting heterogeneous temporal patterns of clinical behavior. These findings support long-term prognostic assessment and survivorship strategies accounting for the distinct pattern of late mortality associated with ILC.",
+      "doi": "10.1001/jamaoncol.2026.5022",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929493+00:00",
+      "journal": "JAMA Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165169",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Time-Dependent Breast Cancer Mortality in Invasive Lobular vs Ductal Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165169/"
+    },
+    {
+      "abstract": "Previous studies have demonstrated an association between diabetes and pancreatic cancer (PC), potentially mediated by hyperinsulinemia, insulin resistance, chronic inflammation, and hyperglycemia. Prediabetes shares similar pathophysiological features with diabetes, but its association with PC remains inconclusive. To investigate the associations between longitudinal glycemic trajectories and PC risk. This retrospective cohort study with external validation used territory-wide health records from Hong Kong (January 2007-December 2022) and the UK Biobank (January 2006-December 2010) as a validation cohort. Adults 18 years and older with 1 or more recorded measurement of hemoglobin A1c (HbA1c) or fasting glucose (FG) were included. Individuals were followed up until PC, death, pancreatectomy, or study end. Exclusions were prior PC, immunoglobulin G4-related disease, prior pancreatectomy, and type 1 diabetes. Data were analyzed from March 2025 to October 2026. The primary exposure was baseline glycemic status: normoglycemia (HbA1c less than 5.7% and FG less than 100.9 mg/dL), prediabetes (HbA1c of 5.7% to 6.4% and/or FG of 100.9 to 124.3 mg/dL), or diabetes (diabetes International Classification of Diseases coding, antidiabetic medication use, HbA1c of 6.5% or greater, and/or FG of 126.1 mg/dL or greater). Secondary exposures were 3-year glycemic trajectories among individuals with prediabetes: reversion to normoglycemia, persistent prediabetes, or progression to diabetes. The primary outcome was incident PC, identified using diagnosis codes and/or histological information (pancreatic adenocarcinoma, neuroendocrine neoplasms/carcinomas, and other malignant pancreatic neoplasms). Multivariable Cox proportional hazards models were used to estimate adjusted hazard ratios (aHRs), adjusting for demographic characteristics, lifestyle factors, comorbidities, diabetes complications, and medications. As PC-associated new-onset glycemic abnormalities may precede diagnosis by up to 3 years, analyses were stratified by follow-up duration (less than 3 years vs 3 or more years). Of 2 366 603 patients included in the local cohort, 1 075 888 (45.5%) were male, and the median (IQR) age was 55.5 (45.1-65.3) years. PC occurred in 4796 individuals (0.2%) over a median (IQR) of 7.5 (3.5-11.2) years. The associations between glycemic status and PC risk varied by follow-up duration. Within the first 3 years, prediabetes (aHR, 1.96; 95% CI, 1.75-2.19) and diabetes (aHR, 4.39; 95% CI, 3.93-4.91) were associated with higher PC risk; this association was attenuated after 3 years (prediabetes: aHR, 1.23; 95% CI, 1.12-1.34; diabetes: aHR, 1.35; 95% CI, 1.22-1.51). Among individuals with prediabetes, persistent prediabetes (aHR, 1.42; 95% CI, 1.19-1.68) and progression to diabetes (aHR, 1.58; 95% CI, 1.28-1.94) at 3 years were associated with higher PC risk, whereas reversion to normoglycemia was not (aHR, 1.12; 95% CI, 0.87-1.45). The UK Biobank analysis supported the baseline findings but was underpowered to validate the trajectory findings. In this cohort study, prediabetes was independently associated with higher PC risk. These findings support further investigation of whether prediabetes reversal may reduce PC risk.",
+      "doi": "10.1001/jamaoncol.2026.5288",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929489+00:00",
+      "journal": "JAMA Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165171",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Glycemic Trajectories in Prediabetes and Pancreatic Cancer Risk.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165171/"
+    },
+    {
+      "abstract": "Hypofractionated radiotherapy (HFRT) remodels the tumor immune microenvironment (TIME), but the underlying metabolic crosstalk in microsatellite-stable (MSS) colorectal cancer (CRC) remains unclear. Here, we demonstrate that HFRT-exposed CRC cells upregulate the ketogenic enzyme HMGCS2 through the transcription factor KLF10, driving β-hydroxybutyrate (β-HB) accumulation in the TIME. This tumor-derived β-HB predominantly acts on monocyte-derived macrophages (MDMs), and this metabolic interaction dominates HFRT-induced antitumor immunity. Mechanistically, β-HB induces M1-like polarization of MDMs via lysine β-hydroxybutyrylation (Kbhb) at histone H3 lysine 27 (H3K27bhb), which epigenetically activates activator protein-1 (AP-1)-mediated proinflammatory programs to prime CD8+ T cells. Furthermore, we conducted a phase 2 clinical trial with the complete response (CR) rate as the primary endpoint. This study was registered at ClinicalTrials.gov (NCT07239466). The results show that combining HFRT with β-HB supplementation and immunochemotherapy achieved a CR rate of 70.4% while maintaining a favorable safety profile, supporting the translational potential of this therapeutic strategy.",
+      "doi": "10.1016/j.cmet.2026.11.010",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929480+00:00",
+      "journal": "Cell Metabolism",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166482",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 69,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Radiotherapy-induced tumor β-hydroxybutyrate reprograms macrophages for antitumor immunity.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166482/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.bja.2026.10.032",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929465+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167176",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Resedation risk of remimazolam after flumazenil reversal in older adults: a population pharmacokinetic and clinical scenario simulation study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167176/"
+    },
+    {
+      "abstract": "Precision oncology is challenging for patients without actionable biomarkers or with resistance to biomarker-directed therapies. Using real-world clinicogenomic data from breast cancer and pan-cancer cohorts, we developed a deep learning framework to measure patient similarity based on embedded tumor genomic profiles and associate patient subgroups with shared therapeutic outcomes. This framework recovered clinically meaningful patient clusters reflecting expected and previously unknown therapeutic associations, as well as patient-specific neighborhoods that could inform therapeutic trajectories across multiple clinical contexts, including patients without actionable genomic biomarkers and those with cancer of unknown primary. This patient-similarity-based modeling framework distills complex clinicogenomic data into context-specific information that may augment clinician judgment and provides a foundation for an actively learning, patient-centered precision oncology platform.",
+      "doi": "10.1016/j.cell.2026.11.017",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929462+00:00",
+      "journal": "Cell",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166479",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 69,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "machine_learning"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Learning patient similarity from tumor genomics for precision oncology.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166479/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1111/anae.70504",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929459+00:00",
+      "journal": "Anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167224",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Quantifying the trifluoroacetic acid burden of a hospital group.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167224/"
+    },
+    {
+      "abstract": "Postoperative nausea and vomiting (PONV) remains a common complication after general anesthesia. Although anesthesia duration is associated with PONV, the shape and clinical implications of this association remain unclear. We aimed to characterize this association using a nonlinear modeling approach. This retrospective cohort study included patients undergoing general anesthesia at a tertiary care hospital in Japan from February 2023 to October 2025. We excluded patients who required perioperative mechanical ventilation, underwent neurosurgical procedures, or were pregnant. The primary outcome was PONV within 24 h after extubation. The association between anesthesia duration and PONV was evaluated using generalized estimating equations with restricted cubic splines, adjusting for pre-specified confounders. Effect modification by adherence to the predefined PONV prophylaxis criterion was assessed. Among 10,283 anesthetic cases, PONV occurred in 1,250 (12.2%). The association was nonlinear (P for nonlinearity < 0.001), with predicted PONV risk rising more steeply at shorter durations and more gradually at longer durations. The increase in predicted PONV risk with longer anesthesia duration appeared less pronounced among cases meeting the predefined prophylaxis-adherence criterion (P for interaction = 0.033). Longer anesthesia duration was associated with a nonlinear increase in PONV risk, suggesting that a simple linear assumption may not fully characterize this relationship. Anesthesia duration may serve as a pragmatic marker of cumulative perioperative exposure although its utility in dynamic intra-operative risk assessment requires further evaluation.",
+      "doi": "10.1007/s00540-026-03973-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929444+00:00",
+      "journal": "Journal of anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43164972",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Nonlinear association between anesthesia duration and postoperative nausea and vomiting: a restricted cubic spline analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164972/"
+    },
+    {
+      "abstract": "Data regarding post-arrest anaesthesia (PAA) and prehospital survival after out-of-hospital cardiac arrest (OHCA) are lacking. We investigated the association between PAA, survival of the event and re-arrest following return of spontaneous circulation (ROSC). In this retrospective multicentre cohort study, all emergency medical service missions in a study area covering approximately 1.08 million inhabitants from 01/2022 to 12/2024 were screened for OHCA and complemented with German Resuscitation Registry data. Unconscious adults after ROSC were included. Patients with traumatic or anaesthetic-induced cardiac arrest, do-not-resuscitate orders, palliative treatment limitations, or incomplete data were excluded. PAA exposure was defined as administration of any analgesic, hypnotic, or neuromuscular blocking agent after ROSC. The primary outcome was survived event, defined as hospital arrival with ongoing spontaneous circulation. Re-arrest was assessed as a secondary outcome. Propensity score analysis with overlap weights was performed to adjust for baseline differences. Among 750 eligible patients, 520 (69.3%) received PAA. In the complete-case population (n = 655), PAA was associated with higher odds of survived event (n = 508 (77.6%); odds ratio (OR): 4.30, 95% confidence interval (CI): 2.34-7.90, p < 0.0001). PAA was also associated with lower odds of re-arrest (n = 262 (40.0%); OR: 0.35, 95% CI: 0.21-0.59, p < 0.0001). PAA identified a selected cohort with higher odds of surviving the event and lower odds of re-arrest. These findings do not suggest an excess risk of reduced early prehospital survival associated with PAA.",
+      "doi": "10.1016/j.accpm.2026.102015",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929439+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166672",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Post-arrest anaesthesia and prehospital survival after out-of-hospital cardiac arrest: a retrospective multicentre cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166672/"
+    },
+    {
+      "abstract": "Postoperative neurocognitive complications cause substantial morbidity in type 2 diabetes mellitus (T2DM). Whether preoperative glucagon-like peptide-1 receptor agonists (GLP-1 RAs) alter postoperative neurocognitive risk remains unclear. In this active-comparator retrospective multicentre cohort study using TriNetX (2016-2026), adults aged 18-90 years with T2DM undergoing surgical procedures were classified by GLP-1 RA or dipeptidyl peptidase-4 (DPP-4) inhibitor use within 90 days preoperatively and matched 1:1 across 61 baseline covariates. The primary outcome was 30-day diagnosis-code-based postoperative cognitive impairment (F06.7, G31.84, R41.8). Among 115,545 matched pairs, the primary outcome occurred in 748 (0.65%) GLP-1 RA users versus 1,003 (0.87%) DPP-4 inhibitor users (hazard ratio [HR] 0.74, 95% confidence interval [CI] 0.68-0.82; risk difference -0.22 percentage points; P < 0.001). Lower risks were also observed for 30-day mortality (0.37% vs. 0.46%; HR 0.80, 95% CI 0.70-0.91), disorientation (HR 0.59, 95% CI 0.50-0.69), newly coded dementia (HR 0.78, 95% CI 0.67-0.91), and 1-year cognitive impairment (HR 0.77, 95% CI 0.73-0.82), with consistent findings across major surgical categories. Preoperative GLP-1 RA use was associated with lower relative rates of coded postoperative cognitive impairment and 30-day mortality than DPP-4 inhibitor use in T2DM. However, the <1% coded incidence-reflecting routine under-coding and inclusion of minor procedures-and small absolute risk difference (-0.22 percentage points) limit direct clinical impact and warrant prospective validation.",
+      "doi": "10.1016/j.accpm.2026.102013",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929435+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166673",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Preoperative GLP-1 Receptor Agonist Use and Postoperative Cognitive Impairment After Surgery in Type 2 Diabetes: A Retrospective Multicenter Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166673/"
+    },
+    {
+      "abstract": "The London Declaration is a collaborative call-to-arms by seven national and international organizations with perioperative care at the heart of their missions. The declaration was conceived at a meeting between several of these organizations at the Evidence Based Perioperative Medicine (EBPOM) World Congress in London in July 2025 and was drafted by the authors. The aim of the declaration was to capture the value of perioperative care and to offer a shared vision for realizing its full potential through partnership and collaboration. The founding partners welcome other organizations to join them as signatories of this declaration and partners in this global ambition. The London Declaration states: \"High-quality perioperative care transforms lives. Good perioperative care improves patient recovery, reduces the personal and societal burden of avoidable postoperative harm and delivers healthcare efficiency and productivity. Meeting this global challenge demands international collaboration in supporting and empowering patients, investing in a skilled multiprofessional healthcare workforce, and strengthening partnerships to drive better outcomes for all.\"",
+      "doi": "10.1097/ALN.0000000000006453",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929418+00:00",
+      "journal": "Anesthesiology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165742",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "The London Declaration: High-quality Perioperative Care Transforms Lives.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165742/"
+    },
+    {
+      "abstract": "Fatigue is a recognised occupational risk in healthcare, but the threat to clinicians driving home after overnight work has received little objective scrutiny. We assessed the feasibility of continuous objective fatigue monitoring in anaesthesia trainees and quantified the incidence and severity of fatigue-related impairment at the time of the post-shift commute. We included 24 anaesthesia trainees during a 3-month overnight on-call rotation. Participants wore wrist-worn actigraphy devices throughout each 12-h night shift, with monitoring from at least 72 h before the first shift until 2-3 days after the final shift. Data were analysed using the Sleep, Activity, Fatigue and Task Effectiveness biomathematical model to generate minute-by-minute alertness scores (0-100), with scores < 80 and < 70 corresponding to performance impairment equivalent to blood alcohol concentrations of 0.05% and 0.08%, respectively. A total of 208/273 (76.2%) night shifts from all 24 trainees were available for analysis. Alertness at 08.00 fell below 80 units in 65/208 (31.3%, 95%CI 25.4-37.8%) shifts and below 70 units in 16/208 (7.7%, 95%CI 4.8-12.1%) shifts. Mean (SD) cumulative on-shift sleep was 4.1 (1.9) h and was independently associated with higher end-of-shift alertness (β = 3.1 alertness units per additional hour of sleep, 95%CI 2.4-3.8, p < 0.001). Sleep-restricted shifts (≤ 1 h sleep) were associated with lower alertness than non-restricted shifts (71 vs. 86 units, adjusted mean difference 14.6 (95%CI 11.3-17.9) units, p < 0.001). After night shifts, approximately one in three commutes home by anaesthetic trainees were undertaken at impairment levels equivalent to a legally unsafe blood alcohol concentration. On-shift sleep was protective. These findings provide objective evidence of a potential public safety concern and reinforce the need for fatigue risk management, protected rest opportunities and targeted education.",
+      "doi": "10.1111/anae.70472",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929414+00:00",
+      "journal": "Anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166461",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Incidence and severity of fatigue-induced impairment following overnight shifts in a cohort of anaesthesia trainees: implications for post-shift driving safety.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166461/"
+    },
+    {
+      "abstract": "Low-dose tamoxifen reduces mammographic density after 6 months of treatment, but whether the reduction persists after treatment ends is unknown. To determine whether density reduction after 6 months of low-dose tamoxifen was sustained during 5 years after discontinuation and identify modifiers of durability. This secondary analysis of the KARISMA trial, a double-blind, placebo-controlled, 6-arm, dose-determination phase 2 randomized clinical trial was conducted in Stockholm, Sweden, via a population-based mammographic screening program from October 2016 to September 2019, with follow-up through 2 biennial routine screening rounds. Women aged 40 to 74 years attending screening. Of 1230 who were randomized, the 1125 (91%) with at least 1 follow-up mammogram were analyzed. Data were analyzed from January to August 2026. Tamoxifen, 1, 2.5, 5, 10, or 20 mg per day, or placebo for 6 months. Relative difference in mammographic dense area across 5 years between each tamoxifen dose among density responders and placebo-randomized women, expressed as ratios of mean dense areas, and exploratory effect modification by menopausal status, endoxifen concentration, and symptom burden. Among 1125 women (mean [SD] age, 55.0 [9.2] years; 448 [40%] premenopausal, 677 [60%] postmenopausal), 932 (83%) were assigned to tamoxifen and 193 (17%) to placebo. At 6 months, 187 of 377 premenopausal (50%) and 171 of 555 postmenopausal (31%) women assigned to tamoxifen were density responders. Sixty-two premenopausal responders (33%) had a reduction that remained lower than placebo at 5 years (ratio, 0.68; 95% CI, 0.49-0.95) and had higher endoxifen concentrations than those who rebounded (median [IQR], 4.0 [1.6-8.8] vs 2.2 [1.0-4.2] ng/mL). Among postmenopausal responders, dense area remained lower than placebo across doses of 1 to 20 mg (ratios, 0.53 [95% CI, 0.39-0.71] to 0.68 [95% CI, 0.53-0.89]). The treatment × menopausal status interaction was statistically significant (P < .01). In this secondary analysis of a randomized clinical trial, among 6-month density responders after low-dose tamoxifen treatment, density reductions remained lower than placebo for 5 years, with durability differing by menopausal status. Further studies are required to investigate density reduction as a potential clinical surrogate marker for reducing breast cancer risk in the low-dose tamoxifen population. clinicaltrialsregister.eu Identifier: EudraCT 2016-000882-22.",
+      "doi": "10.1001/jamaoncol.2026.5364",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929411+00:00",
+      "journal": "JAMA Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43165736",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Long-Term Sustainability of Mammographic Density Reduction After 6 Months of Low-Dose Tamoxifen: A Secondary Analysis of a Randomized Clinical Trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165736/"
+    },
+    {
+      "abstract": "To examine the relationship between carotid hemodynamic changes during the perioperative period and the occurrence of postoperative delirium (POD) in patients undergoing unilateral total knee arthroplasty. This prospective single-centre observational study enrolled 245 elective patients (February to September 2025), excluding those with preoperative cognitive impairment as determined by the Mini-Mental State Examination (MMSE). Noninvasive carotid hemodynamic parameters (corrected mean blood flow volume (cMV), corrected cardiac output (cCO), peak systolic velocity (Vmax), end-diastolic velocity (Vmin), resistance index (RI)) were recorded at 7 time points: pre-induction (T0), 3 min post-induction (T1), skin incision (T2), bone sawing (T3), intramedullary fixation (T4), bone cement implantation (T5), and end of surgery (T6). POD incidence (primary endpoint) was assessed daily (postoperative days 1-5) using the Confusion Assessment Method/Confusion Assessment Method Intensive Care Unit (CAM/CAM-ICU); a positive assessment was confirmed once the diagnosis was confirmed. 224 patients were analysed, of whom 40 (17.9%) developed POD. Spearman analysis showed ΔcMV, ΔVmax, ΔVmin, and ΔcCO (T1vs. T0) were positively correlated with POD (all P < 0.05; r=0.154-0.354), while ΔRI was negatively correlated (P = 0.048, r=-0.134). Receiver operating characteristic (ROC) analysis indicated good predictive value for ΔcCO (areas under the curve (AUC)=0.767), ΔcMV (AUC=0.764), and ΔVmin (AUC=0.731) for POD; ΔRI showed limited predictive value (AUC=0.599). Acute carotid hemodynamic changes within 3 min post-anaesthesia induction correlate significantly with POD. Higher values of ΔcCO, ΔcMV, and ΔVmin (reflecting greater reductions in these parameters) predict POD well, highlighting early induction as a critical window for POD prevention. Chinese Clinical Trial Register (ChiCTR2400094334).",
+      "doi": "10.1016/j.accpm.2026.102014",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929408+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166674",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Association Between Carotid Blood Flow Changes and Postoperative Delirium in Elderly Patients Undergoing Total Knee Arthroplasty: A Prospective Observational Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166674/"
+    },
+    {
+      "abstract": "Consensus guidelines recommend using sugammadex instead of neostigmine for reversal of neuromuscular block to reduce the incidence of postoperative nausea and vomiting (PONV). In the Sugammadex, Neostigmine, and Postoperative Pulmonary Complications (SNaPP) trial, we compared PONV incidence between patients randomly allocated to sugammadex or neostigmine and explored heterogeneity of treatment effect among subgroups of patients defined by prognostic factors for PONV. We conducted an international, multicentre, randomised trial comparing sugammadex with neostigmine for reversal of neuromuscular block in adult patients undergoing major abdominal or thoracic surgery. The main outcome of this pre-planned secondary analysis was PONV incidence between arrival in the PACU and assessment on postoperative day 1. Subgroups were defined by age, sex, BMI, ethnicity, smoking status, history of PONV or motion sickness, Apfel PONV risk score, PONV prophylaxis compliance, surgical approach, and duration of anaesthesia. Of the 3473 patients assessed for PONV on postoperative day 1, PONV was reported in 684 of 1730 (39.5%) in the sugammadex group and 682 of 1743 (39.1%) in the neostigmine group (risk ratio 1.01, 95% CI 0.93-1.10, P=0.80). There was no evidence of a dose effect of either drug on PONV or that sugammadex was more beneficial or harmful in any patient subgroup. Sugammadex did not decrease PONV incidence among older adult patients undergoing major abdominal or thoracic surgery. Recommendations to use sugammadex to prevent PONV should be reconsidered. ACTRN12623000394640.",
+      "doi": "10.1016/j.bja.2026.10.028",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929390+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43167173",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Sugammadex, neostigmine, and postoperative nausea and vomiting: a pre-planned secondary analysis of the SNaPP international randomised clinical trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167173/"
+    },
+    {
+      "abstract": "Optimal arterial pressure targets in critically ill and perioperative patients remain uncertain, with data largely derived from observational studies. We updated our systematic review and meta-analysis of randomized controlled trials to reassess the effect of lower versus higher blood pressure targets on survival. PubMed, Cochrane Central Register of Controlled Trials, and Google Scholar were searched from inception through June 30, 2026. Randomized controlled trials enrolling critically ill or perioperative patients and investigating the effect of targeting lower versus higher blood pressure levels were selected. The primary outcome was all-cause mortality at the longest available follow-up. Secondary outcomes included acute kidney injury, heart failure, myocardial infarction, stroke, atrial fibrillation, transfusion requirement and hospital length of stay. Thirty-eight RCTs including 23,172 patients were included, of which 33 trials involving 22.882 patients contributed to the primary mortality analysis. A lower blood pressure target was associated with reduced mortality compared with a higher target (1,213/11,454 [10.6%] vs. 1,320/11,428 [11.6%]; OR 0.88, 95% CI 0.80-0.97; p = 0.01; I² = 0%). This benefit was driven by critically ill patients; perioperative mortality remained neutral. Bayesian analysis confirmed a high probability of benefit (probability of benefit 98.2%). Trial sequential analysis indicated that the evidence was sufficient and robust. In this updated meta-analysis, lower blood pressure targets were associated with a reduction in mortality. These results challenge the routine use of higher blood pressure targets and support a physiology-based approach to hemodynamic management. The study protocol was prospectively registered (PROSPERO ID CRD420261324617).",
+      "doi": "10.1016/j.accpm.2026.102018",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929373+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-10",
+      "pmid": "43166676",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 71,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial",
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Low versus high blood pressure targets in critically ill and surgical patients: a systematic review and meta-analysis of randomized controlled trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166676/"
+    },
     {
       "abstract": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al.1 introduce Spatial Predictive Integration Network (SPIN), which resolves each patient's spatial gene or protein network into subnetworks for modeling clinical outcomes such as dementia and breast cancer.",
       "doi": "10.1016/j.xgen.2026.101453",
@@ -30,30 +1095,6 @@
       "tier": "cross",
       "title": "Turning spatial omics networks into patient-level predictions.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43160170/"
-    },
-    {
-      "abstract": "Cancer cells frequently acquire a methylome resembling that of extraembryonic tissue. Haggerty and colleagues describe how an introduction of a single extraembryonic transcription factor in mouse embryonic stem cells shifts a canonical bimodal methylome to a cancer-like methylome. They further demonstrate correspondence between this change and global redistribution of H3K27 methylation.",
-      "doi": "10.1016/j.xgen.2026.101454",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983880+00:00",
-      "journal": "Cell Genomics",
-      "letter_eligibility": "unverified",
-      "online_date": null,
-      "pmid": "43160171",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 46,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Induction toward extraembryonic lineages produces rapid cancer-like, Polycomb-dependent changes in DNA methylation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43160171/"
     },
     {
       "abstract": "Prostate cancer progression is increasingly recognised as a synergistic process shaped by the surrounding microenvironment. Among the various components of the tumour ecosystem, the periprostatic adipose tissue (PPAT) has been recognised as a biologically active and dynamically evolving regulatory niche rather than a mere passive energy reservoir in the development and progression of prostate cancer. Although previous reviews have discussed obesity, adipose biology and selected aspects of PPAT in prostate cancer, an integrated PPAT-specific framework linking reciprocal tumour-adipose remodelling, imaging-based assessment, and the current limits of clinical translation remains incompletely developed. We synthesise current evidence on the PPAT-tumour interface, with emphasis on local paracrine, metabolic, and stromal communication that may be facilitated by the close anatomical relationship between the prostate and surrounding adipose tissue and by regional variation in the continuity of the fibromuscular boundary. This crosstalk is orchestrated through several functional axes from both biologically and structurally remodelled PPAT, including the metabolic provision of fatty acids as fuel for tumour growth, the paracrine secretion of pro-tumourigenic adipose-derived factors and the interference with the androgen receptor pathway. We further expand the discussion to radiological parameters derived from MRI and other radiomics of PPAT, which serve as non-invasive readouts of this niche's biological activity and offer significant promise for clinical tumour risk stratification. Finally, we explore potential therapeutic strategies targeting this metabolic and signalling symbiosis on the PPAT-tumour interface, and discuss current challenges and future directions for laboratory research and clinical translation. PPAT represents both a biologically active anatomical neighbour and a dynamically evolving regulatory niche for prostate cancer progression. Decoding and targeting the PPAT-tumour interface hold promise for a more integrative and biologically rational management of aggressive prostate cancer.",
@@ -382,6 +1423,79 @@
       "tier": "specialist",
       "title": "Effect of Intraoperative Music Intervention on Salivary Amylase Concentration and Perioperative Characteristics in Children Undergoing Elective Surgeries.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43164787/"
+    },
+    {
+      "abstract": "Zirconium-89-labeled desferrioxamine-enfortumab vedotin (EV; [89Zr]Zr-DFO-EV) positron emission tomography/computed tomography maps whole-body EV delivery in urothelial cancer, revealing marked inter- and intrapatient heterogeneity and detecting lesions missed by conventional imaging. This approach may help assess tumor delivery of EV beyond what can be inferred from a single tissue sample; its role in guiding treatment decisions requires prospective validation.",
+      "doi": "10.1016/j.eururo.2026.11.012",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929794+00:00",
+      "journal": "European Urology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-09",
+      "pmid": "43161111",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 40,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": true,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "First-in-human PET Imaging of Enfortumab Vedotin: Mapping Whole-body ADC Delivery in Urothelial Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161111/"
+    },
+    {
+      "abstract": "Globally, lung cancer caused an estimated 2.48 million new cases and 1.82 million deaths in 2022, and radon progeny is the principal source of natural ionising-radiation exposure and a recognised human lung carcinogen. Most human evidence derives from highly exposed uranium-miner cohorts, yet because non-uranium miners generally receive much lower doses, it remains unclear whether the cytogenetic biomarkers validated at high dose retain useful sensitivity in this setting. Evidence on cytogenetic biomarkers and low-dose CT findings in low-to-moderate-dose non-uranium miners is limited. This exploratory, hypothesis-generating cross-sectional study examined whether a combined cytogenetic and imaging approach could detect early biological change - defined a priori as a change in chromosomal-aberration or micronucleus frequency, or in LDCT-detected pulmonary abnormalities - in relation to workplace radon exposure. Between June 2024 and November 2025, 124 male miners from six non-uranium metal mines underwent workplace radon measurement at 30 underground sites with a portable SARAD RTM1688-2 monitor (120-min continuous sampling), personal dosimetry with TASL solid-state nuclear-track detectors, dicentric-plus-ring (Dic+r) assay, micronucleus assay, and LDCT read independently by two blinded thoracic radiologists. Because no matched control group was available, two convenience comparison groups of medical radiation workers were used separately: 2218 workers for personal-dose distribution and 1277 workers (predominantly female) for health indicators; neither was matched for sex, age, smoking or exposure type. Associations were tested with χ²/Fisher's exact tests and Benjamini-Hochberg correction; dose response was assessed by one-sided Cochran-Armitage trend test; radon-dependent dose conversion followed ICRP Publication 65 and GBZ/T 233-2010. Workplace radon varied by four orders of magnitude (coefficient of variation 187%), with a median of 148 Bq m⁻³ and 17.2% of 30 sites exceeding 1000 Bq m⁻³ ; 48.21% of 112 monitored miners exceeded 1.25 mSv/year versus 0.27% of medical workers. Radon exceeded 6000 Bq m⁻³ in confined refuge chambers, indicating that exposure is concentrated in a minority of workings. Dic + r prevalence was 3.33% versus 1.03%, and micronucleus rate > 6‰ was higher in miners (15.89% vs 9.43%). After Benjamini-Hochberg correction, both endpoints fell on the boundary of rejection (adjusted P = 0.042 and 0.0424), Fisher's exact P for Dic + r was 0.053, and no dose-response trend was observed (one-sided Cochran-Armitage P = 0.88). LDCT abnormalities were recorded only in miners (nodules 20.97%; patchy/cable shadows 27.42%); the Mantel-Haenszel pooled OR was 1.95 (95% CI 1.21-3.14), but this estimate is dominated by high-prevalence LDCT findings and is not a biological effect size. Radon exposure in these mines is substantial, uneven, and concentrated in a minority of high-exposure workings and manual tasks, warranting targeted engineering controls and improved underground ventilation rather than uniform monitoring. The cytogenetic signal is weak and unstable after correction, and is biologically plausible only in that circulating lymphocytes are reached mainly by beta/gamma emissions from decay products while alpha energy is deposited in the bronchial epithelium; pooled ORs must not be read as biological effect sizes. Because the comparison groups were unmatched convenience samples (predominantly female medical workers versus an exclusively male mining cohort) and because silica dust, smoking and residential radon (Gansu dwellings ≈5.3 mSv/year, exceeding the miners' median occupational dose) were not measured or adjusted for, the CT signal cannot be attributed to radon. Pulmonary nodules are common in the general population and were not stratified by size, solid/subsolid features or Lung-RADS category, so they do not constitute a premalignant endpoint. Chromosomal biomarkers are therefore not supported as a stand-alone surveillance indicator; at most they merit evaluation as a supplementary marker alongside imaging, dust control and smoking cessation in future prospective matched cohorts.",
+      "doi": "10.1016/j.canep.2026.103300",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929631+00:00",
+      "journal": "Cancer Epidemiology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-09",
+      "pmid": "43166411",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Cross-sectional investigation of radon exposure, chromosomal aberrations and low-dose CT pulmonary abnormalities among non-uranium miners.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166411/"
+    },
+    {
+      "abstract": "Dendritic cell (DC) dysfunction is a major barrier to therapeutic activation of tumor-reactive T cells, but how DC states evolve within tumors and relate to patient outcomes remains unclear. We combined single-cell RNA sequencing data from 11 cancer types to generate a cancer DC cell atlas comprising more than 34,000 DCs. High-resolution mapping of conventional type 2 DCs (cDC2s) reveals a variable cluster of recruited cDC2_CD1C+_B between cancers that are enriched for tumor-promoting pathways. Our analyses suggest that cells within this cluster progress along distinct trajectories toward a mature CCR7+ DC endpoint, with differentially expressed genes along these pathways maintained with maturation. Moreover, in independent large-scale immune checkpoint blockade (ICB)-treated cohorts, stratification of tumors with inferred high abundance of cDC2_CD1C+_B cells correlates with worse prognosis. This atlas therefore provides a framework for understanding human DC biology and for stratifying poor responses to immunotherapy, enabling the identification of potential therapeutic targets.",
+      "doi": "10.1016/j.xcrm.2026.103222",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-11T10:25:36.929400+00:00",
+      "journal": "Cell Reports Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-09",
+      "pmid": "43166476",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 77,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "A high-resolution pan-cancer dendritic cell atlas reveals diverse cDC2 states linked to checkpoint blockade resistance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166476/"
     },
     {
       "abstract": "",
@@ -3768,752 +4882,6 @@
     },
     {
       "abstract": "",
-      "doi": "10.1245/s10434-026-21055-8",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708139+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149889",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Clinical Significance of Non-metastatic Lymph Nodes in Surgically Treated Head and Neck Squamous Cell Carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149889/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-20971-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708136+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149891",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Topography and Predictors of Disease Recurrence Following Index Cytoreductive Surgery for Appendiceal Neoplasms.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149891/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s41551-026-01882-6",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708113+00:00",
-      "journal": "Nature Biomedical Engineering",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149637",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 53,
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Author Correction: HBsAg-tagged tumour vaccine system eliminates solid tumours through virus-specific memory T cells.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149637/"
-    },
-    {
-      "abstract": "The Central Brain Tumor Registry of the United States (CBTRUS) uses a histology grouping model based on the World Health Organization (WHO) to classify cancer registry records for clinically relevant statistical reporting. CBTRUS, together with its consulting neuropathologists, reviewed and aligned its histology groupings with the 2021 WHO Classification update. Obsolete histology nomenclature along with their International Classification of Diseases for Oncology 3rd edition (ICD-O-3) codes were identified, currently included histologies were reclassified as appropriate, and new codes found in 2021 WHO were incorporated. An evaluation was conducted of the frequency of histology codes affected in the reclassification process, as well as incidence and survival pre- and post- reclassification of CBTRUS Tumor Type Groupings. After review of the CBTRUS grouping scheme, 205 codes were reclassified and 2 new codes were incorporated. Tumor type groups most affected were those classified as glioma. Reclassification resulted in 167,355 of 491,804 (34%) cases having a grouping reclassification or reporting change, indicating that the 2021 revision of the WHO Classification has significantly impacted the collection and reporting of primary CNS tumors. This work demonstrates the need to be responsive to changes in classification and coding for statistics to reflect real-world clinical use. This will require collaboration from all parties to have the ability to reconcile clinical practices and surveillance requirements.",
-      "doi": "10.1007/s11060-026-05890-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708105+00:00",
-      "journal": "Journal of Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149781",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "A WHO CNS5-aligned classification framework for population-based surveillance of brain and other central nervous system tumors in the United States.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149781/"
-    },
-    {
-      "abstract": "Metastasectomy can provide long-term survival for select patients with metastatic rectal cancer, but the role of resecting the primary rectal tumor remains uncertain. Although organ-preservation strategies have demonstrated oncologic safety in non-metastatic disease, national-level data evaluating outcomes after metastasectomy without primary tumor resection in stage IV rectal cancer are limited. We aimed to evaluate overall survival (OS) and prognostic factors among patients with stage IV rectal adenocarcinoma presenting with liver and/or lung metastases who underwent metastasectomy without rectal resection. A retrospective cohort study was performed using the National Cancer Database (2010-2021). Patients with stage IV rectal adenocarcinoma and liver and/or lung metastases who underwent recorded distant-site resection without primary rectal resection were included. Primary outcome was 3-year OS estimated using Kaplan-Meier methodology. Independent predictors of OS were identified using multivariable Cox regression. A total of 812 patients met inclusion criteria. Median age was 57 years, 64% were male, and 75% had liver-only metastases. Most patients received multi-agent chemotherapy (87%). Median OS was 38.7 months, with a 3-year OS of 51.7%. On multivariable analysis, increasing age (HR 1.03, p = 0.011), mucinous histology (HR 7.89, p = 0.007), KRAS mutation (HR 1.87, p = 0.010), and Charlson-Deyo score of 3 (HR 20.19, p = 0.021) were associated with worse survival. Receipt of chemotherapy was associated with reduced mortality risk. Patients undergoing metastasectomy without primary rectal resection demonstrated prolonged survival. These findings provide a national survival benchmark and should be considered hypothesis-generating, supporting future prospective studies evaluating rectum-preserving approaches in metastatic rectal cancer.",
-      "doi": "10.1002/jso.70470",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708101+00:00",
-      "journal": "Journal of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43150630",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Survival After Metastasectomy Without Primary Tumor Resection in Metastatic Rectal Cancer: An NCDB Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150630/"
-    },
-    {
-      "abstract": "Higher volume centers are known to have improved outcomes when caring for patients with sarcoma. Despite this, debate exists regarding how to define a high-volume sarcoma center, with thresholds varying widely based on expert consensus rather than empirical data. Stratum-specific likelihood ratios (SSLR) offer an approach to generate reproducible, empiric volume thresholds which may improve upon thresholds derived by other methods. The objectives of this study were to (1) define hospital-level volume thresholds for sarcoma care using SSLR-based on facility-level patient volume, (2) assess the robustness of SSLR volume strata across multiple outcomes, (3) examine whether the volume-outcome relationship persists across temporal cohorts. Adult patients with a soft tissue sarcoma diagnosis from 2004 to 2016 were identified using the National Cancer Database and restricted to sarcoma-specific histology codes. Volume strata were defined by SSLR-based on total annual sarcoma patient volume per facility, using 5-year mortality as the primary outcome. Secondary outcomes, in the surgical subset of patients with sarcoma, included 30-day mortality, 90-day mortality, and negative surgical margins (R0). Overall, 83 998 patients with sarcoma were treated at 1306 hospitals with an overall 5-year mortality rate of 58% and an overall 90-day mortality rate of 2.5% for those that underwent a surgical resection. SSLR analysis created five volume strata: ≤ 2, 3-6, 7-10, 11-27, and ≥ 28 patients with sarcoma annually. Five-year mortality was lowest in the highest volume stratum (≤ 2: 66%, 3-6: 63%, 7-10: 61%, 11-27: 56%, and ≥ 28: 53%; p < 0.001) as were 30-day (≤ 2: 1.1%, 3-6: 1.3%, 7-10: 1.2%, 11-27: 0.7%, and ≥ 28: 0.6%; p < 0.001) and 90-day mortality (≤ 2: 2.7%, 3-6: 3.3%, 7-10: 3.0%, 11-27: 2.5%, and ≥ 28: 1.8%; p < 0.001). R0 resection rates increased with volume (≤ 2: 49%, 3-6: 52%, 7-10: 56%, 11-27: 62%, and ≥ 28: 68%; p < 0.001). After adjustment, treatment in the highest volume strata was associated with lower odds of 5-year mortality (aOR 0.76, 95% CI 0.71-0.82). All volume-outcome associations remained significant across all temporal cohorts (p < 0.001). SSLR yields empirically derived hospital volume thresholds that demonstrate persistent associations with multiple outcome measures for sarcoma care. These volume-outcome relationships persisted across temporal cohorts through 2016, supporting the advantages associated with higher-volume centers.",
-      "doi": "10.1002/jso.70466",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708099+00:00",
-      "journal": "Journal of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43150678",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Defining Volume Strata for Sarcoma Care: A Stratum-Specific Likelihood Ratio Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150678/"
-    },
-    {
-      "abstract": "CRLM recurrence commonly occurs following hepatectomy. Current predictive methods focus on clinical or tumor-burden-related factors, while the spatial association between metastasis and the venous systems of the portal vein and hepatic veins is usually neglected. We tested whether five predefined tumor-venous spatial characteristics provide additional prognostic information over clinically used and traditional tumor burden markers. We conducted a secondary retrospective analysis of the TCIA Colorectal-Liver-Metastases dataset. All 197 participants had paired preoperative portal-venous phase CT, DICOM segmentations, and medical data. Regarding the primary analysis after the event, the outcome was first recorded recurrence of liver cancer, with death without recurrence of liver cancer being censored at death. Geometry of DICOM was validated in physical coordinates of each patient prior to feature extraction. Among 524 segmented lesions, tumor-to-portal and tumor-to-hepatic spatial features were calculated in millimeters and physical surface area. Area. Spatial predictors had been developed independent of any outcome selection process as part of the original modeling exercise. The primary comparison based on incremental value was between Models D (with seven clinical and four tumor burden predictors) and F (Models D + five fixed spatial predictors). In a set of 197 patients, 81 patients experienced recurrence of liver, 41 patients died without any recurrence, and 75 patients were censored without experiencing recurrence and death. For 50 correlated outer test folds, Model D against Model F gave a mean Harrell's C of 0.607 versus 0.580 (conditional paired-patient bootstrap interval for F minus D: -0.050 to 0.001), Uno's C of 0.584 versus 0.569, and AUC at 12, 24, and 36 months of 0.632 versus 0.561, 0.654 versus 0.613, and 0.652 versus 0.631. The death-censored net integrated Brier score was 0.198 versus 0.205 (a high value indicates worse performance). In sensitivity analysis using 168 complete-case patients, the spatially augmented model showed no advantage relative to the source-recorded clinical risk score. The liver recurrence or death composite was evaluated in a historical secondary analysis (122 events). The VascTopo-CRLM method offers a low-dimensional, anatomical representation that enables integration of tumor-vascular spatial interactions with clinical data in the context of survival modeling in CRLM. For the post-hoc recurrence-only analysis using only spatial measures of the vasculature in addition to clinical and tumor burden measures, no improvement in mean discrimination and net prediction error was observed, making it unsuitable for clinical use.",
-      "doi": "10.1002/jso.70472",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708096+00:00",
-      "journal": "Journal of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43150746",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Incremental Prognostic Value of Preoperative Tumor-Vascular Spatial Features for Liver Recurrence After Colorectal Liver Metastasis Resection: The VascTopo-CRLM Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43150746/"
-    },
-    {
-      "abstract": "Venous tumour thrombus (VTT) is a distinctive feature of renal cell carcinoma (RCC) associated with aggressive tumour behaviour and poor oncological outcomes. Whether tumour thrombus extent predicts postoperative metastatic patterns in patients with RCC with VTT (RCC-VTT) remains unclear. This study investigated the association between Mayo tumour thrombus level and metastatic outcomes after radical nephrectomy and tumour thrombectomy (RNTT). We analysed 645 consecutive patients with RCC-VTT undergoing RNTT in a prospective follow-up cohort. Patients were categorized into Mayo level 0-1, level 2 and level 3-4 groups. Associations between tumour thrombus level and postoperative overall metastasis, organ-specific metastasis and metastatic burden were evaluated using multivariable logistic and Cox regression models. Metastasis incidence was assessed using Kaplan-Meier and competing-risk analyses. During a median follow-up of 11.5 months, 174 patients (27.0%) developed distant metastasis. Higher Mayo tumour thrombus levels were independently associated with increased metastatic risk (level 2: odds ratio [OR] 1.888, 95% confidence interval [CI] 1.236-2.905; level 3-4: OR 2.554, 95% CI 1.495-4.365). Advanced thrombus levels were also associated with higher incidences of lung and liver metastases and greater metastatic burden. Cox regression confirmed these findings (level 2: HR 1.726, 95% CI 1.174-2.537; level 3-4: HR 2.210, 95% CI 1.320-3.699). The cumulative incidence of metastasis at 1 and 3 years was 23.4% and 42.4%, respectively. Mayo tumour thrombus level is independently associated with postoperative metastatic outcomes in RCC-VTT. Beyond surgical planning, thrombus level may provide additional information for postoperative metastatic risk stratification and inform future investigations into risk-adapted surveillance strategies.",
-      "doi": "10.1245/s10434-026-21002-7",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708077+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149890",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Metastatic Spectrum According to Tumour Thrombus Level After Radical Nephrectomy and Tumour Thrombectomy: Insights from a Large Cohort Study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149890/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s41571-026-01241-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708060+00:00",
-      "journal": "Nature Reviews Clinical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149685",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Claudin 18.2-directed ADCs: from biomarker positivity to treatment selection.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149685/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s43018-026-01295-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708057+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149701",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Fibroblast-driven PDAC metabolism.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149701/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s43018-026-01250-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708054+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149702",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Predicting ADC response beyond target expression.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149702/"
-    },
-    {
-      "abstract": "Venetoclax-based regimens have improved outcomes in acute myeloid leukemia (AML), but resistance frequently emerges and limits durable benefit. The upstream signaling mechanisms linking therapeutic stress to apoptotic evasion remain poorly defined. Here, we identify ADAM15 as a previously unrecognized regulator of venetoclax resistance in AML. Integrative multi-omics analyses across experimental models and clinical cohorts reveal that ADAM15 is consistently upregulated in venetoclax-refractory AML and is associated with diminished drug sensitivity and adverse clinical outcomes. Ectopic expression of ADAM15 in parental sensitive cells confers venetoclax resistance, while genetic depletion of ADAM15 in resistant counterparts restores drug sensitivity, enhances mitochondrial apoptotic priming in vitro, and suppresses leukemia progression in resistant xenograft models. Mechanistically, ADAM15 engages HCK under venetoclax exposure to activate AKT, which drives inhibitory phosphorylation and cytoplasmic sequestration of FOXO3A, thereby sustaining a pro-survival program and resistance. Collectively, these findings establish ADAM15 as a convergent and therapeutically actionable vulnerability in venetoclax-refractory AML and provide a translational rationale for targeting this axis to overcome resistance.",
-      "doi": "10.1038/s41375-026-03193-w",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708047+00:00",
-      "journal": "Leukemia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149710",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "ADAM15 drives venetoclax resistance via HCK-AKT-FOXO3A signaling in acute myeloid leukemia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149710/"
-    },
-    {
-      "abstract": "The immunomodulatory effects of chemotherapy (chemoimmunomodulation; CIM) are clinically consequential and heterogeneous, yet no systematic framework exists for classifying the immunomodulatory trajectory a tumor follows in response to treatment (CIM trajectory). Here, we present the CIM Induction Classifier (CIMIC), an unsupervised clustering pipeline leveraging delta gene expression across 3189 CIM-related genes to classify specimens' chemoimmunomodulatory trajectory. Applied to two pre- and post-chemotherapy breast cancer (BC) datasets (NKI/SMC, N = 36; NEO, N = 19) and nine epirubicin-perturbed triple-negative BC (TNBC) cell lines, CIMIC identified two divergent CIM trajectories: a functional CIM (Fun-CIM) trajectory, broadly conserved across tumors and cell lines and characterized by induction of inflammatory cell death, antigen presentation, viral mimicry, and adaptive immune activation programs, and a dysfunctional CIM (Dys-CIM) trajectory, characterized by induction of proteostatic and metabolic stress-adaptation programs, reduced immune cell abundances and cytotoxic activity, and enrichment of aggressive BC subtypes. Using survival and longitudinal transcriptomic data in NKI/SMC (N = 20), treatment-induced increases in Fun-CIM-associated genes and ssGSEA scores were associated with reduced recurrence, whereas Dys-CIM-associated genes and scores were associated with increased recurrence. In multivariable analyses within independent chemotherapy-treated BC cohorts (METABRIC, N = 412; SCAN-B, N = 2462), higher baseline Fun-CIM ssGSEA scores were associated with better outcomes, whereas higher baseline Dys-CIM ssGSEA scores were associated with worse outcomes. These findings establish CIM as a dynamic, trajectory-level process and position CIMIC as a framework for defining CIM trajectories and supporting future efforts to identify predictors, mechanisms, and therapeutic strategies that maximize beneficial CIM.",
-      "doi": "10.1080/2162402X.2026.2765590",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708031+00:00",
-      "journal": "OncoImmunology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149530",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Unsupervised transcriptomic analysis of paired pre- and post-treatment specimens reveals divergent chemoimmunomodulatory induction trajectories in breast cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149530/"
-    },
-    {
-      "abstract": "Pathologic response after neoadjuvant therapy may reflect residual tumor burden in pancreatic ductal adenocarcinoma (PDAC), but its prognostic value remains uncertain. We evaluated its association with survival after resection for PDAC. PubMed, Embase, Cochrane Library, and Web of Science were searched. Eligible studies reported survival by pathologic response after preoperative therapy and resection for PDAC. Response categories were harmonized as low versus high response. Hazard ratios (HRs) were standardized so that HR > 1 indicated worse outcomes with low response and pooled using random-effects models. Risk of bias was assessed using the Quality In Prognosis Studies tool. The protocol was registered in PROSPERO (CRD420261385221). Eight retrospective cohorts comprising 2364 patients, including 503 high responders (21.3%), were included in the overall survival (OS) analysis; five studies contributed to the exploratory disease-free/recurrence-free survival (DFS/RFS) analysis. Low response was associated with worse OS (HR 2.31; 95% confidence interval [CI] 1.67-3.21; P < 0.00001; I2 = 61%) and DFS/RFS (HR 2.28; 95% CI 1.72-3.03; P < 0.00001; I2 = 15%). After excluding the study by Truty et al., the OS association remained significant (HR 1.88; 95% CI 1.52-2.33; I2 = 13%). Key risks of bias involved patient selection, response measurement, confounding, and statistical analysis. Low pathologic response was associated with worse survival after resection for PDAC following preoperative therapy. However, confidence is limited by the low number of retrospective studies, heterogeneous response definitions and treatments, nonuniform survival time origins, and risk of bias. Prospective validation is required before pathologic response can independently guide postoperative treatment decisions.",
-      "doi": "10.1245/s10434-026-21046-9",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708027+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149892",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "meta_analysis"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Prognostic Value of Pathologic Response After Neoadjuvant Therapy in Resected Pancreatic Ductal Adenocarcinoma: A Systematic Review and Meta-analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149892/"
-    },
-    {
-      "abstract": "ZCCHC4, the methyltransferase responsible for m6A modification on 28S rRNA, has been reported to exert m6A-independent functions in driving chemoresistance, whereas its m6A-dependent roles remain largely unexplored. Replication stress-induced DNA damage response (DDR) is initiated by RPA complex and ATRIP; however, how RPA complex recruits ATRIP remains unclear. We demonstrate that ZCCHC4, the methyltransferase mediating 28S rRNA m6A modification, is up-regulated in cancers and exerts m6A-dependent oncogenic functions in xenograft and organoid models. Mechanistically, ZCCHC4 enhances the translation of LDHA via facilitating 60S ribosomal subunit assembly, resulting in increased anabolism of lactate. Elevated lactate levels induce ZCCHC4 lactylation at residues K215 and K483 by AARS1, which stabilizes ZCCHC4 and up-regulates its expression. Furthermore, ATRIP undergoes lactylation at residue K86 (ATRIP-K86la) by AARS1, which facilitates its binding to the SUMO-interacting motif (SIM) of RPA1. This leads to stabilization and restart of stalled replication forks, ultimately driving tumorigenesis and chemoresistance. A cell-penetrating peptide specifically targeting ATRIP-K86la inhibits tumorigenesis and chemoresistance. Our findings uncover epigenetic mechanisms underlying DDR and provide a molecular basis for targeting ATRIP lactylation in cancer treatment.",
-      "doi": "10.1038/s41388-026-04056-5",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708022+00:00",
-      "journal": "Oncogene",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149774",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ZCCHC4g promotes tumorigenesis and chemoresistance via facilitating ATRIP lactylation-mediated DNA damage response.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149774/"
-    },
-    {
-      "abstract": "The development and licensing of anti-cancer drugs in the UK have accelerated over the past several decades. In recent years, Brexit and the COVID-19 pandemic have introduced new challenges, including changes to clinical trial delivery and regulatory approval pathways. This study examines the association between these events and trends in cancer drug approvals, treatment duration and cost. We reviewed all systemic anti-cancer therapies newly licensed in the UK and listed in the British National Formulary (BNF) between 2020 and 2024. We collected data on drug class, tumour indication, median treatment duration and cost. These data were compared to previous years and the UK GDP per capita. Between 2020 and 2024 there were 44 new cancer therapies approved in the UK, matching the number approved in 2015-2019. Across these two five-year periods, 88 new cancer treatments were licensed. This increased the total number of licensed anti-cancer treatments from 129 before 2015 to 217 by the end of 2024, representing a 68% increase. Only 2 of the 44 drugs were cytotoxic chemotherapy agents. Average median treatment duration increased from 318 days (2015-2019) to 370 days (2020-2024). The average treatment cost rose from £62,343 (2015-2019) to £92,300 (2020-2024). Equating to 250.5% of UK annual GDP per capita. While approval volumes remain stable, rising treatment durations and escalating costs pose growing challenges for the healthcare system.",
-      "doi": "10.1038/s41416-026-03670-0",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.708001+00:00",
-      "journal": "British Journal of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149632",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "The development and economic trends of anti-cancer drugs licensed in the UK between 2020 and 2024 following Brexit and the COVID-19 pandemic.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149632/"
-    },
-    {
-      "abstract": "Antibody-drug conjugates (ADCs) have transformed cancer therapy but the determinants of their differential activity among recipients remain poorly understood, especially in breast cancer, where several ADCs share the same target but differ in payloads. NF1 is a tumor suppressor best characterized as a RAS pathway inhibitor. Integrating participant data, in vitro and in vivo models and biochemistry, we show that NF1 loss sensitizes cancer cells to T-DM1 (the first approved breast cancer ADC) through a RAS-independent role in microtubule dynamics and repair. NF1 functions as a bona fide microtubule-associated protein enhancing intratubular repair; its loss induces mitotic defects and aneuploidy. Clinically, NF1 loss correlates with increased T-DM1 sensitivity in individuals across Europe and the USA, defining NF1 as an ADC payload-associated predictive biomarker.",
-      "doi": "10.1038/s43018-026-01233-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707997+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149700",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "NF1 modulates microtubule repair and sensitivity to antibody-drug conjugates.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149700/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s43018-026-01274-4",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707993+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149703",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Tertiary lymphoid structures require immune functionality for immunotherapy benefit.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149703/"
-    },
-    {
-      "abstract": "Acute infections and long-term conditions (LTCs) are traditionally managed as separate medical disciplines, despite bidirectional interactions that substantially influence morbidity, mortality and healthcare utilization. In this Perspective, we argue that acute infections and LTCs constitute a reciprocally reinforcing syndemic operating across the life course, and that a fundamental mismatch exists between how disease occurs and how research, policy, clinical guidelines and health systems are organized. We describe three principal biological pathways underpinning this interaction: (1) acute infections worsening outcomes in LTCs; (2) LTCs increasing susceptibility to and worsening the outcomes of infections; and (3) persistent or recurrent infections driving the development of LTCs. These pathways are amplified by social and structural determinants of health, particularly in low- and middle-income countries, humanitarian settings and other underserved populations. We propose a syndemic, life-course approach centered on primary healthcare, integrated care pathways, strengthened surveillance, implementation science and equitable health systems design. Recognizing and addressing the acute infection-LTC interface is essential for improving outcomes, strengthening health system resilience and advancing global health equity.",
-      "doi": "10.1038/s41591-026-04779-8",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707989+00:00",
-      "journal": "Nature Medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149730",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Acute infections and long-term conditions.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149730/"
-    },
-    {
-      "abstract": "The kidney is an organ densely innervated by sympathetic nerves, but the role and mechanism of sympathetic nerves in regulating renal tumors remain unclear. In this study conducted with preclinical models in male Balb/c mice and human clinical samples, we find that sympathetic nerves (tyrosine hydroxylase-positive, TH⁺) promote cancer progression by secreting norepinephrine, which binds to the beta-2 adrenergic receptor on tumor cells. Specifically, we observe increased sympathetic nerve infiltration at the tumor margins of clear cell renal cell carcinoma (ccRCC) in both human specimens and mouse tumor tissues. Enhanced adrenergic signaling in tumor cells promotes the transcriptional upregulation of CXCL2, which in turn recruits tumor-associated neutrophils (TANs) via CXCR2. Mechanistically, adrenergic signaling acts on the beta-2 adrenergic receptor (ADRB2) in tumor cells, promotes the phosphorylation of cAMP response element-binding protein (CREB), and further directly activates the transcription of CXCL2. Surgical denervation of renal perivascular nerves, as well as treatment with the ADRB2 inhibitor (ICI-118551) and CXCR2 inhibitor (SB225002), suppresses adrenergic signaling and inhibits ccRCC progression. This study elucidates the regulatory relationships and molecular mechanisms among sympathetic nerves, renal cancer cells, and TANs, providing insights for the pharmacological and surgical treatment of ccRCC.",
-      "doi": "10.1038/s41467-026-75316-x",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707980+00:00",
-      "journal": "Nature Communications",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149601",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 69,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Adrenergic signaling orchestrates the recruitment of tumor associated neutrophils to support the progression of clear cell renal cell carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149601/"
-    },
-    {
-      "abstract": "Tumor-draining lymph nodes (tdLNs) are the first lymphoid sites exposed to tumor-derived antigens, cells and inflammatory signals, positioning them at the crossroads of anticancer immunity, immune tolerance and lymphatic metastasis. In this Review, we examine the tumor-tdLN axis, highlighting how lymphatic architecture, dendritic cell trafficking and antigen cross-presentation shape cytotoxic T cell priming and immune memory. tdLNs are organs where immunological decisions are made, shaping systemic anticancer immunity and therapeutic outcome. The state of tdLNs, whether immune-activating or suppressive, has direct implications for clinical decision-making, intersecting with surgical practice and immunotherapy, including immune checkpoint blockade and neoadjuvant strategies.",
-      "doi": "10.1038/s43018-026-01293-1",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707956+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149699",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Tumor-draining lymph nodes at the crossroads of antitumor immunity and metastases.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149699/"
-    },
-    {
-      "abstract": "Recent clinical trials have established proof of concept for adeno-associated virus (AAV)-mediated OTOF gene replacement in DFNB9 patients. Although currently available AAV vectors have demonstrated substantial efficacy and safety, further improvements in inner hair cell (IHC) specificity and transduction efficiency have the potential to optimize clinical translation. We previously showed in a preclinical model that IHC-targeted, high-efficiency AAV-WM04 gene therapy exhibits robust IHC tropism and AAV-WM04-hOTOF restores auditory function at low doses. Here we conducted a single-arm, dose-escalation clinical trial to evaluate the safety and efficacy of the AAV-WM04 gene therapy administered via a low-dose (8 × 1010 and 2 × 1011 vector genomes per ear) and minimal-volume (10 µl) intracochlear injection strategy. Primary outcomes were safety and tolerability within 5 years. Secondary outcomes included longitudinal assessments of auditory function. We enrolled eight participants (aged 1.0-28.0 years). No dose-limiting toxicities were reported during 26-week follow-up after treatment. Forty-nine adverse events were documented and completely resolved without sequelae, with hypercholesterolemia being the most frequently reported adverse event, occurring seven times across six participants. Mean neutralizing antibody titer was 1:184. Hearing improved in all treated ears. Click-evoked and mean auditory brainstem response threshold improved from 94.4 ± 0.6 and >95 to 41.3 ± 6.3 and 55.2 ± 5.1 dB nHL, respectively. Electrocochleography confirmed partial recovery of IHC synaptic function. These results provide preliminary safety and efficacy findings of AAV-WM04-hOTOF in patients with DFNB9 congenital deafness, and the trial is ongoing. Longer follow-up is required to establish the long-term safety and efficacy of the gene therapy approach. Chinese Clinical Trial Register identifier: ChiCTR2400091517 .",
-      "doi": "10.1038/s41591-026-04763-2",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T16:05:28.707937+00:00",
-      "journal": "Nature Medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149729",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Inner hair cell-targeted AAV gene therapy in DFNB9 congenital deafness: a single-arm trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149729/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1002/ijc.70803",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972714+00:00",
-      "journal": "International Journal of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43146743",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 35,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Comments on \"The Relevance of Curative-Intent Metastasectomy in Colorectal Cancer Patients: Real-World Insights From a Certified Comprehensive Cancer Center in Germany\".",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146743/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.esmoop.2026.108668",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972684+00:00",
-      "journal": "ESMO Open",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43148481",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 43,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "A failed trial is not a failed drug: the FDA withdrawal of adagrasib plus cetuximab in KRAS G12C colorectal cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148481/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.esmoop.2026.108667",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972681+00:00",
-      "journal": "ESMO Open",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43149492",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 43,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "When overall survival is immature: measuring what matters to patients without compromising evidence.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43149492/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-21001-8",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972641+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43147413",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Contour-based Prognostic Modeling of Neuroendocrine Liver Metastases by Primary Tumor Site.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147413/"
-    },
-    {
-      "abstract": "Small vestibular schwannomas (VSs) can be treated surgically if long-term hearing preservation is the goal; however, reliable preoperative hearing outcome prediction remains clinically challenging. We examined radiomic features in preoperative MRI scans of small VSs to determine whether they can be used to predict postoperative hearing outcomes. This single-center study identified adult (≥18 years) patients with small VSs who underwent hearing preservation surgery and had preoperative T1-weighted ​​with contrast (T1C) and thin-cut T2-weighted (T2WI) MRI scans, along with pre- and postoperative audiograms. Demographics, hearing outcomes, and relevant radiographic measurements (tumor-cochlea distance and overlap between the fundus and the cochlea) were collected. Image normalization, tumor segmentation, and radiomics extraction quantified radiomic features and facilitated development of a prediction model for hearing loss. Logistic regression models were fitted using clinical features only, clinical features with T2WI radiomics, and clinical features with T2WI- and T1C radiomics. Among 60 patients with small VSs treated between January 2005 and June 2025, 48 (78%) had serviceable hearing preoperatively. Postoperative hearing loss prediction had an area under the receiver operating characteristic curve (AUC) of 0.862 in the clinical variable-only model. T2WI and T1C radiomic features improved AUC to 0.897 and 0.914, respectively. Across models, only p​reoperative hearing independently predicted postoperative hearing loss. The overlap of fundus and cochlea independently predicted postoperative hearing preservation. Integration of radiomics and known clinical factors for hearing outcomes after VS surgery yielded highly accurate models. This represents the first step towards developing risk-stratification tools for personalized treatment selection.",
-      "doi": "10.1007/s11060-026-05898-5",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972620+00:00",
-      "journal": "Journal of Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43147453",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Predicting postoperative hearing outcomes for small vestibular schwannomas: an integrated radiomics and clinical prediction model.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147453/"
-    },
-    {
-      "abstract": "Metastatic anal squamous cell carcinoma (ASCC) is considered incurable, with limited long-term survival. Whether a subset of patients with oligometastatic ASCC may achieve durable remission or cure with aggressive local therapy remains undefined. We evaluated outcomes following definitive chemoradiation (CRT), with or without metastasis-directed therapy (MDT), focusing on completion of total ablative therapy (TAT). We performed a single-institution retrospective analysis of patients with biopsy-confirmed ASCC and limited distant metastases treated from 2010-2024. Oligometastatic disease was defined as 1-5 lesions or involvement of ≤3 organs, with all sites amenable to curative-intent MDT. Patients with M1 disease limited to non-regional abdominopelvic nodes were excluded. All patients received definitive-intent CRT to the primary tumor, with or without MDT. TAT was defined as local therapy to all known sites of disease following completion of CRT, including patients who achieved a complete response to CRT, with no residual metastatic disease requiring additional local therapy. Outcomes included progression-free survival (PFS), overall survival (OS), and time to polymetastatic progression. Thirty-six patients were included, with median follow-up of 72 months. At last follow-up, 58% of patients were alive and 33% had no evidence of disease, with durable remissions beyond five years. Three-year PFS and OS were 29% (95% CI, 17-50%) and 54% (95% CI, 38-75%), respectively. The 3-year cumulative incidence of polymetastatic progression was 33%. In an exploratory analysis, patients who completed TAT had longer PFS (3-year PFS 36% vs. 0%, p=0.046) than those who did not. Definitive-intent CRT, with or without MDT, was associated with durable long-term outcomes in patients with oligometastatic ASCC, with a substantial subset achieving prolonged PFS consistent with potential cure. Patients with limited metastatic burden who were able to complete TAT experienced prolonged disease control, supporting curative-intent multimodality therapy in carefully selected patients. These findings suggest metastatic ASCC is not uniformly incurable and support prospective evaluation of curative-intent strategies.",
-      "doi": "10.1016/j.ijrobp.2026.11.038",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972618+00:00",
-      "journal": "International Journal of Radiation Oncology, Biology, Physics",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43148634",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Curative-Intent Chemoradiation and Total Ablative Therapy in Oligometastatic Anal Squamous Cell Carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148634/"
-    },
-    {
-      "abstract": "Brachytherapy is essential to definitive chemoradiotherapy in cervical cancer, yet some patients do not receive it. In clinical practice, bulky tumors often require greater central dose escalation and more complex target coverage. We therefore examined how brachytherapy-associated survival benefit and omission vary across tumor-size groups. We identified 8,578 patients with cervical cancer who received non-surgical treatment between 2004 and 2022 from the Surveillance, Epidemiology, and End Results (SEER) database. Eligible patients had squamous cell carcinoma or adenocarcinoma histology, localized or regional disease, received external beam radiotherapy and chemotherapy, and had known tumor size. Inverse probability of treatment weighting (IPTW) was used to balance baseline covariates between the brachytherapy and no-brachytherapy groups within 3 prespecified tumor-size strata (<4 cm, 4 to <8 cm, and ≥8 cm). The primary endpoint was overall survival (OS). Brachytherapy was associated with better OS compared with no brachytherapy in all tumor-size groups, with the largest benefit observed in tumors ≥8 cm. IPTW-adjusted hazard ratios (HRs) were 0.65 (95% confidence interval [CI], 0.53-0.79) for tumors <4 cm, 0.70 (95% CI, 0.64-0.76) for tumors 4 to <8 cm, and 0.55 (95% CI, 0.47-0.65) for tumors ≥8 cm. The corresponding absolute 5-year OS differences were +14.2%, +11.5%, and +19.6%, with the ≥8 cm stratum showing the strongest association on interaction testing (P = .005). Among tumors ≥4 cm, a paradox emerged: as tumor size increased from 4-6 cm to ≥10 cm, the absolute 5-year OS benefit rose from +11.6% to +26.5%, yet the rate of brachytherapy omission also climbed from 35% to 49%. Findings were consistent across alternative weighting, matching, landmark, and expanded-cohort analyses. Brachytherapy was associated with improved survival across tumor sizes, with the largest benefit seen in tumors ≥8 cm, among whom omission rates were also highest. This divergence reveals a clinically significant treatment-delivery gap.",
-      "doi": "10.1016/j.ijrobp.2026.11.036",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972615+00:00",
-      "journal": "International Journal of Radiation Oncology, Biology, Physics",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43148635",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Size-Dependent Brachytherapy Benefit in Cervical Cancer: A Treatment Paradox of Greatest Need and Highest Omission.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43148635/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1093/neuonc/noag301",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972612+00:00",
-      "journal": "Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43146790",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Setting new standards in consolidation therapy for Primary CNS Lymphoma: The largest phase 3 trial in a rare disease.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43146790/"
-    },
-    {
-      "abstract": "Radical antegrade modular pancreatosplenectomy (RAMPS) is an oncological procedure for left-sided pancreatic tumors that aims to optimize posterior margin clearance and lymphadenectomy. Robotic low anterior resection of the rectum (LARR) with total mesorectal excision (TME) is a well-established minimally invasive approach to treating rectal cancer. While both procedures have been well documented individually, the simultaneous robotic resection of synchronous pancreatic and rectal cancers has not previously been reported. A 70-year-old woman with cT3N1 low rectal adenocarcinoma underwent neoadjuvant chemoradiation with the intention of total neoadjuvant therapy (TNT). In interim staging before consolidation chemotherapy, a previously identified cystic tumor in the pancreatic tail demonstrated progression in size; thus, malignancy was suspected. There were no signs of distant metastases. Therefore, the multidisciplinary tumor board recommended not to continue TNT but to resect both tumors simultaneously. A two-phase robotic workflow was performed using the daVinci Xi system. First, anterior RAMPS was performed, after which the robot was redocked for robotic LARR with TME and protective ileostomy. The accompanying surgical video illustrates key steps of both procedures. Postoperative recovery was uneventful. Final pathology confirmed that both tumors had been completely removed (rectum: ypT3a, ypN0 [0/23], L0, V0, Pn0, G2, R0, cM0; pancreas: pT1b, pN0 [0/24], L0, V0, Pn0, G2, R0, cM0). The patient underwent adjuvant chemotherapy for pancreatic adenocarcinoma and had successful ileostomy reversal after completion of adjuvant treatment. Simultaneous robotic anterior RAMPS and TME is feasible and oncologically safe for selected patients. This video illustrates technical considerations involved in multiquadrant robotic oncological surgery.",
-      "doi": "10.1245/s10434-026-21059-4",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-08T04:43:40.972603+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-07",
-      "pmid": "43147414",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Simultaneous Robotic Anterior RAMPS and Low Anterior Rectal Resection with TME.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43147414/"
-    },
-    {
-      "abstract": "",
       "doi": "10.1016/j.jclinane.2026.112406",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-08T04:43:40.972544+00:00",
@@ -6883,369 +7251,6 @@
       "tier": "specialist",
       "title": "Impact of high versus low fraction of inspired oxygen for anaesthetic washout and extubation on postoperative pulmonary atelectasis formation and oxygenation: sequential randomisation and inappropriate pooling of oxygen concentrations. Comment on Br J Anaesth 2026; 137: 591-600.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43098777/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.bja.2026.08.092",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-27T11:32:27.706493+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-26",
-      "pmid": "43098778",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Postoperative hypotension in patients recovering from noncardiac surgery: from detection to clinically meaningful interpretation. Response to Br J Anaesth 2026; 137: 1846-7.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098778/"
-    },
-    {
-      "abstract": "Population-derived target ranges of drug concentrations or EEG indices are commonly used in clinical practice for the titration of anaesthesia. By definition, this inevitably results in a relative overdose for most patients and an underdose for a few. For accurate individualised titration of anaesthesia, suitable within-subject targets need to be established. To be reliable, these targets require a measurable EEG response to changes in the hypnotic drug concentration, an EEG endpoint that reliably indicates absence of consciousness, and stability in the EEG drug-dose response relationship so that it is not influenced by other factors that might change through the course of the operation.",
-      "doi": "10.1016/j.bja.2026.11.001",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-27T11:32:27.706482+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-26",
-      "pmid": "43098779",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 40,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "From population targets to personalised titration: translating within-patient electroencephalographic responses into clinical practice.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098779/"
-    },
-    {
-      "abstract": "Cardiac surgery-associated acute kidney injury (CSA-AKI) is common and strongly associated with adverse outcomes. Whether the timing of renal recovery adds prognostic information beyond AKI severity remains uncertain. We examined the association between renal recovery status after CSA-AKI and long-term mortality. In a retrospective cohort from a nationally representative US electronic health record platform (2016-25), we identified adults who developed CSA-AKI within 7 days of coronary artery bypass grafting, valve surgery, or thoracic aortic surgery. The primary exposure was renal recovery status at 7 (early recovery) and 90 days (transition to chronic kidney disease [CKD]) after CSA-AKI onset. Full renal recovery was defined as a return of serum creatinine to <1.5× baseline and <26 μM above baseline, without dialysis. Multivariable Cox proportional hazards models estimated associations between non-recovery and the primary outcome of all-cause mortality, adjusting for AKI stage and prespecified covariates. From 539 658 patients, 111 232 (20.6%) developed CSA-AKI (mean age 68 yr; range 19-94; 28% female). In the early-recovery analysis, 90 029 of 111 232 patients (80.9%) recovered within 7 days; in the CKD-transition analysis, 94 064 of 100 916 (93.2%) recovered within 90 days. Both early non-recovery (adjusted hazard ratio 1.20; 95% CI 1.15-1.25; P<0.001) and transition to CKD by day 90 (adjusted hazard ratio 1.12; 95% CI 1.04-1.20; P=0.002) were independently associated with higher mortality. Our findings were consistent across AKI stages. Both delayed renal recovery and transition to CKD after CSA-AKI are associated with higher long-term all-cause mortality that is independent of CSA-AKI severity.",
-      "doi": "10.1016/j.bja.2026.10.019",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-27T11:32:27.706428+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-26",
-      "pmid": "43098774",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Prognostic value of early renal recovery after cardiac surgery-associated acute kidney injury: a retrospective cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43098774/"
-    },
-    {
-      "abstract": "Intrathecal prilocaine is used commonly in ambulatory surgery due to its favourable recovery profile, but its use for cervical cerclage is not well established. We aimed to examine the recovery profiles of equipotent intrathecal injections of hyperbaric prilocaine 2% and bupivacaine 0.5% for transvaginal cervical cerclage. We hypothesised that hyperbaric prilocaine 2% would result in a faster recovery of motor function. We recruited pregnant women undergoing transvaginal cervical cerclage. Patients were allocated randomly to intrathecal injections of either 2 ml hyperbaric prilocaine 2% with 15 μg fentanyl or 2 ml hyperbaric bupivacaine 0.5% with 15 μg fentanyl. The primary outcome was time from intrathecal injection to full movement of legs (Bromage score of 1). Secondary outcomes included times to: regression of sensory block; first micturition; first ambulation; and meeting hospital discharge criteria. We enrolled 135 women and omitted one due to incomplete data, leaving 67 patients in each group. Mean (SD) time to achieve a Bromage score of 1 for the prilocaine group was 88 (51) min compared with 129 (63) min for the bupivacaine group (mean difference 40 min, 95%CI 21-60, p < 0.001). Prilocaine was also superior to bupivacaine with respect to time to regression of sensory block (mean difference 54 min, 95%CI 42-66, p < 0.001); first spontaneous micturition (mean difference 113 min, 95%CI 61-164, p < 0.001); first ambulation (mean difference 59 min, 95%CI 34-83, p < 0.001); and meeting hospital discharge criteria (estimated between-group difference 74 min, 95%CI 38-108, p < 0.001). Intrathecal prilocaine for cervical cerclage results in a faster recovery of motor and sensory function, with similar efficacy to bupivacaine, as well as a shorter time to ambulation and meeting discharge criteria.",
-      "doi": "10.1111/anae.70459",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-27T11:32:27.706402+00:00",
-      "journal": "Anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-26",
-      "pmid": "43100056",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Subarachnoid administration of hyperbaric prilocaine compared with hyperbaric bupivacaine for cervical cerclage (PRILOCC) in pregnant women: a multicentre, double-blind randomised controlled trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43100056/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1007/s00540-026-03964-w",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T11:03:37.716894+00:00",
-      "journal": "Journal of anesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-26",
-      "pmid": "43086509",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 48,
-      "publication_types": [
-        "Letter",
-        "Comment"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial",
-        "meta_analysis"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Comment on \"Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials\" by Koo et al.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086509/"
-    },
-    {
-      "abstract": "Electrolyte deficiencies and their treatment are ubiquitous in patients admitted to the intensive care unit (ICU). We sought to conduct a narrative review of hypocalcemia, hypomagnesemia, hypophosphatemia, and hypokalemia in critical care. We searched Ovid MEDLINE®, Embase®, Cochrane CENTRAL, and reference lists for information relevant to the physiology, epidemiology, and treatment of electrolyte deficiencies in adults with critical illness. We also looked for information about financial costs and environmental impact of treatment. Electrolyte deficiencies are common in patients admitted to the ICU, with prevalences of 55-88% for hypocalcemia, 27-66% for hypomagnesemia, 15-53% for hypophosphatemia, and 17-50% for hypokalemia. Neuromuscular and cardiovascular symptoms are common to all four deficiencies, and the benefits and harms of routine or protocolized treatment are uncertain. Calcium replacement is potentially fraught, with possible harm in cardiac arrest data, lack of any randomized controlled trials (RCTs) investigating replacement, and difficulties diagnosing deficiency outside of ionized calcium measurement. Prophylactic magnesium administration may prevent postoperative atrial fibrillation in patients undergoing cardiac surgery, but whether protocolized replacement reduces atrial fibrillation or mortality in patients with critical illness without cardiac problems is uncertain. Phosphate replacement may be relevant to ventilator weaning and ICU-acquired weakness, owing to its physiologic role in cellular energy and available clinical data. Potassium replacement has been investigated in large observational studies and an RCT, indicating that higher thresholds are not superior to lower ones. Enteral replacement is associated with lower costs and less environmental impact compared with the intravenous route. Electrolyte deficiencies and their treatment are common in adult patients admitted to the ICU. The impact of particular thresholds and dosing strategies for treatment on patient outcomes, resource use, and the environment remain important areas for future research.",
-      "doi": "10.1007/s12630-026-03212-5",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T11:03:37.716863+00:00",
-      "journal": "Canadian journal of anesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43086548",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Electrolyte deficiencies in adult patients admitted to the intensive care unit: a narrative review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43086548/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1002/pan.70356",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573901+00:00",
-      "journal": "Paediatric anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084236",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Not Just Fit for Surgery, Ready for Their Perioperative Journey: Preoperative Care for Children and Young People.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084236/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1213/ANE.0000000000008423",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573865+00:00",
-      "journal": "Anesthesia and analgesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084825",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Applying Time-Driven Activity-Based Costing to Quantify the Cost of Rescue Transesophageal Echocardiography: An Emergency Diagnostic Service.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084825/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1213/ANE.0000000000008415",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573861+00:00",
-      "journal": "Anesthesia and analgesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084826",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Perioperative Troponin Measurement in Patients Undergoing Noncardiac Surgery: What We Know, What Is Debated, and What Should Come Next.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084826/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1213/ANE.0000000000008397",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573857+00:00",
-      "journal": "Anesthesia and analgesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084827",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "From Evidence to Action: Overcoming Challenges in Clinical Practice Change-T.H. Seldon Memorial Lecture 2026.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084827/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1213/ANE.0000000000008413",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573852+00:00",
-      "journal": "Anesthesia and analgesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084828",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "A Tiered Model for Trauma Anesthesiology Capacity Building in Latin America.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084828/"
-    },
-    {
-      "abstract": "The United States faces evolving anesthesia workforce challenges associated with population aging, rising surgical demand, and training pipeline constraints. Understanding projected supply and demand for anesthesiology physicians and certified registered nurse anesthetists (CRNAs) is essential for workforce planning, training policy, and team-based care models. This study presents a secondary analysis of US Health Resources and Services Administration (HRSA) workforce projections from 2022 to 2037, accessed in December 2025. Full-time-equivalent (FTE) supply and demand were extracted for anesthesiology physicians and CRNAs at three levels of aggregation: national totals, all 50 states and the District of Columbia, and urban-rural strata. The primary outcome was adequacy, defined as the ratio of FTE supply to FTE demand. Secondary outcomes were the absolute workforce gap (supply minus demand), state-level distributional inequality (unweighted Gini coefficient and coefficient of variation [CV]), urban-rural adequacy, and 2037 adequacy under four HRSA-specified alternative supply scenarios (fewer graduates, more graduates, earlier retirement, later retirement). Because the HRSA model is deterministic, all values are point estimates without confidence intervals, and no statistical hypothesis testing was performed. National anesthesiology physician adequacy declined from 1.00 in 2022 (55,330 vs 55,330 FTEs; a value fixed by model calibration rather than observed) to 0.86 in 2037 (52,310 vs 60,760 FTEs; shortfall: 8,450 FTEs). CRNA adequacy rose from 1.00 in 2022 (59,460 vs 59,460 FTEs) to 1.14 (74,680 vs 65,300 FTEs; supply exceeding modeled demand by 9,380 FTEs). State-level physician adequacy deteriorated (median: 0.94-0.79; Gini: 0.16-0.19), while CRNA adequacy improved (median: 0.79-0.98; Gini: 0.39-0.31). Nonmetropolitan physician adequacy reached 0.24 by 2037 compared with 0.96 in metropolitan areas, versus nonmetropolitan CRNA adequacy of 1.71. Physician shortfalls persisted under all modeled scenarios (range: 0.81-0.91); CRNA supply remained above modeled demand in every scenario (range: 1.09-1.20). From 2022 to 2037, anesthesiology physician and CRNA workforces are projected to follow divergent adequacy trajectories, with geographic maldistribution and severe rural physician deficits. These deterministic projections are hypothesis-generating and support further evaluation of targeted workforce strategies that account for geographic variation, the complementary roles of each profession, and the organizational models through which anesthesia care is delivered.",
-      "doi": "10.1213/ANE.0000000000008404",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-26T02:17:11.573806+00:00",
-      "journal": "Anesthesia and analgesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43084831",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "US Anesthesia Workforce Adequacy Through 2037: National Projections for Anesthesiology Physicians and Nurse Anesthetists.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43084831/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1097/ALN.0000000000006425",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-25T19:14:20.056959+00:00",
-      "journal": "Anesthesiology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-25",
-      "pmid": "43081977",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Safer Roads, Safer Surgery: Lessons from a Landmark Pragmatic Trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43081977/"
-    },
-    {
-      "abstract": "Implantable spinal cord stimulators (SCSs) for the treatment of refractory neuropathic pain are becoming increasingly common in patients presenting for surgery, and their presence has important implications for anesthetic care. This is particularly relevant in obstetric anesthesia, where neuraxial techniques are routinely employed for labour analgesia and anesthesia for Cesarean delivery. In this Continuing Professional Development module, we synthesize the available case experience from the literature and provide practical recommendations to guide anesthesiologists in the perioperative management of obstetric patients with an SCS. Numerous case reports describe the safe use of both epidural and spinal anesthetic techniques in obstetric patients with an SCS. All obstetric patients with an SCS should undergo antenatal consultation with an anesthesiologist and neuromodulation specialist (usually a pain medicine physician or neurosurgeon) responsible for managing the device. Preprocedural planning, including review of relevant imaging and a focused physical examination, is essential to minimize the risk of device damage. Ultrasound can be used to assist the provider in identifying a safe neuraxial access point and may also help to improve first-pass success. The literature suggests that prior implantation of SCS components within the epidural space may be associated with a higher risk of SCS lead movement, potential for infection, and inadequate epidural labour analgesia and surgical anesthesia. In contrast, the success of spinal anesthesia for Cesarean delivery appears largely unaffected by the presence of neurostimulation leads. In patients undergoing Cesarean delivery, management considerations include temporary device inactivation, minimizing the use of monopolar cautery, and being familiar with the course of the device's leads from the impulse generator to the stimulating electrode to avoid inadvertent surgical damage. Neuraxial anesthesia is feasible and generally safe for obstetric patients with an SCS but requires careful planning and awareness of unique risks. Antenatal anesthesiology and neuromodulation consultation, imaging review, ultrasound guidance, and patient counselling can help optimize outcomes and minimize complications.",
-      "doi": "10.1007/s12630-026-03235-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-25T19:14:20.056951+00:00",
-      "journal": "Canadian journal of anesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-24",
-      "pmid": "43079167",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Anesthetic considerations for obstetric patients with an implanted spinal cord stimulator.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43079167/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1136/rapm-2026-108613",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-11-25T09:10:58.378144+00:00",
-      "journal": "Regional anesthesia and pain medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-11-24",
-      "pmid": "43078574",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Beyond adding blocks: rethinking regional analgesia for anterior cruciate ligament reconstruction.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43078574/"
     }
   ],
   "schema_version": "0.3",
