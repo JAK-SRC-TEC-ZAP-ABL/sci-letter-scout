@@ -1,12 +1,281 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-13T23:25:47.102604+00:00",
+  "generated_at": "2026-12-14T10:56:36.404643+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Immune checkpoint blockade and other immunotherapies have transformed cancer treatment, yet durable clinical benefit remains limited in many patients owing to tolerogenic tumor microenvironments (TMEs) or immune-cold TMEs. These tumors are characterized by defective antigen presentation, impaired immune priming, restricted T-cell infiltration and widespread immunosuppressive remodeling, creating multiple barriers to effective antitumor immunity. Consequently, strategies that simply stimulate immune responses are frequently insufficient. In this Review, we synthesize current understanding of the molecular, metabolic, stromal, vascular and spatial mechanisms that establish immune-cold TMEs and examine how these processes converge on common functional bottlenecks that sustain immune resistance across diverse cancer types. We further discuss emerging therapeutic strategies that integrate innate immune activation, stromal remodeling, metabolic normalization, vascular reprogramming and myeloid modulation to overcome these complementary barriers. Finally, we propose a mechanistic framework for biomarker development, patient stratification and rational combination therapies that align therapeutic intervention with the dominant biological constraints of individual tumors. By reframing immune-cold TMEs as products of convergent regulatory networks rather than isolated defects, and by introducing a paradigm of state-transition engineering that identifies the dominant functional bottleneck governing each tumor and sequences intervention accordingly, this Review provides a conceptual framework for reengineering immune-cold tumors into immune-responsive states and advancing precision cancer immunotherapy.",
+      "doi": "10.1038/s41392-026-03113-5",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285618+00:00",
+      "journal": "Signal Transduction and Targeted Therapy",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-14",
+      "pmid": "43181481",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Reprogramming the cold tumor microenvironment for multi-modal immunotherapeutic strategies in cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181481/"
+    },
+    {
+      "abstract": "Ovarian cancer (OC) is the leading cause of death among female reproductive tract tumors, and chemotherapy resistance remains a major obstacle to successful treatment. Emerging evidence has implicated abnormal fatty acid synthesis in tumor progression, yet its role in drug resistance of OC remains incompletely understood. Here, we found that the expression of lipid droplets and key lipogenic enzymes were significantly elevated in OC tissues and cells, and high expression of key lipogenic enzymes was associated with poor overall survival rate in OC patients. Interestingly, the expression of lipid droplets and key lipogenic enzymes were further increased in paclitaxel resistant OC cells. Mechanistically, AKT phosphorylation was found to modulate fatty acid synthesis in paclitaxel-resistant OC cells, and pharmacological activation or inhibition of AKT respectively promoted or suppressed this process. Fatostatin, an inhibitor of SREBP1 maturation, suppressed SREBP1-mediated lipogenesis and enhanced paclitaxel sensitivity in resistant cells. Combination index analysis confirmed a synergistic interaction between fatostatin and paclitaxel (CI < 1 at ED25-ED75). In paclitaxel resistant OC cells and subcutaneous xenograft tumor models in nude mice, combined treatment with fatostatin and paclitaxel significantly improved antitumor efficacy compared with either agent alone. Collectively, our findings identify the SREBP1-mediated lipogenic axis, modulated by AKT, as a therapeutically targetable vulnerability, and suggest that targeting fatty acid synthesis may represent a promising strategy to overcome paclitaxel resistance in ovarian cancer.",
+      "doi": "10.1016/j.tranon.2026.103145",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285887+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181199",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Fatostatin enhances paclitaxel sensitivity by suppressing SREBP1-mediated lipogenesis, an axis modulated by AKT.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181199/"
+    },
+    {
+      "abstract": "The identification of transcriptomic signatures can be influenced by normalization strategy and unwanted technical variations. In this study, we investigated the impact of RUVIII-PRPS normalization on drug resistance signature discovery using RECIST-based clinical annotations from The Cancer Genome Atlas breast cancer cohort. RUVIII-PRPS normalized data were analyzed using limma framework While an independent DESeq2 analysis was performed on the corresponding raw count data. Concordance analysis identified differentially expressed genes across both models. Gene Set Enrichment Analysis and Gene Ontology enrichment analysis were performed to characterize the biological pathways and functional categories associated with the consensus signature. Differential expression and pathway analyses identified Epithelial Mesenchymal Transition (EMT) as the predominant associated pathway. Among the genes uniquely identified following RUVIII-PRPS/limma normalization, RGS4 also appeared within the EMT leading-edge genes, supporting its potential biological relevance. Concordance analysis revealed 23 upregulated resistance-associated consensus genes, including a stringent core set of 12 common genes. Functional enrichment analysis demonstrated significant enrichment of Extra Cellular Matrix (ECM) related components and functions. The resulting 23 gene consensus signature exhibited higher expression in resistant samples than in sensitives demonstrating good discriminatory performance (AUC = 0.907), which remained stable following bootstrap resampling (median bootstrap AUC ≈ 0.906, 95% CI: 0.86-0.95). PR-AUC was 0.481, and balanced accuracy was 85.03%. External evaluation using a 17 gene subset in GSE25065 showed limited discrimination (AUC = 0.466; 95% CI: 0.369-0.563; P = 0.5053). These findings identify a candidate resistance-associated signature with biological links to EMT and extracellular matrix remodeling, but further validation in clinically independent cohorts is required.",
+      "doi": "10.1016/j.tranon.2026.103149",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285881+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181200",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Integrative transcriptomic analysis identifies a candidate breast cancer treatment-resistance signature using RUVIII-PRPS normalized data and DESeq2.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181200/"
+    },
+    {
+      "abstract": "Control of metastatic lymph nodes (LNs) is one of the key determinants of prognosis for patients with head and neck squamous cell carcinoma (HNSCC). However, excessive removal of LNs, particularly non-metastatic LNs, may impair the induction and maintenance of effective antitumor immune responses because they serve as immunologic reservoirs. This study investigated the clinical significance of non-metastatic LNs in patients with HNSCC. The study included 182 patients with HNSCC who underwent initial curative surgery. The associations of clinicopathologic variables were analyzed including nodal status, extranodal extension (ENE), log odds of positive lymph nodes (LODDS), and numbers of resected, metastatic, and non-metastatic LNs, with clinical outcomes. Systemic inflammatory indices and immune-related gene expression in paired metastatic and non-metastatic LNs also were analyzed. Metastatic LN count and LODDS were significantly associated with both progression-free survival (PFS) and overall survival (OS). In contrast, the prognostic significance of the non-metastatic LN count differed according to nodal status: a higher non-metastatic LN count was associated with better PFS for pN0 patients but poorer PFS and OS for pN+ patients. Metastatic and non-metastatic LN counts were not significantly correlated, suggesting that the prognostic significance of non-metastatic LNs is independent of metastatic LN burden. Furthermore, ENE was associated with a higher neutrophil-to-lymphocyte ratio (NLR), whereas increased metastatic LN count was associated with a lower lymphocyte-to-monocyte ratio (LMR). Immune-related gene expression analysis demonstrated significantly higher expression of CD8A, PTPRC, GZMB, FOXP3, and PDCD1 in non-metastatic LNs. These findings demonstrate the clinical significance of non-metastatic LNs and suggest that their immunologic role should be considered in the refining of neck dissection strategies.",
+      "doi": "10.1245/s10434-026-20989-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285875+00:00",
+      "journal": "Annals of Surgical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181670",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Clinical Significance of Non-metastatic Lymph Nodes in Surgically Treated Head and Neck Squamous Cell Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181670/"
+    },
+    {
+      "abstract": "Lung cancer brain metastasis (LCBM) is a distinct manifestation of lung cancer with a poor prognosis and is regarded as a disease entity separate from its primary counterpart. We sought to characterize the genomic landscape of LCBM and establish a novel molecular framework. We integrated a multi-center LCBM genomic cohort by combining our in-house (n = 169) and public (n = 346) sequencing data, comprising both whole-exome sequencing (WES) and targeted panel sequencing. Guided by OncoclassfieR, our in-house Jaccard-based clustering method, we characterized population-associated mutational and clinical features and applied a practical TP53/EGFR-based stratification to map the mutational landscape, co-mutation networks, and subclonal evolutionary trajectories across clinical and histological boundaries. The WES datasets served for genome-wide characterization and for evaluating the same stratification. Comparison of the two panel cohorts revealed population-associated differences in genomic and clinical features. A practical TP53/EGFR-based stratification, guided by OncoclassfieR, defined four groups: TP53+ EGFR+ was enriched for non-smoking female patients, whereas TP53- EGFR- frequently harbored concurrent KRAS-STK11-KEAP1 mutations. TP53+ EGFR- showed the highest tumor mutational burden, dominant tobacco-associated signatures and the least favorable overall survival in Huashan_panel, whereas TP53- EGFR+ was characterized by recurrent CTNNB1 mutations and a more indolent clinical course. The same four groups were recovered in the independent WES datasets, and subclonal reconstruction in one case was consistent with EGFR/CTNNB1 subclone expansion after treatment. A practical TP53/EGFR-based stratification defines four LCBM groups with distinct genomic and clinical associations. The TP53+ EGFR- group is associated with a highly aggressive, tobacco-driven and high-TMB phenotype, whereas the TP53-/EGFR+ group frequently harbors CTNNB1 mutations and confers a relatively indolent clinical course. These findings provide a basis for future risk stratification and biomarker-driven studies.",
+      "doi": "10.1186/s40364-026-01055-2",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285846+00:00",
+      "journal": "Biomarker Research",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181915",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Genomic landscape of lung cancer brain metastasis reveals a TP53/EGFR-defined stratification with distinct clinical associations.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181915/"
+    },
+    {
+      "abstract": "Immune checkpoint inhibitors are established therapy for advanced Merkel cell carcinoma (MCC), but data comparing neoadjuvant (NIT) and adjuvant immunotherapy (AIT) for resectable stage III disease are limited. We compared overall survival (OS) by immunotherapy sequence and evaluated nodal response and factors associated with NIT. Patients with clinical stage III MCC undergoing resection, nodal treatment, and immunotherapy were identified in the National Cancer Database (2016⁠-⁠2023). OS was compared from a 90-day postoperative landmark using Kaplan-Meier analysis, multivariable Cox regression, and inverse probability of treatment weighting (IPTW). Of 161 patients, 59 (36.6%) received NIT. Three-year OS was 68.6% with NIT and 61.5% with AIT (adjusted hazard ratio [aHR] = 0.98; 95% confidence interval [CI], 0.51⁠-⁠1.86), with similar results after IPTW (hazard ratio [HR] = 0.84; 95% CI, 0.45⁠-⁠1.57). Of 56 response-evaluable NIT patients, 18 (32.1%) were ypN0 (3-year OS, 82.4% vs 56.2%; aHR = 0.46; 95% CI, 0.13⁠-⁠1.60). NIT was associated with academic facilities (odds ratio [OR] = 2.51; 95% CI, 1.22⁠-⁠5.15) and later diagnosis year (OR per year = 1.24; 95% CI, 1.02⁠-⁠1.51). NIT and AIT were associated with similar OS. ypN0 after NIT was associated with numerically, but not significantly, higher survival. NIT was more common at academic facilities and in recent years.",
+      "doi": "10.1002/jso.70483",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285783+00:00",
+      "journal": "Journal of Surgical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43182132",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Neoadjuvant Vs Adjuvant Immunotherapy for Resectable Stage III Merkel Cell Carcinoma: A National Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182132/"
+    },
+    {
+      "abstract": "Macrophage states associated with immune escape in esophageal squamous cell carcinoma (ESCC) remain incompletely defined. We investigated CCL18-positive tumor-associated macrophages (CCL18_TAM) and their SIGLEC10-associated features. Seven public single-cell RNA-sequencing cohorts were integrated, comprising 339,316 cells from 31 ESCC and 19 non-malignant samples. Analyses assessed myeloid abundance, transcriptional regulation, cell communication, pathways, and pseudotime. Eight bulk RNA-seq samples comprising four tumor-normal pairs and HNSCC spatial reference data provided exploratory supporting evidence. CCL18_TAM represented 56.65% of tumor monocytes/macrophages versus 16.42% in non-malignant tissues (sample-level Wilcoxon P = 1.86 × 10⁻⁶), despite similar overall monocyte/macrophage proportions. Among 12,666 CCL18_TAM, 3102 expressed SIGLEC10; positivity was higher in tumors (25.74% versus 18.22%). A high-versus-low SIGLEC10 expression contrast within ESCC-derived SIGLEC10-positive CCL18_TAM identified 902 candidate genes, predominantly with lower expression in the high group. Epithelial CD24 and macrophage SIGLEC10 expression supported a candidate ligand-receptor association. Functional and drug-target analyses pointed to IL1-related signalling, and processes associated with sterol- and iron. Thus spatial patterns were variable among reference sections, and the modeling of biomarkers was still exploratory. CCL18_TAM were enriched in ESCC and exhibited SIGLEC10-associated heterogeneity involving inflammatory, metabolic, and immune-checkpoint programs. These computational findings generate hypotheses for macrophage-directed research but do not establish checkpoint causality, metabolic flux, or therapeutic efficacy. Independent functional and clinical validation in ESCC is required.",
+      "doi": "10.1016/j.tranon.2026.103156",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285716+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181201",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Integrated single-cell transcriptomics identifies a SIGLEC10-positive CCL18 tumor-associated macrophage state linked to anti-phagocytic checkpoint signaling in esophageal squamous cell carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181201/"
+    },
+    {
+      "abstract": "Preclinical models revealed that STING pathway activation can counteract tumor induced immunosuppression. However, in depth mechanistic analyses in the human system are limited. Our present study aims to elucidate the cellular and molecular responses induced by a STING agonist within an immunosuppressive tumor microenvironment such as microsatellite stable (MSS) colorectal cancer (CRC), a tumor entity where immune checkpoint inhibitors have shown little or no clinical activity. Freshly resected human CRC tissues from a total of 79 patients were used to generate patient-derived precision-cut tumor slice (PCTS) cultures for ex vivo treatment with the second-generation STING agonist BI1703880. Early transcriptional changes induced by STING activation were assessed by single cell RNA sequencing in three independent CRC tissue samples and further confirmed by cytokine profiling, flow cytometry, and immunohistochemistry using a broader cohort of samples. Mechanistic studies included pharmacological blockade of T-cell receptor and type I interferon signaling pathways and assessment of chemokine-dependent T cell migration. In addition, STING-induced immune responses were compared with those elicited by an EpCAM/CD3 bispecific antibody as a surrogate for T-cell receptor (TCR) stimulation. In-depth analysis of the TME revealed STING-induced rapid and robust innate interferon-stimulated programs in particular in MSS CRC, accompanied by increased CXCL10 and type I Interferon secretion. Single-cell profiling demonstrated broad activation of IFN-I/antiviral pathways across immune and stromal compartments and identified CD4​+ T cells, in addition to the known activation of myeloid cells, as prominent early responders. While STING activation reduced T-cell viability, it also induced TCR-independent T-cell activation in the absence of overt cytolytic function. Notably, STING activation in T cells enhanced the transcription of immune-attracting chemokines CXCL10 and CCL5, potentially contributing to pro-inflammatory remodeling and immune infiltration within the TME. These STING-induced immune effects were complemented by EpCAM/CD3 bispecific antibody treatment, which enhanced tumor cytotoxicity and chemokine production in CRC PCTS. In summary, ex vivo STING activation in human CRC PCTS identifies STING agonist treatment as a possible strategy to reinvigorate antitumor immune responses within the TME of CRC.",
+      "doi": "10.1186/s40364-026-01056-1",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285634+00:00",
+      "journal": "Biomarker Research",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181852",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "STING agonist rewires the tumor microenvironment of human colorectal cancer and complements classical T-cell activation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181852/"
+    },
+    {
+      "abstract": "Pancreatic ductal adenocarcinoma (PDAC) is characterized by extensive desmoplasia, in which activated mesenchymal cells and extracellular matrix (ECM) components, particularly collagen I and hyaluronic acid, comprise the majority of tumor volume. However, the cellular origins and regulatory mechanisms driving desmoplastic stroma formation remain incompletely understood. Here, we investigated the role of extracellular HSP90α (eHSP90α), a secreted protein elevated in most PDAC patients, in promoting mesenchymal transition and activation (MTA) and evaluated whether targeting eHSP90α with the neutralizing antibody HH01 could represent a novel anti-desmoplasia therapeutic strategy. Integrated single-cell RNA sequencing data comprising 130,559 cells from PDAC and adjacent non-tumor tissues were analyzed to identify cellular sources of collagen Iα1 expression. Mechanistic studies were performed in epithelial cells, endothelial cells, macrophages, and PDAC cells using recombinant HSP90α, molecular knockdown approaches, and signaling inhibitors. Therapeutic efficacy of HH01 was evaluated in multiple murine PDAC models, including syngeneic PDAC plus MTA cell grafts, K-RasG12D (KC) transgenic mice, and humanized PDAC plus MTA cell xenografts. Clinical relevance was examined using TCGA-PAAD datasets. Single-cell analyses revealed that, besides fibroblasts and stellate cells, tumor cells, ductal epithelial cells, endothelial cells, macrophages, acinar cells, and endocrine cells could contribute to collagen Iα1 production after acquiring α-SMA expression. eHSP90α induced epithelial-to-mesenchymal transition, endothelial-to-mesenchymal transition, and M2-macrophage-to-mesenchymal transition, accompanied by increased collagen Iα1, hyaluronic acid synthases, and TCF12 expression. Gene Ontology analyses identified collagen-containing ECM pathways as consistently enriched across multiple cell lineages. TCF12 knockdown abolished eHSP90α-induced MTA and ECM gene expression, establishing TCF12 as a critical downstream mediator. Clinically, TCF12 and collagen Iα1 interacting expression was associated with poor patient outcomes. In multiple murine models, HH01 disrupted the eHSP90α feedforward loop, reduced desmoplasia, remodels tumor immunity, suppressed tumor progression, and significantly prolonged survival. Combination studies demonstrated that HH01 alone displayed greater efficacy than gemcitabine, FOLFIRINOX, and anti-PD-1 monotherapies, while HH01 plus gemcitabine provided comparable or enhanced therapeutic benefit without antagonism. These findings identify the eHSP90α-TCF12 axis as a central regulator of PDAC desmoplasia and support HH01 as a promising anti-desmoplasia strategy for PDAC therapy.",
+      "doi": "10.1186/s40364-026-01054-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285629+00:00",
+      "journal": "Biomarker Research",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181930",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Preclinical evaluation of targeting extracellular HSP90α as an efficient anti-desmoplasia strategy for pancreatic adenocarcinoma therapy.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181930/"
+    },
+    {
+      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy for T-cell acute lymphoblastic leukemia (T-ALL) is limited by shared antigen expression across malignant cells, normal T cells, and therapeutic CAR T cells, resulting in fratricide and prolonged T-cell aplasia. Tumor-selective antigens and T-cell receptor clonotypes may address both limitations, whereas dynamically regulated antigens can reduce self-recognition while preserving antitumor potency. Pan-T-cell targeting instead relies on engineering strategies to mitigate fratricide but may not prevent immune suppression. Despite meaningful clinical responses, durable remissions without requiring consolidative allogeneic transplantation remains challenging. Here, we review preclinical targets, ongoing clinical trials, and approaches to mitigate fratricide in T-ALL.",
+      "doi": "10.1186/s13045-026-01880-w",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285612+00:00",
+      "journal": "Journal of Hematology & Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181899",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Fratricidal CAR T cells in T-cell malignancies: translational strategies to overcome friendly fire.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181899/"
+    },
+    {
+      "abstract": "High-risk newly diagnosed multiple myeloma (HR-NDMM) affects approximately 20%-30% of patients and remains associated with early relapse and inferior survival despite major therapeutic advances. Existing international guidelines address High-risk multiple myeloma (HR-MM) within broader multiple myeloma recommendations, without dedicated evidence synthesis or consistent incorporation of immunotherapy-era data. We therefore developed an evidence-based clinical practice guideline specifically focused on the management of HR-MM. This guideline was developed by a multidisciplinary guideline development group using the Grading of Recommendations, Assessment, Development, and Evaluations (GRADE) framework in accordance with the Guideline International Network (GIN)-McMaster Guideline Development Checklist (GDC). Systematic literature searches were conducted across seven databases through June 2025. Evidence certainty was assessed using standard GRADE domains, and recommendations were formulated through structured Evidence-to-Decision deliberations and finalized by expert consensus. Recommendations were developed across six priority clinical questions addressing risk stratification, frontline therapy, post-transplant intensification, maintenance therapy, sustained measurable residual disease (MRD) negativity, and the management of relapsed/refractory multiple myeloma complicated by extramedullary disease (EMD) or secondary plasma cell leukemia (sPCL). Current evidence was insufficient to identify a universally preferred prognostic model; where appropriate molecular platforms are available, a layered approach combining validated clinical staging with validated genomic or gene-expression-based models was conditionally suggested. A CD38 monoclonal antibody-based quadruplet frontline strategy was conditionally suggested for transplant-eligible patients and selected fit, non-frail transplant-ineligible patients. Post-transplant intensification was conditionally suggested according to prior induction intensity and post-transplant MRD status. Dual-agent maintenance was conditionally suggested over single-agent maintenance. Sustained MRD negativity was considered a prognostic indicator with direct evidence in cytogenetically defined HR-NDMM remaining limited. For patients with EMD, T-cell-redirecting immunotherapy was conditionally suggested over conventional chemotherapy-based regimens alone. For sPCL, T-cell-redirecting immunotherapy may be considered in eligible patients, preferably within a clinical trial, based predominantly on indirect evidence and expert consensus. This guideline provides the first dedicated GRADE-based evidence synthesis and recommendation framework specifically focused on HR-MM across the full management continuum. The overall evidence base remains predominantly low to very low certainty, highlighting the persistent underrepresentation of high-risk patients in landmark clinical trials and the urgent need for dedicated prospective studies in genomically defined ultra-high-risk disease, MRD-directed treatment strategies, and EMD or sPCL populations. Not applicable.",
+      "doi": "10.1186/s13045-026-01879-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285564+00:00",
+      "journal": "Journal of Hematology & Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-13",
+      "pmid": "43181799",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 82,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Management of high-risk multiple myeloma: an evidence-based clinical practice guideline.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181799/"
+    },
     {
       "abstract": "",
       "doi": "10.1007/s00540-026-03971-x",
@@ -31,6 +300,30 @@
       "tier": "specialist",
       "title": "Reply to the comment on \"Effect of granisetron on the spinal anesthesia-induced hemodynamic changes: a meta-analysis of randomized controlled trials\".",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43180992/"
+    },
+    {
+      "abstract": "PSA screening alone has limited ability to predict clinically significant prostate cancer (PC) at biopsy. We examined whether combining polygenic scores for PC risk (PHS601) and inherited benign PSA elevation (PRS447) with clinical risk factors improves the prediction of clinically significant PC (Gleason ≥7) at first prostate biopsy. Among 25,222 veterans of diverse ancestry enrolled in the Million Veteran Program, 8,319 (33.0%) had clinically significant PC. In multivariable logistic regression, PHS601 (OR = 1.72 per SD) and PRS447 (OR = 0.70 per SD) were associated with clinically significant PC (both P < .001). Sequential addition of PHS601 and PRS447 to clinical features improved AUC from 0.643 to 0.717 to 0.740. Predicted probabilities of clinically significant PC at a PSA of 4 ng/mL ranged from 8.9% to 55.4% across PHS601 percentile groups. These findings support further evaluation of combined polygenic scores to improve clinically significant PC risk stratification before biopsy.",
+      "doi": "10.1093/jncics/pkag141",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285852+00:00",
+      "journal": "JNCI Cancer Spectrum",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-12",
+      "pmid": "43181423",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Incorporating polygenic scores and PSA testing for enhanced prostate cancer risk stratification.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181423/"
     },
     {
       "abstract": "",
@@ -1432,7 +1725,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172132/"
     },
     {
-      "abstract": "Peripheral nerve blocks (PNBs) are increasingly performed in patients who are anticoagulated for chronic conditions or venous thromboembolism prophylaxis, raising concern for block-site bleeding. Reported incidence of post-PNB hematoma is less than 1%, but prior studies are limited and rely on hematomas apparent on clinical exam. We hypothesized that clinically evident hematomas represent only a subset of all hematomas occurring after PNBs, that subclinical hematomas identifiable on imaging are more common, and that they occur more frequently in anticoagulated patients. In this single-center, retrospective study (University of Washington IRB 00008464; consent waived), patients receiving PNBs at Harborview Medical Center between January 14, 2014, and June 13, 2023 were identified from the Regional Anesthesia Registry and linked to CT and MRI scans performed within 30 days after block placement and to medication administration records. Only opportunistic imaging (obtained for reasons unrelated to the block) that captured the block's anatomical region was used. Anticoagulation status at the time of the block was defined by ASRA/ESRA (American Society of Regional Anesthesia/European Society of Regional Anesthesia) therapeutic window criteria. Radiology reports were text-searched for hematoma and screened sequentially by a research assistant, a senior anesthesia resident, and two regional anesthesiologists, with an attending radiologist adjudicating discordant or plausible cases. Hematoma occurrence and 95% upper confidence limits (UCL) were calculated using the Clopper-Pearson exact method. Of 17 248 PNBs placed, 18% (n=3056) were in anticoagulated patients and 82% (n=14 192) in non-anticoagulated patients. Postblock imaging covering the block region was available for 745 blocks (4.3%): 259 in anticoagulated, and 486 in non-anticoagulated patients. Among these 745 scans, 466 reports mentioned \"hematoma; sequential review excluded 465 as unrelated to the block, leaving a single hematoma in a non-anticoagulated patient deemed only possibly attributable to the PNB (the attending panel considered causation unlikely, as an intact needle tract without surrounding blood was visualized). The 95% UCL for block-site hematoma was 0.75% overall, 1.14% in non-anticoagulated patients, 1.41% in anticoagulated patients, and 1.49% in prophylactically anticoagulated patients; the study was underpowered to estimate the UCL for therapeutically anticoagulated patients. Using opportunistic CT and MRI, the occurrence of subclinical post-PNB hematoma was not higher than previously reported rates of clinically apparent hematoma, and did not materially differ between anticoagulated and non-anticoagulated patients. These findings did not support the hypothesis that subclinical hematomas are common or driven by anticoagulation. Limitations include the retrospective single-center design, potential underdetection on imaging not obtained to assess for hematoma, selection biases from a level 1 trauma center, few deep/non-compressible blocks, and predominance of chest/abdomen/pelvis imaging.",
+      "abstract": "Background Peripheral nerve blocks (PNBs) are increasingly performed in patients who are anticoagulated for chronic conditions or venous thromboembolism prophylaxis, raising concern for block-site bleeding. Reported incidence of post-PNB hematoma is less than 1%, but prior studies are limited and rely on hematomas apparent on clinical exam. We hypothesized that clinically evident hematomas represent only a subset of all hematomas occurring after PNBs, that subclinical hematomas identifiable on imaging are more common, and that they occur more frequently in anticoagulated patients. Methods In this single-center, retrospective study (University of Washington IRB 00008464; consent waived), patients receiving PNBs at Harborview Medical Center between January 14, 2014, and June 13, 2023 were identified from the Regional Anesthesia Registry and linked to CT and MRI scans performed within 30 days after block placement and to medication administration records. Only opportunistic imaging (obtained for reasons unrelated to the block) that captured the block’s anatomical region was used. Anticoagulation status at the time of the block was defined by ASRA/ESRA (American Society of Regional Anesthesia/European Society of Regional Anesthesia) therapeutic window criteria. Radiology reports were text-searched for hematoma and screened sequentially by a research assistant, a senior anesthesia resident, and two regional anesthesiologists, with an attending radiologist adjudicating discordant or plausible cases. Hematoma occurrence and 95% upper confidence limits (UCL) were calculated using the Clopper-Pearson exact method. Results Of 17 248 PNBs placed, 18% (n=3056) were in anticoagulated patients and 82% (n=14 192) in non-anticoagulated patients. Postblock imaging covering the block region was available for 745 blocks (4.3%): 259 in anticoagulated, and 486 in non-anticoagulated patients. Among these 745 scans, 466 reports mentioned “hematoma; sequential review excluded 465 as unrelated to the block, leaving a single hematoma in a non-anticoagulated patient deemed only possibly attributable to the PNB (the attending panel considered causation unlikely, as an intact needle tract without surrounding blood was visualized). The 95% UCL for block-site hematoma was 0.75% overall, 1.14% in non-anticoagulated patients, 1.41% in anticoagulated patients, and 1.49% in prophylactically anticoagulated patients; the study was underpowered to estimate the UCL for therapeutically anticoagulated patients. Conclusions Using opportunistic CT and MRI, the occurrence of subclinical post-PNB hematoma was not higher than previously reported rates of clinically apparent hematoma, and did not materially differ between anticoagulated and non-anticoagulated patients. These findings did not support the hypothesis that subclinical hematomas are common or driven by anticoagulation. Limitations include the retrospective single-center design, potential underdetection on imaging not obtained to assess for hematoma, selection biases from a level 1 trauma center, few deep/non-compressible blocks, and predominance of chest/abdomen/pelvis imaging.",
       "doi": "10.1136/rapm-2026-108084",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-12T18:55:47.509159+00:00",
@@ -4642,295 +4935,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161111/"
     },
     {
-      "abstract": "Globally, lung cancer caused an estimated 2.48 million new cases and 1.82 million deaths in 2022, and radon progeny is the principal source of natural ionising-radiation exposure and a recognised human lung carcinogen. Most human evidence derives from highly exposed uranium-miner cohorts, yet because non-uranium miners generally receive much lower doses, it remains unclear whether the cytogenetic biomarkers validated at high dose retain useful sensitivity in this setting. Evidence on cytogenetic biomarkers and low-dose CT findings in low-to-moderate-dose non-uranium miners is limited. This exploratory, hypothesis-generating cross-sectional study examined whether a combined cytogenetic and imaging approach could detect early biological change - defined a priori as a change in chromosomal-aberration or micronucleus frequency, or in LDCT-detected pulmonary abnormalities - in relation to workplace radon exposure. Between June 2024 and November 2025, 124 male miners from six non-uranium metal mines underwent workplace radon measurement at 30 underground sites with a portable SARAD RTM1688-2 monitor (120-min continuous sampling), personal dosimetry with TASL solid-state nuclear-track detectors, dicentric-plus-ring (Dic+r) assay, micronucleus assay, and LDCT read independently by two blinded thoracic radiologists. Because no matched control group was available, two convenience comparison groups of medical radiation workers were used separately: 2218 workers for personal-dose distribution and 1277 workers (predominantly female) for health indicators; neither was matched for sex, age, smoking or exposure type. Associations were tested with χ²/Fisher's exact tests and Benjamini-Hochberg correction; dose response was assessed by one-sided Cochran-Armitage trend test; radon-dependent dose conversion followed ICRP Publication 65 and GBZ/T 233-2010. Workplace radon varied by four orders of magnitude (coefficient of variation 187%), with a median of 148 Bq m⁻³ and 17.2% of 30 sites exceeding 1000 Bq m⁻³ ; 48.21% of 112 monitored miners exceeded 1.25 mSv/year versus 0.27% of medical workers. Radon exceeded 6000 Bq m⁻³ in confined refuge chambers, indicating that exposure is concentrated in a minority of workings. Dic + r prevalence was 3.33% versus 1.03%, and micronucleus rate > 6‰ was higher in miners (15.89% vs 9.43%). After Benjamini-Hochberg correction, both endpoints fell on the boundary of rejection (adjusted P = 0.042 and 0.0424), Fisher's exact P for Dic + r was 0.053, and no dose-response trend was observed (one-sided Cochran-Armitage P = 0.88). LDCT abnormalities were recorded only in miners (nodules 20.97%; patchy/cable shadows 27.42%); the Mantel-Haenszel pooled OR was 1.95 (95% CI 1.21-3.14), but this estimate is dominated by high-prevalence LDCT findings and is not a biological effect size. Radon exposure in these mines is substantial, uneven, and concentrated in a minority of high-exposure workings and manual tasks, warranting targeted engineering controls and improved underground ventilation rather than uniform monitoring. The cytogenetic signal is weak and unstable after correction, and is biologically plausible only in that circulating lymphocytes are reached mainly by beta/gamma emissions from decay products while alpha energy is deposited in the bronchial epithelium; pooled ORs must not be read as biological effect sizes. Because the comparison groups were unmatched convenience samples (predominantly female medical workers versus an exclusively male mining cohort) and because silica dust, smoking and residential radon (Gansu dwellings ≈5.3 mSv/year, exceeding the miners' median occupational dose) were not measured or adjusted for, the CT signal cannot be attributed to radon. Pulmonary nodules are common in the general population and were not stratified by size, solid/subsolid features or Lung-RADS category, so they do not constitute a premalignant endpoint. Chromosomal biomarkers are therefore not supported as a stand-alone surveillance indicator; at most they merit evaluation as a supplementary marker alongside imaging, dust control and smoking cessation in future prospective matched cohorts.",
-      "doi": "10.1016/j.canep.2026.103300",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-11T10:25:36.929631+00:00",
-      "journal": "Cancer Epidemiology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43166411",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Cross-sectional investigation of radon exposure, chromosomal aberrations and low-dose CT pulmonary abnormalities among non-uranium miners.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166411/"
-    },
-    {
-      "abstract": "Dendritic cell (DC) dysfunction is a major barrier to therapeutic activation of tumor-reactive T cells, but how DC states evolve within tumors and relate to patient outcomes remains unclear. We combined single-cell RNA sequencing data from 11 cancer types to generate a cancer DC cell atlas comprising more than 34,000 DCs. High-resolution mapping of conventional type 2 DCs (cDC2s) reveals a variable cluster of recruited cDC2_CD1C+_B between cancers that are enriched for tumor-promoting pathways. Our analyses suggest that cells within this cluster progress along distinct trajectories toward a mature CCR7+ DC endpoint, with differentially expressed genes along these pathways maintained with maturation. Moreover, in independent large-scale immune checkpoint blockade (ICB)-treated cohorts, stratification of tumors with inferred high abundance of cDC2_CD1C+_B cells correlates with worse prognosis. This atlas therefore provides a framework for understanding human DC biology and for stratifying poor responses to immunotherapy, enabling the identification of potential therapeutic targets.",
-      "doi": "10.1016/j.xcrm.2026.103222",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-11T10:25:36.929400+00:00",
-      "journal": "Cell Reports Medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43166476",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 77,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "single_cell",
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "A high-resolution pan-cancer dendritic cell atlas reveals diverse cDC2 states linked to checkpoint blockade resistance.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43166476/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1093/neuonc/noag315",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983870+00:00",
-      "journal": "Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43158343",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Sex Differences in Glioblastoma Immune Responses: Platelets as New Players.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158343/"
-    },
-    {
-      "abstract": "Industry-sponsored perioperative genitourinary cancer trials are mostly led by medical oncologists, with urologists underrepresented in first/last authorship. Deliberate coleadership structures and broader funding mechanisms may be needed for truly multidisciplinary trials.",
-      "doi": "10.1016/j.eururo.2026.11.016",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983867+00:00",
-      "journal": "European Urology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161107",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 48,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": true,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Is Industry Shaping Leadership in Genitourinary Cancer? Authorship of Perioperative Therapy Trials.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161107/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-21012-5",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983846+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43158779",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Adjuvant Chemotherapy and Survival in Stage III Appendiceal Goblet Cell Adenocarcinoma: A Substage-specific Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158779/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-21056-7",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983843+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43158781",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Oncologic Safety of Response-Adapted Breast-Conserving Surgery After Neoadjuvant Chemotherapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158781/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-21023-2",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983840+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43158782",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Author Reflections: Clinical Utility of the CARG Score in Predicting Perioperative Chemotherapy Completion in Pancreatic Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43158782/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s41586-026-11492-6",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983787+00:00",
-      "journal": "Nature",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161494",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 53,
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Author Correction: Domain-alteration chimeras rewire oncogenic complexes in prostate cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161494/"
-    },
-    {
-      "abstract": "Multimodal therapy is recommended for many patients with pancreatic cancer, yet the extent to which demographic, socioeconomic, and clinical factors influence treatment utilization among older adults remains incompletely understood. This study examined factors associated with receipt of multimodal therapy among older adults with pancreatic cancer in the United States. We conducted a retrospective cohort study using SEER-Medicare data for patients aged ≥ 66 years diagnosed with pancreatic cancer between 2008 and 2019. Treatment modality within 6 months of diagnosis was categorized as no treatment, single-modality therapy (surgery, chemotherapy, or radiotherapy alone), or multimodal therapy (any combination of two or more modalities). Multinomial logistic regression was used to estimate associations between demographic, socioeconomic, and clinical characteristics and treatment modality, stratified by stage at diagnosis. Among 23,562 patients with pancreatic cancer, 40.4% received no cancer-directed therapy, 37.1% received single-modality treatment, and 22.5% received multimodal therapy. Older age, greater comorbidity burden, non-Hispanic Black race, unmarried status, lower neighborhood median household income, and residence in areas with lower educational attainment were associated with a greater likelihood of receiving no treatment compared with multimodal therapy (all p < 0.05). Geographic variation was also observed, with patients residing in the South and North Central regions more likely to receive no treatment compared with those in the Northeast. These associations were consistent across stage 0-3 and stage 4 cohorts. Multimodal therapy remains underutilized among older adults with pancreatic cancer, with substantial variation associated with demographic, socioeconomic, and geographic factors. Addressing these disparities may help improve equitable access to recommended pancreatic cancer treatments and enhance care delivery for this high-risk population.",
-      "doi": "10.1002/jso.70482",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983760+00:00",
-      "journal": "Journal of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43162274",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Socioeconomic and Demographic Disparities in Multimodal Treatment for Pancreatic Cancer: A SEER-Medicare Analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43162274/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1245/s10434-026-21054-9",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983729+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161533",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "machine_learning"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "ASO Visual Abstract: Machine Learning-based Prediction of Lymph Node Metastasis for Individualized Surgical Decision-making in Older Patients with Gastric Cancer: A Retrospective Simulation Study Compliant with TRIPOD+AI.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161533/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s43018-026-01316-x",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983697+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161458",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Metabolic rewiring in glioma fuels tumor-neuron interactions.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161458/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s43018-026-01247-7",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T20:18:17.983693+00:00",
-      "journal": "Nature Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161460",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Improved preclinical models for cancer research with matched sets of patient-derived models.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161460/"
-    },
-    {
       "abstract": "",
       "doi": "10.1007/s00540-026-03981-9",
       "evidence_level": "metadata_or_abstract_only",
@@ -6327,6 +6331,30 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43137771/"
     },
     {
+      "abstract": "Surgical antibiotic prophylaxis is essential for preventing surgical site infections and requires adequate antibiotic concentrations at the target site. Obesity, associated with altered pharmacokinetics, may affect these concentrations. This secondary analysis examined whether guideline-recommended surgical antibiotic prophylaxis re-dosing intervals for time-dependent antibiotics can maintain sufficient plasma concentrations in adults with (BMI >35 kg m-2) and without obesity (BMI <30 kg m-2). Data from two controlled, prospective studies investigating the pharmacokinetics of cefazolin, cefuroxime, piperacillin/tazobactam, meropenem, and metronidazole in surgical patients undergoing elective procedures were analysed. Each antibiotic was administered as surgical antibiotic prophylaxis 30-60 min before skin incision as an i.v. rapid infusion. Ethical approval was granted by the ethics committees of the Universities of Leipzig (no. 121/13-28012013) and Munich (no. 23-0076). Plasma concentrations were plotted over time using a semi-logarithmic scale, resulting in a linear decline consistent with first-order elimination kinetics. The relevant pharmacokinetics/pharmacodynamics index was the time during which drug plasma concentrations remained above the minimum inhibitory concentration based on European Committee on Antimicrobial Susceptibility Testing recommendations and expected surgical site infection pathogens. Based on plasma pharmacokinetics data, for cefazolin (n=29, 15 with obesity, 14 without obesity), cefuroxime (n=14, all without obesity), and meropenem (n=30; 15 with obesity, 15 without obesity), the time above the minimum inhibitory concentration exceeded the recommended re-dosing interval in all patients. For piperacillin/tazobactam (n=29, 15 with obesity, 14 without obesity), re-dosing after 2 h would have been adequate for Escherichia coli but not for Pseudomonas aeruginosa. For metronidazole (n=30; 15 with obesity, 15 without obesity), plasma concentrations decreased below the minimum inhibitory concentration of 4 mg L-1 before 8 h in five patients with and two without obesity (67% and 87% free, unbound drug concentration above the minimum inhibitory concentration). Overall, the plasma pharmacokinetic data support the current re-dosing recommendations for commonly used antibiotics in surgical antibiotic prophylaxis in both patients with and without obesity.",
+      "doi": "10.1016/j.bjao.2026.100911",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-14T10:56:36.285658+00:00",
+      "journal": "BJA open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-03",
+      "pmid": "43182323",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 45,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Optimal timing of surgical antibiotic prophylaxis re-dosing in patients with and without obesity: a secondary pharmacokinetic analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43182323/"
+    },
+    {
       "abstract": "Evidence to guide perioperative platelet transfusion in children is limited. Bleeding risk differs by procedure and there are no transfusion thresholds specific to paediatric surgery. This study aimed to characterise national utilisation patterns, patient profiles, and outcomes for platelet transfusion in paediatric surgery. We conducted a nationwide cohort study using German federal administrative data from 2015 to 2024, including all hospitalised patients aged <18 yr undergoing surgery. Patients were divided into two matched groups: platelet transfusion and non-platelet transfusion. The primary endpoint was in-hospital mortality. Secondary endpoints included predictors for in-hospital mortality, transfusion-associated complications, and ICU outcomes. Two pre-specified subgroups were analysed: patients who also received red blood cells and patients undergoing cardiac surgery. A total of 2 910 229 paediatric surgical cases were identified; after propensity score matching, the final cohort consisted of 73 528 patients, including 36 764 patients in each group. All platelet transfusions during the entire inpatient stay in which the surgical procedure took place were considered. The median age was 1 yr. The propensity score-matched Cox regression analysis identified mechanical ventilation, in-hospital cardiopulmonary resuscitation, and platelet transfusion as the variables most strongly associated with in-hospital mortality. Children who received platelets had a significantly longer ICU stay (median 8 vs 4 days). Perioperative platelet transfusion occurs predominantly among the youngest patients and those undergoing high-risk cardiac procedures and was associated with higher in-hospital mortality. Given the absence of transfusion thresholds specific to paediatric surgery by age group and procedure, prospective studies and randomised trials are critically needed to establish evidence-based practice.",
       "doi": "10.1016/j.bjao.2026.100910",
       "evidence_level": "metadata_or_abstract_only",
@@ -7031,10 +7059,10 @@
     },
     {
       "abstract": "",
-      "doi": "10.1016/j.bja.2026.08.037",
+      "doi": "10.1053/j.jvca.2026.08.163",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-13T07:53:54.986770+00:00",
-      "journal": "British journal of anaesthesia",
+      "first_detected": "2026-12-14T10:56:36.285884+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
@@ -7046,176 +7074,128 @@
       "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Beyond risk scores: artificial intelligence representations of physiological resilience in surgical patients",
-      "url": "https://doi.org/10.1016/j.bja.2026.08.037"
+      "title": "Impact of Cardiopulmonary Bypass Duration on the Development of Postoperative Delirium in Cardiac Surgery: A Secondary Subgroup Analysis of an Observational Study",
+      "url": "https://doi.org/10.1053/j.jvca.2026.08.163"
     },
     {
       "abstract": "",
-      "doi": "10.1016/j.jclinane.2026.112392",
+      "doi": "10.1053/j.jvca.2026.09.006",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714267+00:00",
-      "journal": "Journal of clinical anesthesia",
+      "first_detected": "2026-12-14T10:56:36.285878+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43118671",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "PLAN-SAFE-CARE: Frailty-focused anesthetic care for acute surgical patients.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43118671/"
+      "title": "Prognostic Value of Vasoactive-Inotropic Score and Inotropic Score for Mortality After Pediatric Congenital Heart Surgery:A Retrospective Cohort Study",
+      "url": "https://doi.org/10.1053/j.jvca.2026.09.006"
     },
     {
       "abstract": "",
-      "doi": "10.1136/rapm-2026-108717",
+      "doi": "10.1053/j.jvca.2026.08.169",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714262+00:00",
-      "journal": "Regional anesthesia and pain medicine",
+      "first_detected": "2026-12-14T10:56:36.285872+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43119462",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Target population and non-inferiority reporting in the PRAN hypospadias trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119462/"
+      "title": "Desaturation Duration or Unsampled Hypotension? Interpreting Cerebral Oximetry Between Blood Pressure Measurements",
+      "url": "https://doi.org/10.1053/j.jvca.2026.08.169"
     },
     {
       "abstract": "",
-      "doi": "10.1016/j.bja.2026.09.037",
+      "doi": "10.1053/j.jvca.2026.09.004",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714258+00:00",
-      "journal": "British journal of anaesthesia",
+      "first_detected": "2026-12-14T10:56:36.285868+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43119831",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Early arterial hyperoxaemia and clinical outcomes in older patients with acute myocardial infarction-related cardiogenic shock receiving veno-arterial extracorporeal membrane oxygenation: a retrospective cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119831/"
+      "title": "When Long-Term Outcomes Matter: Transcatheter Aortic Valve Replacement Versus Surgical Aortic Valve Replacement and the Need for Lifetime Stewardship in Younger, Lower-Risk Patients",
+      "url": "https://doi.org/10.1053/j.jvca.2026.09.004"
     },
     {
       "abstract": "",
-      "doi": "10.1016/j.bja.2026.11.010",
+      "doi": "10.1053/j.jvca.2026.09.003",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714254+00:00",
-      "journal": "British journal of anaesthesia",
+      "first_detected": "2026-12-14T10:56:36.285863+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43119835",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Transparent and reproducible models can lack physiological understanding.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119835/"
-    },
-    {
-      "abstract": "Patients under general anaesthesia often show strong power in the alpha and delta bands of the frontal EEG, producing a characteristic spectrographic appearance often referred to as an 'alpha-delta pattern'. Because it is frequently seen during anaesthesia, it is tempting to infer that this pattern indicates unconsciousness. However, the 'alpha-delta pattern' is poorly defined and can occasionally be present in conscious patients. Assessing the pattern by visual inspection of a colour spectrogram can lead to misinterpretation. Its appearance is affected by patient factors, device-specific processing, and colour scaling. Therefore, it is unsafe to progressively lower the hypnotic dose based on the presence of an 'alpha-delta pattern'.",
-      "doi": "10.1016/j.bja.2026.10.022",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714230+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-01",
-      "pmid": "43119833",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 40,
-      "publication_types": [
-        "Editorial"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Sailing too close to the rocks: the electroencephalogram alpha-delta pattern does not guarantee unconsciousness under anaesthesia.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119833/"
+      "title": "Surgery for Acute Type A Aortic Dissection in Patients Aged ≥75 Years: Six-Month Outcomes and Predictors of Mortality",
+      "url": "https://doi.org/10.1053/j.jvca.2026.09.003"
     },
     {
       "abstract": "",
-      "doi": "10.1111/anae.70471",
+      "doi": "10.1053/j.jvca.2026.08.172",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714208+00:00",
-      "journal": "Anaesthesia",
+      "first_detected": "2026-12-14T10:56:36.285855+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43119773",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Published Erratum"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Correction to 'Emergency treatment of peri-operative anaphylaxis: Resuscitation Council UK algorithm for anaesthetists'.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119773/"
+      "title": "Could Short-Acting β-Blocker Infusions Have a Role in Selected Perioperative Patients at Risk for Takotsubo Syndrome?",
+      "url": "https://doi.org/10.1053/j.jvca.2026.08.172"
     },
     {
-      "abstract": "Early perioperative screening and optimisation have been introduced across NHS England to identify modifiable risk factors earlier in the surgical pathway, improve patient readiness for surgery, and support elective care. However, there is limited evidence on how these types of programmes are implemented in practice and the factors influencing care delivery. This qualitative process evaluation examined implementation across five NHS trusts. Sixty semi-structured interviews were conducted with regional and national leads, site-level staff, and patients. Data were analysed using a rapid qualitative research tool, and framework analysis (informed by the Consolidated Framework for Implementation Research) was used for in-depth analysis. Staff reported positive perceptions of early screening and described the programme as an important clinical priority. Implementation progress varied across sites and was affected by resource availability, workforce capacity, leadership, and digital infrastructure. Access to quality improvement teams and staff engagement were key facilitators, while funding constraints and limited digital systems were common barriers. Patient engagement was central to optimisation, but it was more challenging for lower socioeconomic groups. Early perioperative screening interventions were acceptable and feasible, but implementation varied across sites. Increased standardisation of perioperative care pathways and improved accessibility of resources and digital infrastructure are required. Our findings are a starting point for creating an evidence base to improve equity of access to and outcomes of perioperative optimisation and to inform future service development and funding considerations.",
-      "doi": "10.1016/j.bja.2026.10.023",
+      "abstract": "",
+      "doi": "10.1053/j.jvca.2026.08.153",
       "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-02T18:37:26.714182+00:00",
-      "journal": "British journal of anaesthesia",
+      "first_detected": "2026-12-14T10:56:36.285849+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
       "letter_eligibility": "unverified",
       "online_date": "2026-12-01",
-      "pmid": "43119832",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
+      "priority_score": 37,
       "requires_oncology_context": false,
       "research_types": [
         "other"
       ],
-      "source": "pubmed",
+      "source": "crossref",
       "specialty": "anesthesiology",
       "tier": "specialist",
-      "title": "Implementation of a national early perioperative screening and optimisation programme (E-PERISCOPE): a qualitative process evaluation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43119832/"
+      "title": "Kidney Function Following Cardiopulmonary Bypass: The Harbinger of a Poor Outcome?",
+      "url": "https://doi.org/10.1053/j.jvca.2026.08.153"
     }
   ],
   "schema_version": "0.3",
