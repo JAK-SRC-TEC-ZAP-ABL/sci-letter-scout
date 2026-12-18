@@ -1,12 +1,73 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-17T23:31:54.548632+00:00",
+  "generated_at": "2026-12-18T02:41:00.657293+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Abstract Aberrant RNA processing is common in cancer, where altered spliceosome activity supports malignant growth and immune evasion. However, systemic spliceosome-inhibiting therapies have shown limited clinical efficacy, likely because of off-target toxicity and insufficient tumor selectivity. We hypothesized that targeted silencing of SNRPE, a gene upregulated in many breast cancers, could overcome these limitations by enabling tumor-selective modulation of spliceosome function. We developed PS04, a bifunctional RNA therapeutic that inhibits spliceosome activity by combining an SNRPE-specific shRNA with the aptamer Apt63, which binds cell-surface ATP-synthase-F1β and enables selective delivery to tumor cells. In vitro, PS04 addition reduced SNRPE expression by 90% in mouse and human breast cancer cell lines. In 4T1-bearing mice, systemic PS04 decreased tumor SNRPE expression without detectable effects in other tissues. PS04 inhibited tumor progression in an immune-dependent manner, increased tumor-infiltrating CD8 + T cells, and enhanced anti-PD1 antitumor and anti-metastatic activity. These effects were independent of increased intron retention or canonical innate immune activation but involved reduced tumor cell-intrinsic Indoleamine 2,3-dioxygenase-1 expression, as its genetic restoration abolished the benefit of combined PS04 and anti-PD1 therapy. These findings support tumor-selective spliceosome modulation as a strategy to overcome immune evasion and sensitize breast tumors to immune checkpoint blockade.",
+      "doi": "10.1038/s41698-026-01884-2",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569847+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Tumor-selective spliceosome inhibition via aptamer-mediated SNRPE silencing enhances anti-PD1 therapy",
+      "url": "https://doi.org/10.1038/s41698-026-01884-2"
+    },
+    {
+      "abstract": "Abstract Tyrosine kinase inhibitors (TKIs) improve outcomes in oncogene-driven non-small cell lung cancer (NSCLC), yet acquired resistance remains challenging. We analyzed clinical and molecular data from 150 patients with NSCLC harboring EGFR mutations ( n = 104) or ALK rearrangements ( n = 46) who progressed on first-line osimertinib or second-/third-generation ALK-TKIs. Analysis of resistant tumors identified concomitant PIK3CA/PTEN alterations in both EGFR-mutant and ALK-rearranged NSCLC. Introducing PIK3CA E545K mutation and PTEN knockout into EGFR-mutant or ALK-positive NSCLC cells, reduced sensitivity to TKIs. Restoring sensitivity required combined treatment with EGFR- or ALK-TKIs and the pan-PI3K inhibitor copanlisib, but not with isoform specific PI3K inhibitors. The pan-PI3K inhibitor copanlisib with ALK-TKI demonstrated marked efficacy in a patient-derived ALK-positive model with PIK3CA/PTEN co-alteration, both in vitro and in vivo. Our results support the role of PIK3CA/PTEN co-alterations in TKI resistance and provide a preclinical rationale for combined pan-PI3K and TKI inhibition.",
+      "doi": "10.1038/s41698-026-01830-2",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569790+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-17",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "PIK3CA/PTEN co-alterations contribute to resistance to EGFR and ALK inhibitors in lung cancer",
+      "url": "https://doi.org/10.1038/s41698-026-01830-2"
+    },
+    {
+      "abstract": "Abstract Pancreatic ductal adenocarcinoma (PDAC) remains largely refractory to immunotherapy due to a highly organized immunosuppressive tumor microenvironment. Advanced single-cell and spatial multi-omics reveal how malignant, stromal and immune cells establish spatial niches that drive immune exclusion and therapeutic resistance. Mapping these ecosystems uncovers actionable vulnerabilities and provides a framework for disrupting immunosuppressive barriers, restoring anti-tumor immunity, and developing biomarker-driven, precision immunotherapeutic strategies for patients with PDAC.",
+      "doi": "10.1038/s41698-026-01801-7",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569705+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-17",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Spatial multi-omics reveals tumor–immune ecosystems driving immunotherapy resistance in PDAC",
+      "url": "https://doi.org/10.1038/s41698-026-01801-7"
+    },
     {
       "abstract": "",
       "doi": "10.1182/blood.2026036194",
@@ -154,7 +215,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204463/"
     },
     {
-      "abstract": "Despite multimodal therapy, approximately 50% of patients with high-risk neuroblastoma (NBL) develop relapsed/refractory disease. Profiling 5-hydroxymethylcytosine (5hmC), a marker of open chromatin and active gene expression, in circulating cell-free DNA (cfDNA) can identify NBL disease burden in first-line therapy. In parallel, the New Approaches to Neuroblastoma Therapy (NANT) consortium developed a TaqMan Low-Density Array (TLDA)-based assay quantifying the mRNA of five NBL-specific genes. Here, we compared a cfDNA 5hmC-based NBL score (NBL score) with TLDA score in matched peripheral blood from patients with relapsed/refractory high-risk NBL. Plasma was obtained from children with relapsed/refractory NBL enrolled in NANT studies. NBL scores were calculated using a previously defined 450-gene signature. TLDA scores and clinical annotations (Curie score, bone marrow tumor involvement, survival) were obtained from NANT. Each assay was evaluated using area under the receiver operating characteristic curve, sensitivity, and specificity. 5hmC profiles were generated for 59 samples from 38 patients. Both scores were correlated with disease burden at the time of blood draw. The NBL score correlated weakly with Curie score and bone marrow tumor involvement (R2 = 0.09 and 0.04; P = .033 and .25, respectively), whereas TLDA correlated moderately (R2 = 0.41 and 0.37; P = .002 and .019, respectively). Elevated NBL scores in many samples from patients without clinical evidence of disease suggest subclinical disease detection. The NBL score had a nonsignificant trend toward higher sensitivity (0.79 v 0.67; P = .239) but lower specificity (0.44 v 0.82, P = .114) than the TLDA score. cfDNA 5hmC-derived NBL score detected tumor-associated signals in relapsed/refractory high-risk NBL with numerically higher sensitivity, whereas the TLDA score showed numerically higher specificity. These complementary assays offer distinct value for disease monitoring.",
+      "abstract": "Purpose Despite multimodal therapy, approximately 50% of patients with high-risk neuroblastoma (NBL) develop relapsed/refractory disease. Profiling 5-hydroxymethylcytosine (5hmC), a marker of open chromatin and active gene expression, in circulating cell-free DNA (cfDNA) can identify NBL disease burden in first-line therapy. In parallel, the New Approaches to Neuroblastoma Therapy (NANT) consortium developed a TaqMan Low-Density Array (TLDA)–based assay quantifying the mRNA of five NBL-specific genes. Here, we compared a cfDNA 5hmC–based NBL score (NBL score) with TLDA score in matched peripheral blood from patients with relapsed/refractory high-risk NBL. Methods Plasma was obtained from children with relapsed/refractory NBL enrolled in NANT studies. NBL scores were calculated using a previously defined 450-gene signature. TLDA scores and clinical annotations (Curie score, bone marrow tumor involvement, survival) were obtained from NANT. Each assay was evaluated using area under the receiver operating characteristic curve, sensitivity, and specificity. Results 5hmC profiles were generated for 59 samples from 38 patients. Both scores were correlated with disease burden at the time of blood draw. The NBL score correlated weakly with Curie score and bone marrow tumor involvement ( R 2 = 0.09 and 0.04; P = .033 and .25, respectively), whereas TLDA correlated moderately ( R 2 = 0.41 and 0.37; P = .002 and .019, respectively). Elevated NBL scores in many samples from patients without clinical evidence of disease suggest subclinical disease detection. The NBL score had a nonsignificant trend toward higher sensitivity (0.79 v 0.67; P = .239) but lower specificity (0.44 v 0.82, P = .114) than the TLDA score. Conclusion cfDNA 5hmC–derived NBL score detected tumor-associated signals in relapsed/refractory high-risk NBL with numerically higher sensitivity, whereas the TLDA score showed numerically higher specificity. These complementary assays offer distinct value for disease monitoring.",
       "doi": "10.1200/PO-26-00766",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-17T23:31:54.465435+00:00",
@@ -299,7 +360,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204498/"
     },
     {
-      "abstract": "Chronic hepatitis B virus (HBV) infection is a major etiologic factor for hepatocellular carcinoma (HCC). Hepatitis B virus x protein (HBx) functions as a cancer-promoting protein of HBV via indirectly regulating ribonucleotide reductase regulatory subunit M2 (RRM2). The aim of this study was to elucidate the underlying mechanism by which HBx regulates RRM2 in HBV-related HCC. Proteomic profiling, bioinformatic prediction combined with related validation assays, was performed to identify the key regulator of RRM2. Multiple models including HBx-positive HCC cells, HBx-knockin HCC mice, and subcutaneous xenograft of nude mice were established to explore the influence of the regulator on RRM2 expression and tumor progression. Gene expression omnibus, The Cancer Genome Atlas database, and tumor tissues of patients with HBV-HCC were analyzed to investigate its correlation with RRM2 as well as HCC prognosis. Protein interactions were characterized through coimmunoprecipitation, surface plasmon resonance, glutathione-S-transferase pull-down, molecular docking, and chromatin immunoprecipitation. In vivo and in vitro experiments proved that HBx upregulated RRM2 through critical mediator minichromosome maintenance complex component 5 (MCM5). MCM5 overexpression promoted RRM2 expression to enhance malignant biologic characteristics of HBx-positive HCC and was associated with a poor prognosis of patients with HCC. These oncogenic effects were abrogated by RRM2 inhibition. Conversely, MCM5 knockdown exerted antitumor effects in HBx-positive HCC cells and nude mice. Mechanistically, HBx induced RRM2 transcription by directly interacting with MCM5 and facilitating its recruitment to the promoter region of RRM2. Our findings delineate the HBx/MCM5/RRM2 axis as a key pathogenic driver in HBV-related HCC, providing potential therapeutic targets for HBV-related HCC.",
+      "abstract": "Purpose Chronic hepatitis B virus (HBV) infection is a major etiologic factor for hepatocellular carcinoma (HCC). Hepatitis B virus x protein (HBx) functions as a cancer-promoting protein of HBV via indirectly regulating ribonucleotide reductase regulatory subunit M2 (RRM2). The aim of this study was to elucidate the underlying mechanism by which HBx regulates RRM2 in HBV-related HCC. Materials and Methods Proteomic profiling, bioinformatic prediction combined with related validation assays, was performed to identify the key regulator of RRM2. Multiple models including HBx-positive HCC cells, HBx -knockin HCC mice, and subcutaneous xenograft of nude mice were established to explore the influence of the regulator on RRM2 expression and tumor progression. Gene expression omnibus, The Cancer Genome Atlas database, and tumor tissues of patients with HBV-HCC were analyzed to investigate its correlation with RRM2 as well as HCC prognosis. Protein interactions were characterized through coimmunoprecipitation, surface plasmon resonance, glutathione-S-transferase pull-down, molecular docking, and chromatin immunoprecipitation. Results In vivo and in vitro experiments proved that HBx upregulated RRM2 through critical mediator minichromosome maintenance complex component 5 (MCM5). MCM5 overexpression promoted RRM2 expression to enhance malignant biologic characteristics of HBx-positive HCC and was associated with a poor prognosis of patients with HCC. These oncogenic effects were abrogated by RRM2 inhibition. Conversely, MCM5 knockdown exerted antitumor effects in HBx-positive HCC cells and nude mice. Mechanistically, HBx induced RRM2 transcription by directly interacting with MCM5 and facilitating its recruitment to the promoter region of RRM2 . Conclusion Our findings delineate the HBx/MCM5/RRM2 axis as a key pathogenic driver in HBV-related HCC, providing potential therapeutic targets for HBV-related HCC.",
       "doi": "10.1200/PO-26-00143",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-17T23:31:54.465373+00:00",
@@ -323,7 +384,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204795/"
     },
     {
-      "abstract": "Basket clinical trials are increasingly used in oncology due to their promising potential to accelerate drug development for rare tumor types. Innovative statistical designs can reduce accrual requirements without compromising the ability to detect responsive subgroups or assuming complete exchangeability between tumor types. To promote greater use of such designs in practice, we propose a more flexible statistical framework for basket trials that can accommodate different clinical intuitions. The local multisource exchangeability model (LMEM) was proposed by Liu et al. Our proposed approach (LMEM2) increases its flexibility by using pairwise similarity metrics to calibrate the degree of information borrowing among baskets. Using simulated basket trials under various scenarios considered in Jing et al, we compare optimal sample size designs generated by our framework, the LMEM framework, the MEM framework, the prune-pool framework, and traditional pooled or independent analysis. Operating characteristics are also compared within a two-stage design with prespecified sample allocations per stage to consider performance when external factors may determine accrual requirements. In the optimal sample size comparison, LMEM2 reduced type I error rates compared with LMEM (while maintaining comparable power) and required fewer patients than the prune-pool and MEM designs. Compared with independent Simon's two-stage designs, LMEM2 can reduce the required sample size by more than half. When the sample size in each stage is prespecified, LMEM2 demonstrated superior power and better type I error control over the pooled design, or traded power to minimize type I error rates, comparable to the MEM method. LMEM2 is a flexible, computationally efficient framework that can simultaneously reduce accrual requirements and detect heterogeneous treatment effects precisely.",
+      "abstract": "Purpose Basket clinical trials are increasingly used in oncology due to their promising potential to accelerate drug development for rare tumor types. Innovative statistical designs can reduce accrual requirements without compromising the ability to detect responsive subgroups or assuming complete exchangeability between tumor types. To promote greater use of such designs in practice, we propose a more flexible statistical framework for basket trials that can accommodate different clinical intuitions. Methods The local multisource exchangeability model (LMEM) was proposed by Liu et al. Our proposed approach (LMEM2) increases its flexibility by using pairwise similarity metrics to calibrate the degree of information borrowing among baskets. Using simulated basket trials under various scenarios considered in Jing et al, we compare optimal sample size designs generated by our framework, the LMEM framework, the MEM framework, the prune-pool framework, and traditional pooled or independent analysis. Operating characteristics are also compared within a two-stage design with prespecified sample allocations per stage to consider performance when external factors may determine accrual requirements. Results In the optimal sample size comparison, LMEM2 reduced type I error rates compared with LMEM (while maintaining comparable power) and required fewer patients than the prune-pool and MEM designs. Compared with independent Simon's two-stage designs, LMEM2 can reduce the required sample size by more than half. When the sample size in each stage is prespecified, LMEM2 demonstrated superior power and better type I error control over the pooled design, or traded power to minimize type I error rates, comparable to the MEM method. Conclusion LMEM2 is a flexible, computationally efficient framework that can simultaneously reduce accrual requirements and detect heterogeneous treatment effects precisely.",
       "doi": "10.1200/PO-26-00147",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-17T23:31:54.465369+00:00",
@@ -443,7 +504,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204869/"
     },
     {
-      "abstract": "Liver cancer progression is driven in part by immune dysfunction within the tumor microenvironment (TME). Mucosal-associated invariant T (MAIT) cells are abundant innate-like T cells enriched in the liver, yet their functional states in tumors remain poorly defined. Here, we identify CD56 as a marker that delineates a cytotoxic MAIT cell state with enhanced metabolic fitness. CD56 expression is induced upon TCR stimulation and sustained by cytokine signaling, establishing a stable effector state. Single-cell transcriptomic and metabolomic analyses revealed that CD56⁺ MAIT cells were preferentially associated with cytotoxic and effector-associated states and exhibited coordinated metabolic programs, including increased glycolysis, tricarboxylic acid cycle activity, and nucleotide metabolism. Functionally, CD56⁺ MAIT cells demonstrate enhanced tumor killing in patient-derived coculture systems and achieved superior tumor control in two distinct human liver cancer xenograft models. Their antitumor activity is dependent on MR1-mediated antigen recognition and further augmented by NK receptor-ligand interactions. Notably, CD56⁺ MAIT cells also target tumor-associated macrophages, indicating dual activity against tumor cells and the immunosuppressive TME. These findings establish the functional antitumor relevance of CD56-expressing MAIT cells against liver cancer and support CD56 as a phenotypic enrichment marker for the development of MAIT cell-based therapeutic strategies.",
+      "abstract": "Abstract Liver cancer progression is driven in part by immune dysfunction within the tumor microenvironment (TME). Mucosal-associated invariant T (MAIT) cells are abundant innate-like T cells enriched in the liver, yet their functional states in tumors remain poorly defined. Here, we identify CD56 as a marker that delineates a cytotoxic MAIT cell state with enhanced metabolic fitness. CD56 expression is induced upon TCR stimulation and sustained by cytokine signaling, establishing a stable effector state. Single-cell transcriptomic and metabolomic analyses revealed that CD56⁺ MAIT cells were preferentially associated with cytotoxic and effector-associated states and exhibited coordinated metabolic programs, including increased glycolysis, tricarboxylic acid cycle activity, and nucleotide metabolism. Functionally, CD56⁺ MAIT cells demonstrate enhanced tumor killing in patient-derived coculture systems and achieved superior tumor control in two distinct human liver cancer xenograft models. Their antitumor activity is dependent on MR1-mediated antigen recognition and further augmented by NK receptor–ligand interactions. Notably, CD56⁺ MAIT cells also target tumor-associated macrophages, indicating dual activity against tumor cells and the immunosuppressive TME. These findings establish the functional antitumor relevance of CD56-expressing MAIT cells against liver cancer and support CD56 as a phenotypic enrichment marker for the development of MAIT cell–based therapeutic strategies.",
       "doi": "10.1158/2326-6066.CIR-26-0803",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-17T23:31:54.465305+00:00",
@@ -760,7 +821,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43202535/"
     },
     {
-      "abstract": "Cytokines can significantly influence chimeric antigen receptor (CAR) T-cell function, but their effects often depend on the context and duration of signaling. Interleukin 4 (IL4) is particularly complex, with type II programs associated with both favorable and unfavorable responses to CAR T-cell therapy. In this issue, Stewart and colleagues show that IL4 promotes CAR T-cell dysfunction during chronic stimulation and identify transcriptional and epigenetic mechanisms that can be targeted to protect CAR T-cell function. See related article by Stewart et al., p. XX .",
+      "abstract": "Abstract Cytokines can significantly influence chimeric antigen receptor (CAR) T-cell function, but their effects often depend on the context and duration of signaling. Interleukin 4 (IL4) is particularly complex, with type II programs associated with both favorable and unfavorable responses to CAR T-cell therapy. In this issue, Stewart and colleagues show that IL4 promotes CAR T-cell dysfunction during chronic stimulation and identify transcriptional and epigenetic mechanisms that can be targeted to protect CAR T-cell function. See related article by Stewart et al., p. XX .",
       "doi": "10.1158/2326-6066.CIR-26-1180",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-17T20:00:35.312967+00:00",
@@ -1195,6 +1256,86 @@
       "tier": "cross",
       "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01829-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569901+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-16",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Spatially resolved epithelial–immune heterogeneity identifies an endometriosis subtype with molecular features of endometriosis-associated ovarian cancer",
+      "url": "https://doi.org/10.1038/s41698-026-01829-9"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01828-w",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569899+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-16",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Immune checkpoint inhibitors and female reproductive toxicity: mechanistic and clinical insights",
+      "url": "https://doi.org/10.1038/s41698-026-01828-w"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01802-6",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569844+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-16",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Explainability analysis of QSP-derived virtual populations identifies robust pre-treatment biomarkers of immunotherapy",
+      "url": "https://doi.org/10.1038/s41698-026-01802-6"
+    },
+    {
+      "abstract": "Abstract Oncogenic KRAS mutations promote tumorigenesis by constitutive activation of multiple, well-characterised signalling pathways. However, there is significant heterogeneity across mutant KRAS tumours in terms of mutation present, mutant allele abundance and downstream signalling strength. It is unclear whether these variations can impact responses to specific therapies. Here, we demonstrate that ~20% of KRAS mutant lung adenocarcinomas (LUAD) show an increase in mutant KRAS dosage (KRAS mutant allele fraction > KRAS wild-type ). Furthermore, we show that KRAS mutant dosage can directly influence clinical outcome and therapeutic susceptibilities in lung cancer. Our findings show that mutant KRAS copy gains specifically affect platinum lung cancer response, promoting resistance to this standard-of-care therapy. Importantly, increases in KRAS mutant dosage are also associated with an increased vulnerability to pS6K inhibition, due to the unique metabolic rewiring of these cells. Together, we show that mutant KRAS dosage contributes to the phenotypic heterogeneity of mutant KRAS NSCLC and that assessment of mutant KRAS content or signalling strength can help optimise treatments strategies for these patients.",
+      "doi": "10.1038/s41698-026-01785-4",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569842+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-16",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Mutant KRAS dosage contributes to heterogeneity in lung cancer therapeutic response",
+      "url": "https://doi.org/10.1038/s41698-026-01785-4"
     },
     {
       "abstract": "Infants and children undergoing craniofacial surgery are at risk for red blood cell transfusion and perioperative adverse events. We hypothesized that preoperative anemia was independently associated with increased transfusion and perioperative adverse events in a multicenter observational database. The primary aim was to assess the presence and severity of preoperative anemia. The secondary aims were to analyze associations between preoperative anemia and perioperative blood product exposure, weight-indexed volume, and adverse events. The Pediatric Craniofacial Surgery Perioperative Registry was queried from June 2012 to January 2023. Infants and children who underwent any type of craniofacial surgery and had an available preoperative hemoglobin, procedure type, and date of surgery were included. Anemia severity was defined per modified World Health Organization criteria. In total, 7933 patients underwent craniofacial surgery and 5502 (69%) received perioperative red blood cells. The incidence of preoperative anemia was 1641 of 7933 (20.7%): 1121 of 7933 (14.1%) mild, 508 of 7933 (6.4%) moderate, and 12 of 7933 (0.2%) severe. Severity of anemia was independently associated with transfusion. Those with mild anemia had 1.25 (95% confidence interval [CI], 1.08-1.46, P = 0.003) times the likelihood of receiving transfusions, and for those with moderate/severe anemia this increased to 1.98 (95% CI, 1.6-2.45, P < 0.001). The association between preoperative anemia and adverse events (intraoperative incidence 686/6655, 10.3%; postoperative incidence 480/6655, 7.2%) was not found to be significant. Preoperative anemia is present in more than 20% of infants and children undergoing craniofacial surgery in this multicenter cohort. Preoperative anemia was significantly associated with increased red blood cell transfusion; however, it was not associated with adverse events. Early patient blood management initiatives to optimize preoperative hemoglobin could improve blood health and potentially reduce transfusion exposure.",
@@ -3157,7 +3298,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43196791/"
     },
     {
-      "abstract": "IL-4 has emerged as an important cytokine in the determination of response to chimeric antigen receptor T (CAR T) cell therapy, but its effects are pleiotropic. Here, to enhance our understanding of the impact of IL-4 on CAR T cells, we utilize RNA and CUT&RUN sequencing to evaluate transcriptomic and epigenetic changes associated with IL-4 exposure. We find that IL-4 drives the development of a distinct transcriptomic profile when CAR T cells are exposed to chronic stimulation. Through transcription factor binding site analysis and CRISPR-editing experiments, we identify EOMES as a key transcription factor in IL-4-induced CAR T cell dysfunction. Additionally, through IL-4 enhancer silencing experiments, we discover a role for the enhancer HS2 in the regulation of CAR T cell function. Together, we find that IL-4 drives CAR T cell dysfunction in the presence of chronic stimulation, and the detrimental impacts of IL-4 can be mitigated through epigenetic reprogramming strategies.",
+      "abstract": "Abstract IL-4 has emerged as an important cytokine in the determination of response to chimeric antigen receptor T (CAR T) cell therapy, but its effects are pleiotropic. Here, to enhance our understanding of the impact of IL-4 on CAR T cells, we utilize RNA and CUT&RUN sequencing to evaluate transcriptomic and epigenetic changes associated with IL-4 exposure. We find that IL-4 drives the development of a distinct transcriptomic profile when CAR T cells are exposed to chronic stimulation. Through transcription factor binding site analysis and CRISPR-editing experiments, we identify EOMES as a key transcription factor in IL-4-induced CAR T cell dysfunction. Additionally, through IL-4 enhancer silencing experiments, we discover a role for the enhancer HS2 in the regulation of CAR T cell function. Together, we find that IL-4 drives CAR T cell dysfunction in the presence of chronic stimulation, and the detrimental impacts of IL-4 can be mitigated through epigenetic reprogramming strategies.",
       "doi": "10.1158/2326-6066.CIR-25-1146",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-16T22:35:59.511001+00:00",
@@ -3489,6 +3630,86 @@
       "tier": "oncology",
       "title": "Treatment Toxicity and Treatment Discontinuation Differentially Affect Outcome in MM Patients Treated With VMP Versus Autologous Transplantation: Multistate Modeling of the Randomized Phase 3 EMN02/HO95 Trial.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43188872/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01821-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569896+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-15",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "A tipping point for cancer: can we achieve long-term cancer remissions using eco-evolutionary principles?",
+      "url": "https://doi.org/10.1038/s41698-026-01821-3"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01823-1",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569894+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-15",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Targeting the ANXA5-PKCθ signaling axis: a novel therapeutic strategy for melanoma via PROTAC-mediated ANXA5 degradation",
+      "url": "https://doi.org/10.1038/s41698-026-01823-1"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01825-z",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569892+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-15",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "The m1A methyltransferase TRMT6 promotes eIF3a splicing maturation to facilitate hypoxic translational reprogramming in hepatocellular carcinoma",
+      "url": "https://doi.org/10.1038/s41698-026-01825-z"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41698-026-01883-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-18T02:41:00.569839+00:00",
+      "journal": "npj Precision Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-15",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Igniting the “cold” microenvironment: thermal ablation enables sustained clinical benefit from immunotherapy in refractory soft tissue sarcoma",
+      "url": "https://doi.org/10.1038/s41698-026-01883-3"
     },
     {
       "abstract": "",
@@ -4004,271 +4225,6 @@
       "tier": "cross",
       "title": "Addendum: IL1R1+ cancer-associated fibroblasts drive tumor development and immunosuppression in colorectal cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193512/"
-    },
-    {
-      "abstract": "We previously reported that the multicenter phase 2 SMART ONE trial (NCT04939246) met its feasibility and safety objectives for ablative single-fraction stereotactic MR-guided adaptive radiotherapy (SMART) with a median follow-up of 12 months. We now report long-term outcomes. SMART ONE prospectively enrolled patients treated with single-fraction SMART using continuous intrafraction cine-MR imaging, tumor tracking, automatic beam gating, and online adaptive replanning when indicated. Patients underwent protocol-mandated follow-up for 12 months and were subsequently followed according to routine practice. This updated analysis evaluated 2- and 3-year cumulative incidence of local failure (LF), 2- and 3-year overall survival (OS), and late treatment-related toxicity. Treatment response was assessed using RECIST 1.1 and toxicity was graded according to CTCAE v5.0. Local failure was analyzed at the patient level, accounting for death before local failure as a competing event. OS was estimated using the Kaplan-Meier method. Thirty patients with 32 lesions were treated between June 2021 and June 2023. Median follow-up was 41.9 months. Most lesions were metastatic (93.8%) and involved the lung (34.4%), adrenal gland (28.1%), abdominal/pelvic lymph nodes (18.8%), liver (15.6%), or pancreas (3.1%). Colorectal and lung cancers accounted for 50.0% and 31.3% of lesions, respectively. The 2- and 3-year cumulative incidences of LF were both 3.5% (95% CI, 0.24%-15.39%). The 2- and 3-year OS rates were 72.9% (95% CI, 53.0%-85.4%) and 60.8% (95% CI, 40.0%-76.3%), respectively. No new late grade ≥2 treatment-related adverse events were observed. Ablative single-fraction SMART delivered predominantly to abdominal and pelvic lesions often requiring online adaptive replanning was associated with a low cumulative incidence of LF and no new clinically meaningful late treatment-related adverse events. These findings support further prospective evaluation of single-fraction SMART.",
-      "doi": "10.1016/j.ijrobp.2026.12.003",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942400+00:00",
-      "journal": "International Journal of Radiation Oncology, Biology, Physics",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43192666",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Long-term efficacy and safety of single-fraction stereotactic MR-guided adaptive radiotherapy from the multicenter phase 2 SMART ONE trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192666/"
-    },
-    {
-      "abstract": "The AJCC 8th edition ypTNM staging system has limited prognostic discrimination after neoadjuvant chemoradiotherapy (CRT) for esophageal squamous cell carcinoma (ESCC). We aimed to develop and validate a tumor regression grade (TRG)-integrated staging system to improve postoperative risk stratification. A total of 924 ESCC patients from five academic institutions who underwent neoadjuvant CRT followed by surgery were randomly divided into a training cohort (n = 616) and a validation cohort (n = 308). Recursive partitioning analysis (RPA) was applied to construct a new RPA stage (ypTNM+TRG) according to overall survival. Its prognostic performance was compared with the AJCC 8th edition ypStage in the training and validation cohorts. Overall scores summarized hazard consistency, hazard discrimination, sample size balance, and outcome prediction; lower scores indicated better staging performance. TRG was independently associated with overall survival (OS). Compared with TRG 0, TRG 2 (HR, 1.50; 95% CI, 1.09-2.06) and TRG 3 (HR, 2.18; 95% CI, 1.60-2.97) were associated with worse OS. The AJCC ypStage showed limited discrimination, including survival inversion between stage II and IIIA. The RPA stage (ypTNM+TRG) classified patients into three risk groups, with stepwise 3-year OS rates from RPA I to III in the training cohort: RPA I, 70%; RPA II, 47%-48%; and RPA III, 15%-23%. Compared with AJCC ypStage, the RPA stage demonstrated superior prognostic performance, reflected by lower overall scores in both the training and validation cohorts (0.240 vs. 0.760; 0.284 vs. 0.716). Integrating TRG with ypTNM stage improves post-neoadjuvant prognostic stratification and may provide a practical framework for refining ypStage classification in ESCC.",
-      "doi": "10.1016/j.ijrobp.2026.12.004",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942397+00:00",
-      "journal": "International Journal of Radiation Oncology, Biology, Physics",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43192667",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Integrating TRG with ypTNM stage improves prognostic stratification after neoadjuvant chemoradiotherapy for esophageal squamous cell carcinoma: A multicenter analysis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192667/"
-    },
-    {
-      "abstract": "Clival chordomas are rare skull base tumors characterized by locally aggressive behavior and high recurrence rates. In our previous study, we defined the anatomical boundaries and limitations of the endoscopic endonasal approach for clival chordomas and chondrosarcomas. Building on that experience, we evaluated long-term outcomes of 89 patients, focusing on recurrence, survival, and prognostic factors. We retrospectively analyzed 89 patients with clival chordomas treated via endoscopic endonasal surgery between 2005 and December 2025. Tumor characteristics, extent of resection (EOR), recurrence patterns, survival outcomes, and prognostic factors were evaluated. Overall survival(OS) and radiological progression-free survival(rPFS) were analyzed using Kaplan-Meier and Cox regression analyses. Early postoperative MRI demonstrated maximal resection (MR) in 55 (61.8%) patients and subtotal resection (STR) in 34 (38.2%). MR was more frequent in superior-middle clival, median, and extradural tumors (p = 0.038, p = 0.004, p = 0.021). After a median 76-month follow-up, 3- and 5-year OS rates were 80.9% and 70.3%, and rPFS rates were 58.7% and 40.8%. MR was associated with better survival, whereas recurrent disease predicted worse outcomes. On multivariable analysis, STR and a higher Ki-67 index independently associated with poorer OS, whereas STR, recurrent disease and a higher Ki-67 index were independently associated with poorer rPFS. Tumor anatomy was associated with the likelihood of MR, while MR, recurrent disease, and a higher Ki-67 proliferation index were associated with long-term survival outcomes. These findings characterize anatomical and prognostic associations that may inform individualized surgical planning and long-term management of patients with clival chordomas.",
-      "doi": "10.1007/s11060-026-05902-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942395+00:00",
-      "journal": "Journal of Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43193748",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Endoscopic endonasal surgery for clival chordomas: a 20-year single-center experience of recurrence, survival, and prognostic factors.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193748/"
-    },
-    {
-      "abstract": "Central nervous system (CNS) tumors with BCOR internal tandem duplication (BCOR-ITD) or BCOR/BCORL1 gene fusions (BCOR-FUS) have emerged as distinct tumor types. Whether they belong to the same tumor family remains unclear. A retrospective cohort of 148 unique BCOR-ITD and 81 BCOR-FUS cases was analyzed for molecular, histopathological, and clinical characteristics. DNA methylation (n = 220) and transcriptome (n = 27) analyses show that BCOR-ITD and BCOR-FUS are distinct but molecularly highly related tumor types. No distinguishing histopathological features were identified between BCOR-ITD and BCOR-FUS tumors. Instead, both types displayed a broad and overlapping morphological spectrum with ependymoma-like growth patterns with microcystic background and almost complete absence of embryonal or mesenchymal morphology. BCOR-ITD tumors appeared across the entire CNS, but BCOR-FUS tumors were primarily located supratentorial (44/48; 92%). Median age at diagnosis was four years (range 0.7-44) for patients with BCOR-ITD and 20 years (range 5-72) for patients with BCOR-FUS. In the course of disease, metastatic disease was frequent in BCOR-ITD (26/69; 38%) but rarer in BCOR-FUS (2/21; 10%). Progression-free survival (PFS) was similar for both tumor types (2-year PFS; BCOR-ITD 47%; BCOR-FUS 56%; p = 0.54) and was worse for males than for females. Overall-survival (OS) was lower for BCOR-ITD compared to BCOR-FUS (5-year OS; BCOR-ITD 58%; BCOR-FUS 92%; p = 0.13). Radiotherapy was associated with improved PFS in both types and chemotherapy correlated with improved outcome in BCOR-ITD. BCOR-ITD and BCOR-FUS are two molecularly related but distinct CNS tumor types that should be classified within the family of CNS-BCOR tumors.",
-      "doi": "10.1093/neuonc/noag320",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942389+00:00",
-      "journal": "Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43194511",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "The family of CNS-BCOR tumors comprises two molecularly related but clinically distinct tumor types: BCOR-ITD and BCOR-FUS.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194511/"
-    },
-    {
-      "abstract": "To compare travel time between below-threshold centers (BTCs) and the nearest above-threshold centers (ATCs) for digestive cancer surgery in France and assess associations with 90-day mortality. The 2022 French reform introduced activity thresholds for digestive cancer surgery; its impact on travel burden and mortality remains unclear. We conducted an ex ante policy simulation using the national hospital discharge database (PMSI), 2019-2021. Adults undergoing colon, rectal, liver, or esophageal cancer resection were included. We simulated reassignment of patients treated in BTCs to the nearest ATC. The primary outcome was change in travel time; the secondary outcome was 90-day mortality. Among 9,435 patients (7,538 colon; 433 rectal; 858 liver; 606 esophageal), median travel time was 22.3 min (IQR, 8.3-53.6) at BTCs and 35.8 min (IQR, 12.0-69.7) at the nearest ATCs. Mean travel time increased by 10.4 min (SD 50.7; P < 0.000001), with the largest increases for esophageal (18.3 min) and liver cancer (15.2 min). Some patients would have experienced shorter travel. Travel of more than 60 min increased from 21.3 to 30.3% (P < 0.0001). Travel burden remained higher in most sensitivity analyses. Redirected flows predominantly targeted private ATCs. After adjustment, treatment at an above-threshold center was associated with lower 90-day mortality (OR, 0.80; 95% CI, 0.73-0.88; P < 0.00001), whereas longer travel time was not associated with mortality. Centralization modestly increases travel time without increasing short-term mortality, supporting policies that improve surgical quality while maintaining equitable access to care.",
-      "doi": "10.1245/s10434-026-21057-6",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942366+00:00",
-      "journal": "Annals of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43193783",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Impact of Volume Thresholds on Travel Time in Digestive Cancer Surgery Patients: A French Nationwide Cohort.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193783/"
-    },
-    {
-      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy targeting B-cell maturation antigen (BCMA) has significantly transformed the treatment landscape for relapsed/refractory multiple myeloma (RRMM). However, most patients eventually experience disease relapse, and the optimal strategy for re-challenge whether to reuse the identical product or switch to a distinct construct remains undefined. This post-hoc analysis of multicenter trial data enrolled 63 RRMM patients who had progressed after initial BCMA CAR T-cell therapy, stratified into two cohorts: BCMA-D (n = 37) receiving a structurally distinct BCMA-directed CAR T product and BCMA-S (n = 26) receiving the identical product as the initial treatment. With median 27.4-month follow-up, ORR was 67% (≥ CR 28%), median OS 19.2 months, median PFS 5.0 months. In the overall cohort, ORR was comparable between BCMA-D and BCMA-S (62% vs. 73%; P = 0.4245), though ≥ CR rate favored BCMA-S (16% vs. 46%; P = 0.0125). OS and PFS remained similar (median OS 19.2 vs. 18.1 months, P = 0.8331; median PFS 6.7 vs. 4.9 months, P = 0.3865). Critically an interval of > 12 months between the second and first BCMA CAR T-cell infusion was associated with a higher ORR (78% vs. 50%; P = 0.0294) and superior OS (36.8 months vs. 15.3 months; P = 0.0010). In patients with ≤ 5 prior lines, ORR was comparable (75% vs. 76%; P > 0.9999). CRS was mostly grade 1-2 (BCMA-D: 61%; BCMA-S: 62%), no grade 4 CRS/ICANS, and only one death occurred due to CAR T cell therapy-related intracranial hemorrhage. In this post-hoc analysis of multicenter trial, BCMA CAR T retreatment demonstrated clinically meaningful activity with favorable safety. Retreatment with either the same or a different BCMA-directed CAR T product yielded clinical activity in patients selected following an adequate recovery period. However, no definitive conclusions about the independent effect of product switching can be established from these observational data. While these findings may provide some insights for practical retreatment decision-making, prospective validation studies remain necessary. chictr.org.cn, ChiCTR-1,900,026,219, Registered on September 27, 2019, prospectively registered and ChiCTR-2,100,043,093, Registered on February 5, 2021, prospectively registered.",
-      "doi": "10.1186/s40364-026-01067-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942356+00:00",
-      "journal": "Biomarker Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43194221",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 58,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "BCMA-directed CAR T-cell retreatment following prior BCMA CAR T-cell therapy in relapsed/refractory multiple myeloma: clinical outcomes and factors associated with response.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194221/"
-    },
-    {
-      "abstract": "Self- and non-self-nucleic acids are recognized by the innate immune system. Although RNA-DNA hybrids generated through R-loop formation during transcriptional stress have been implicated in innate immune activation, their physiological significance remains incompletely understood. Here, we demonstrate that nucleolar stress caused by dysfunction of nucleolar proteins RRN3 and ribosomal proteins triggers the cytosolic accumulation of RNA-DNA hybrids derived from ribosomal DNA loci (ribo-RNA-DNA hybrids). These hybrids are generated in an XP protein-dependent manner and partially activate the cGAS and TLR3 pathways, leading to NF-κB activation without triggering IRF3 phosphorylation. As a result, ribo-RNA-DNA hybrids establish a primed state of innate immunity-termed \"silent priming\"-characterized by minimal basal cytokine production but enhanced responses to secondary stimulation. Importantly, cytosolic ribo-RNA-DNA hybrids increase in cells of Diamond-Blackfan anemia patients, certain cancer cells, and myeloid cells exposed to mRNA-LNP vaccines, correlating with enhanced inflammatory responses. These findings reveal a crucial role for nucleolar stress-induced accumulation of cytosolic ribo-RNA-DNA hybrids under pathological conditions, including genetic disorders and tumorigenesis, and mRNA-LNP vaccine-induced immune activation.",
-      "doi": "10.1038/s41467-026-80462-3",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942331+00:00",
-      "journal": "Nature Communications",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43193540",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 61,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Nucleolar stress generates ribosomal DNA-derived RNA-DNA hybrids that prime innate immunity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193540/"
-    },
-    {
-      "abstract": "Cellular signal processing performs reliably despite molecular noise. Mutual information (MI) is widely used to quantify signaling fidelity, capturing how well outputs discriminate input states. However, it fails to capture whether the output preserves the statistical structure of the input, a property crucial in morphogen patterning and dose-dependent signaling. To address this gap, we introduce the 2-Wasserstein distance (2-WD), which provides a geometric basis for comparing input and output distributions. We define MI as informational fidelity (INF) and the inverse of the 2-WD as geometric fidelity (GMF). Applying this dual-fidelity framework to canonical regulatory motifs under a Gaussian channel approximation reveals topology-dependent trade-offs: coherent feed-forward loops can perform well in both dimensions, whereas feedback architectures reduce INF to enhance GMF. Experimental analysis of tumor necrosis factor signaling reveals dual-fidelity behavior qualitatively consistent with feedback regulation. RAS-MAPK data analysis further shows that jointly considering INF and GMF better characterizes intracellular signal relay than INF alone. Our results thus indicate that these signaling behaviors are not fully characterized by MI alone; instead, distributional correspondence provides a complementary dimension of signaling fidelity. Our study provides a practical framework for analyzing natural networks and guiding the design of task-specific synthetic circuits.",
-      "doi": "10.1038/s41467-026-79873-z",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942329+00:00",
-      "journal": "Nature Communications",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43193548",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 61,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Decoding cell signaling via optimal transport and information theory.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193548/"
-    },
-    {
-      "abstract": "Recurrent H3 K27-altered diffuse intrinsic pontine gliomas (DIPGs) carry a dismal prognosis. Boron neutron capture therapy (BNCT) is a biochemically targeted binary radiotherapeutic modality, yet its comparative clinical efficacy in recurrent or refractory DIPG remains largely unexplored. This retrospective cohort study evaluated 34 patients with recurrent or refractory DIPG following standard therapy: 18 received a BNCT-based salvage strategy combining L-BPA-mediated BNCT with same-day low-dose bevacizumab, and 16 received conventional non-BNCT salvage therapies (re-irradiation, chemotherapy, surgery, bevacizumab, or palliative care). Kaplan-Meier (KM) analysis and Cox proportional hazards regression were used to evaluate overall survival (OS) and progression-free survival (PFS). At recurrence, median Karnofsky Performance Status (KPS) or Lansky Play Scale (LPS) score was 60 in both the BNCT (range, 50-70) and non-BNCT (range, 40-70) groups. Kaplan-Meier estimated median OS was 256 days (observed median: 197 days) for BNCT versus 104 days (observed median: 98 days) for non-BNCT (p = 0.0009). In univariate Cox regression, the BNCT-based strategy was associated with a lower risk of mortality (hazard ratio [HR] = 0.188, 95% CI: 0.070-0.504, p = 0.0009), which remained independent in multivariate analysis (HR = 0.209, p = 0.004). Median PFS did not differ significantly between cohorts (76 vs. 75 days, p = 0.564). Although limited by a small, retrospective, nonrandomized cohort, our exploratory findings suggest that a BNCT-based salvage strategy combined with preemptive bevacizumab is associated with longer OS compared with conventional salvage therapies, without prolonging PFS.",
-      "doi": "10.1007/s11060-026-05911-x",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942323+00:00",
-      "journal": "Journal of Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43193770",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Salvage boron neutron capture therapy combined with bevacizumab versus conventional therapies for recurrent diffuse intrinsic pontine glioma: a retrospective comparative cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43193770/"
-    },
-    {
-      "abstract": "Sentinel lymph node biopsy (SLNB) is the standard method for regional staging of cutaneous melanoma, with current guidelines (ASCO/SSO, NCCN, ESMO) basing indications primarily on Breslow thickness and ulceration. These thresholds were derived largely from standard-risk, immunocompetent, average-age populations, leaving their applicability to special or understudied populations unclear. This scoping review was conducted in accordance with Joanna Briggs Institute methodology and reported following the PRISMA extension for Scoping Reviews (PRISMA-ScR). MEDLINE, Embase, Scopus, and the Cochrane Library were searched from inception to August 2026, supplemented by hand-searching of reference lists. Findings were synthesized narratively by population subgroup, without quantitative pooling. A total of 20 studies were included. Older patients were supported by the largest evidence base (eight studies), suggesting that SLNB remains technically feasible and may provide relevant prognostic information. Pediatric/adolescent patients (six studies) showed sentinel node positivity rates as high as, or higher than, adults, without a consistently demonstrated survival benefit. Pregnant patients (five studies) showed a consistent safety signal for SLNB performed after the first trimester using radiocolloid tracers. Immunocompromised and solid-organ transplant recipients were almost entirely unstudied with respect to SLNB (1 study, 356 patients). In the single identified study, immunosuppression was independently associated with worse overall survival (HR 2.37) and recurrence-free survival (HR 3.01), yet no study has directly compared sentinel node positivity between immunocompromised and immunocompetent patients. Age and subgroup definitions varied considerably across studies, and no randomized controlled trial evidence was identified for any subgroup. Evidence supporting SLNB in special populations with cutaneous melanoma is unevenly distributed, predominantly retrospective, and, for immunocompromised/transplant patients, critically scarce despite a plausible biological rationale for altered outcomes in this group. Standardized subgroup definitions, multi-institutional registries, and guidelines explicitly addressing this clinical heterogeneity are needed.",
-      "doi": "10.1002/jso.70481",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942321+00:00",
-      "journal": "Journal of Surgical Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43194290",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Sentinel Lymph Node Biopsy in Special and Understudied Populations With Cutaneous Melanoma: A Scoping Review.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43194290/"
-    },
-    {
-      "abstract": "Regulatory T cells (Tregs) accumulate within tumors and establish an immunosuppressive environment that limits effective antitumor immunity. However, the molecular programs that enable tumor-infiltrating Tregs (TI-Tregs) to maintain their suppressive phenotype and metabolic fitness remain incompletely understood. Here, integrated analyses of multiple single-cell transcriptomic datasets identified FOS as a conserved transcriptional feature of TI-Tregs across hepatocellular carcinoma and several other solid tumors. In hepatocellular carcinoma, elevated FOS-associated Treg signatures were further linked to unfavorable patient outcomes, whereas FOS expression showed no clear association with Treg abundance, suggesting a preferential relationship with Treg functional state. Functional studies in human Tregs demonstrated that FOS depletion reduced FOXP3 expression and multiple suppressive features, including CTLA-4, IL-10, and TGF-β, while promoting inflammatory polarization and weakening the inhibition of responder T-cell proliferation. FOS-deficient Tregs also exhibited impaired persistence and protective activity in vivo. Mechanistically, loss of FOS profoundly disrupted mitochondrial homeostasis, characterized by reduced oxidative phosphorylation, increased reactive oxygen species, loss of mitochondrial membrane potential, decreased mitochondrial DNA abundance, and abnormal mitochondrial ultrastructure. Together, these findings establish FOS as an important regulator coupling mitochondrial fitness to Treg lineage stability and suppressive function, and suggest that FOS-associated programs may represent a potential vulnerability of immunosuppressive TI-Tregs in cancer.",
-      "doi": "10.1016/j.tranon.2026.103153",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-16T14:57:55.942307+00:00",
-      "journal": "Translational Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-15",
-      "pmid": "43192255",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "single_cell"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "FOS sustains tumor-infiltrating regulatory T cell stability through mitochondrial metabolic fitness.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43192255/"
     },
     {
       "abstract": "",
