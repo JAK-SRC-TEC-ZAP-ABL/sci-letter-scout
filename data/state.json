@@ -1,7 +1,7 @@
 {
   "ai_calls_per_day": {},
-  "crossref_cursor": 38,
-  "last_scan": "2026-12-19T02:36:23.465480+00:00",
+  "crossref_cursor": 41,
+  "last_scan": "2026-12-19T08:31:57.890598+00:00",
   "notify_attempts_by_day": {},
   "seen": {
     "doi:10.1001/jama.2025.16073": {
@@ -9947,6 +9947,31 @@
       "title": "PHGDH-Associated Serine Metabolism and R-CHOP Resistance in Diffuse Large B-Cell Lymphoma.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43145501/"
     },
+    "doi:10.1002/cam4.72557": {
+      "abstract": "Lung adenocarcinoma, particularly presenting as subcentimeter nodules, represents a significant diagnostic hurdle in clinical oncology due to the challenge of distinguishing between indolent forms such as adenocarcinoma in situ (AIS) and minimally invasive adenocarcinoma (MIA) and their invasive adenocarcinoma (IAC), a distinction failure that can result in either overtreatment or delayed intervention. This study aimed to address the critical need for improved diagnostic methods through the development and validation of a machine learning model to identify imaging biomarkers for characterizing indolent habitat subregions within subcentimeter pulmonary adenocarcinomas. Furthermore, we employed cross-validation to ensure model robustness and applied SHAP analysis to ensure model interpretation and elucidate the contributions of the core biomarkers. Employing a multicenter retrospective design, we analyzed preoperative CT scans from 235 patients across two medical institutions, using an unsupervised K-means clustering technique to delineate tumors into three distinct habitat subregions. The habitat features were then extracted and selected via LASSO regression to construct machine learning models, which were evaluated through 5-fold cross-validation and external validation. Our findings identified the HabitatH1 subregion as the most significant predictor of invasiveness, with the integrated HabitatH1 LightGBM model achieving a training area under the curve (AUC) of 0.931 and an external validation AUC of 0.874, numerically higher than conventional whole-lesion radiomics approaches. Notably, the inclusion of the HabitatH1 signature combined with the clinical feature \"regular morphology\" substantially improved risk stratification metrics (NRI: 0.29; IDI: 0.15). SHAP analysis further substantiated the hypothesis of model predictions by linking specific heterogeneity patterns to pathological aggressiveness. In conclusion, by integrating cross-validation and SHAP interpretation, our machine learning framework identified imaging biomarkers for indolent habitat components in subcentimeter pulmonary adenocarcinoma, enabling noninvasive stratification. This is a preliminary candidate approach that calls for further multicenter, large-scale prospective and multi-omics validation to confirm broader generalizability.",
+      "doi": "10.1002/cam4.72557",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772762+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43210941",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 51,
+      "publication_types": [
+        "Journal Article",
+        "Multicenter Study"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "machine_learning"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Explainable Machine Learning With SHAP Analysis: Biomarker Discovery for Indolent Lesion Characterization in Subcentimeter Lung Adenocarcinoma and Cross-Validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210941/"
+    },
     "doi:10.1002/cam4.72559": {
       "abstract": "Assessing health-related quality of life (HRQOL) in pediatric cancer patients is crucial for optimizing treatment outcomes and patient well-being. However, longitudinal HRQOL data in children with diverse cancer diagnoses remain limited. In this cohort study (recruitment May 2020-December 2024), children and caregivers completed monthly assessments of the generic and cancer-specific Pediatric Quality of Life Inventory (PedsQL) for up to 6 months after diagnosis. The primary outcome was the longitudinal course of HRQOL over the first 6 months of therapy, and the secondary outcome was an exploratory comparison of child and caregiver PedsQL scores from our German-speaking cohort with previously published US childhood cancer data. Ninety-six children (aged 2-18 years) and 85 caregivers completed 351 self-reports and 350 observer-reports. HRQOL generally improved over time, but emotional and physical burdens were highest in the initial months of therapy (p < 0.0001). Caregivers assessed children's HRQOL approximately 5-10 points lower across all scales. Younger children (5-7 years) experienced more procedural anxiety (p = 0.0059) and treatment anxiety (p = 0.0017), while older children had greater impairments in pain and hurt (p < 0.0001), and worry (p < 0.0001). Compared with previously published self- and caregiver-reported PedsQL scores from a US cohort of children with cancer in active treatment, our cohort reported higher scores on nearly all scales of both measures. HRQOL generally improves over the first 6 months after childhood cancer diagnosis, but emotional and physical burdens are greatest during the initial phase of therapy, indicating a need for early, targeted supportive care. The consistently lower caregiver ratings compared with children's self-reports underscore the importance of routinely capturing the child's own perspective alongside proxy reports when monitoring HRQOL and planning interventions. Our data also provide preliminary contemporary PedsQL scores for German-speaking children with cancer and their caregivers, which may help to contextualize HRQOL in current practice.",
       "doi": "10.1002/cam4.72559",
@@ -10424,7 +10449,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 66,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Systematic Review"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -10473,7 +10499,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 58,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -10484,6 +10511,32 @@
       "tier": "oncology",
       "title": "Claudin 18.2 Immunohistochemical Interpretation After Standardized Training in Gastric Cancer: A Multicenter Interobserver Agreement Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43200843/"
+    },
+    "doi:10.1002/cam4.72590": {
+      "abstract": "The perioperative period represents a biologically significant window during which surgical stress and anesthetic exposure may influence tumor dissemination. This study evaluated the association between total intravenous anesthesia (TIVA) with propofol versus inhalation anesthesia (IA) with sevoflurane on perioperative circulating tumor cell (CTC) dynamics and tumor-associated biomarkers using a nonlinear signal analysis framework. This prospective observational study enrolled 186 patients undergoing curative resection for Stage II-III solid tumors, with 92 receiving propofol-based TIVA and 94 receiving sevoflurane-based IA. CTC counts and serum levels of vascular endothelial growth factor (VEGF), carcinoembryonic antigen (CEA), and cytokeratin-19 fragment (CYFRA21-1) were measured at baseline and at 6, 24, and 72 h postoperatively. Nonlinear signal analysis was applied to characterize CTC dynamics, including amplification coefficients and immune attenuation parameters. The TIVA group exhibited a significantly lower peak CTC level at 24 h compared with the IA group (7.42 ± 2.13 vs. 11.68 ± 3.05 cells/7.5 mL, p < 0.001), representing a 36.5% reduction. VEGF elevation was also attenuated in the TIVA group (ΔVEGF: +32.6 ± 10.8 pg/mL vs. +71.4 ± 18.3 pg/mL, p < 0.01). In unadjusted analyses, CYFRA21-1 was significantly higher in the IA group at all time points (p < 0.05), whereas CEA showed no significant between-group differences. Signal modeling revealed a higher amplification coefficient and a lower immune attenuation parameter in the IA group, suggesting enhanced metastatic signaling and reduced immune regulation. TIVA with propofol was associated with attenuated postoperative CTC elevation and reduced angiogenic signaling compared with IA. These findings suggest that anesthetic modality may modulate perioperative tumor biology, though the observational design precludes causal inference.",
+      "doi": "10.1002/cam4.72590",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772848+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43210916",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article",
+        "Observational Study",
+        "Comparative Study"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Effects of Propofol Versus Sevoflurane Anesthesia on Postoperative Circulating Tumor Cells in Solid Tumor Resection: A Prospective Observational Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210916/"
     },
     "doi:10.1002/cam4.72593": {
       "abstract": "Cancer patients with chronic comorbidities experience impaired quality of life (QOL) and supportive care challenges during active treatment. Sociodemographic and clinical factors, and non-medical drivers of health (NMDOH), may exacerbate these challenges, particularly in safety-net healthcare systems. However, their associations with supportive care needs early in treatment remain insufficiently characterized. Adults with breast, gastrointestinal or hematologic malignancies and at least one chronic comorbidity were surveyed within 3 months of initiating treatment in a large U.S. safety-net hospital between 2022 and 2025. QOL and unmet supportive care needs were assessed using the FACT-G and the Supportive Care Needs Survey-Short Form 34 (SCNS-SF34). Sociodemographic characteristics, clinical factors, and NMDOH, including financial hardship, food insecurity, and housing and transportation instability, were examined. Associations with QOL and unmet needs were evaluated using univariate and multivariable linear regression models. Among 153 participants, the mean FACT-G score was 70.0 (SD = 16.9), indicating lower than average QOL, and the mean SCNS-SF34 score was 35.8 (SD = 22.4), reflecting moderate levels of unmet needs. Participants were predominantly female (66.7%) and Hispanic (78.4%), and 43% reported annual household incomes below $25,000. In multivariable analyses, no variable was significantly associated with QOL in the primary model, which included household income. In a sensitivity model excluding income, the absence of utility need was associated with higher QOL. Greater unmet supportive care needs were independently associated with younger age and financial hardship. Cancer patients with chronic comorbidities receiving care in a safety-net system reported substantial QOL impairment and unmet supportive care needs early in treatment. Unmet needs were more strongly associated with financial hardship than with comorbidity type or cancer type. Routine assessment of financial hardship and other social needs, linked to supportive services, may help identify patients who need additional support during treatment. ClinicalTrials.gov identifier: NCT05323409.",
@@ -28105,6 +28158,30 @@
       "title": "Trauma Organ failure Recognition: the TRONE multicentre observational cohort study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172436/"
     },
+    "doi:10.1016/j.accpm.2026.102028": {
+      "abstract": "Neonates requiring major surgery following birth are under-represented in the literature, especially when compared to significant research evidence relating to preterm babies. Surgical neonates have unique complexities and challenges. We aimed to identify the top 10 Australian consumer research priorities for surgical neonates. Employing a modified James Lind Alliance Priority Setting Partnership methodology, stakeholder research ideas were sought via online surveys. Summary questions were compiled into a longlist for online interim prioritisation. A consumer consensus workshop prioritised the top 10 research questions. Stakeholders from across Australia, including people with lived experience, carers and clinicians caring for neonatal surgical patients. Idea-generating surveys yielded 495 ideas (94 consumer/97 clinician responders), which were categorised into separate consumer/clinician longlists for the interim prioritisation surveys (18 consumer and 21 clinician ideas). Following shortlisting surveys (159 consumer/119 clinician responders), a final prioritisation workshop with 13 consumers established the top 10 research priorities via consensus. Priorities were themed around improving support and communication for families, outcomes, pain management and follow-up. This is the first consumer-driven research priority setting study for all neonatal surgical patients and included consumers Australia-wide. Consumers emphasised the need for research on support for families, clinical concerns, and outcomes. These priorities highlight unique needs for surgical neonates when compared to previously reported priorities for preterm infants and other groups. The neonatal surgical community requires collaboration among clinicians, researchers, and families to support research of greatest impact to improve the care, experience and outcomes for surgical neonates and families.",
+      "doi": "10.1016/j.accpm.2026.102028",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772543+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211983",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Identifying consumer research priorities for neonatal surgical patients in Australia: a modified James Lind Alliance setting partnership.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211983/"
+    },
     "doi:10.1016/j.accpm.2026.102030": {
       "abstract": "Artificial neural networks (ANNs) have increasingly been explored in the context of anesthetic intraoperative applications. In their design to discern complex, nonlinear patterns, they maintain the potential of refining patient monitoring, procedural decision making, and prognostication. The purpose of this systematic review was to determine the use cases, performance, functional redundancy, and translational challenges of ANNs in intraoperative anesthetic settings. A systematic search of CINAHL, MEDLINE, Embase, and the Cochrane Library was conducted between August 10th and 20th, 2024. Studies met the inclusion criteria if novel or substantively altered neural network architecture was used in intraoperative anesthetic use cases. Data extraction consisted of model architecture, training methodology, validation strategies, and comparative performance to clinical standards. The Prediction Model Risk of Bias Assessment Tool for Artificial Intelligence (PROBAST + AI) was utilized to systematically evaluate the risk of bias in included studies. Fourteen studies met our inclusion criteria. Included models addressed depth of anaesthesia (DoA) (71.3%), automated propofol administration (28.6%), and complication prediction (7.1%). Classification accuracies across relevant outcomes ranged between 90.1% and 100%, outperforming traditional comparators that included clinical judgment. Several barriers to clinical implementation were identified. Only 21.4% of studies conducting external validation testing, considerably heterogeneity in model performance and methodological reporting was present across all included studies. ANNs exhibited promise in intraoperative anesthetic applications, with predictive performance often matching or modestly exceeding conventional methods. Translational barriers, however, continue to persist. These include inadequate external validation, performance reporting heterogeneity, and sub-optimal reporting transparency. Future studies should prioritize rigorous validation strategies, methodological alignment with guidelines, and prospective clinical integration studies. Open Science Framework (OSF); DOI: 10.17605/OSF.IO/JVEM5.",
       "doi": "10.1016/j.accpm.2026.102030",
@@ -28129,6 +28206,31 @@
       "tier": "specialist",
       "title": "The application of Artificial Neural Networks in Anaesthesia: A Systematic Review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198700/"
+    },
+    "doi:10.1016/j.accpm.2026.102033": {
+      "abstract": "Cutaneous signs such as mottling, cooling, and delayed capillary refill time (CRT) are widely used to detect shock and monitor resuscitation. However, the physiological mechanisms underlying the relevance of the skin in shock remain incompletely clarified. Tissue perfusion results from the dynamic interaction between systemic influences, particularly sympathetic activation, and local mechanisms. The diagnostic value of the skin does not rest on an absence of cutaneous autoregulation but on a distinct regulatory configuration: dense sympathetic innervation combined with low metabolic demand. During shock, increased sympathetic tone therefore induces pronounced cutaneous vasoconstriction that is only weakly opposed by local metabolic vasodilation. Within this framework, CRT, skin temperature gradients, and mottling appear as complementary manifestations of a single physiological process. We further propose that CRT can be interpreted as a simplified bedside reactive hyperemia test, reflecting the kinetics of post-occlusive microvascular reperfusion. Because digital compression interrupts the hydrostatic continuity between the arterial and venous compartments, refill then depends on the local arterial pressure available to restore flow, which helps explain the influence of measurement site and limb position. We also propose that shock-related mottling corresponds to a form of livedo reticularis. Because the cutaneous circulation is highly sensitive to adrenergic tone, any factor affecting sympathetic activity, including ambient temperature and vasopressors, may confound the interpretation of these signs. Revisiting the physiology of cutaneous circulation provides a coherent framework to understand the diagnostic and monitoring value of skin-based markers and may improve their interpretation during shock resuscitation.",
+      "doi": "10.1016/j.accpm.2026.102033",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772494+00:00",
+      "journal": "Anaesthesia, critical care & pain medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211982",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Why the Skin? A Physiological Reappraisal of Cutaneous Signs in Circulatory Shock.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211982/"
     },
     "doi:10.1016/j.annonc.2026.05.704": {
       "abstract": "",
@@ -29921,6 +30023,31 @@
       "tier": "specialist",
       "title": "A practical framework for in-house artificial intelligence rostering in anaesthesia and intensive care.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161117/"
+    },
+    "doi:10.1016/j.bja.2026.08.103": {
+      "abstract": "General anaesthesia is essential for many lifesaving and quality-of-life-improving procedures in neonates, infants, and children. However, concern remains that exposure during vulnerable stages of brain development can contribute to subsequent neurocognitive and behavioural impairment. Interpreting human evidence is difficult because anaesthetic exposure is rarely isolated and is closely intertwined with surgery, underlying illness, and perioperative physiological disturbances. This narrative review integrates current human evidence, experimental animal studies, and emerging human-relevant models to examine developmental anaesthetic neurotoxicity. Animal models have provided more consistent evidence of neurotoxicity and have been critical in establishing biological plausibility. Across species, early-life exposure to commonly used anaesthetics has been associated with neuronal apoptosis, impaired neurogenesis, altered dendritic and synaptic development, and later cognitive and behavioural abnormalities. These findings support an emerging mechanistic framework centred on epigenetic remodelling, mitochondrial dysfunction, tau phosphorylation, and neuroinflammation, which appear to interact and reinforce one another during brain maturation. A major challenge is determining how well these mechanisms apply to the developing human brain. Human stem cell-derived three-dimensional cerebral organoids, self-organising neural tissues that reproduce key features of early brain development, offer a promising platform for this purpose. Together with emerging human stem cell-derived brain cell models and blood-brain barrier and neurovascular unit platforms, cerebral organoids are beginning to provide controlled, human-relevant evidence of anaesthetic-induced brain injury. These systems also offer a translational framework for mechanistic validation, biomarker discovery, and evaluation of potential protective strategies for vulnerable children.",
+      "doi": "10.1016/j.bja.2026.08.103",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772471+00:00",
+      "journal": "British journal of anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43212210",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Paediatric anaesthesia and developmental neurotoxicity: emerging mechanistic frameworks and human-relevant cerebral organoid models.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212210/"
     },
     "doi:10.1016/j.bja.2026.09.002": {
       "abstract": "Patients from more deprived backgrounds experience poorer postoperative outcomes. We analysed preoperative characteristics in UK Perioperative Quality Improvement Programme participants according to socioeconomic position to explore opportunities for targeted interventions. Participants were adults aged ≥18 yr undergoing major elective surgery at UK Perioperative Quality Improvement Programme sites. Socioeconomic position was determined using postcode data and the Index of Multiple Deprivation (IMD) standardised aggregate scale of area-level deprivation. Associations between IMD position and patient characteristics, health behaviours, and comorbidities were analysed using descriptive statistics with appropriate parametric and nonparametric testing. Of 55 938 participants included, quintile 1 (most deprived) represented the smallest subgroup (14.2%), with recruitment varying by region and site. Median age was 66 yr with IMD 1 participants 5 yr younger (62 yr) than IMD 5 (67 yr). Deprivation gradients (IMD 5 to 1) were seen for home ownership, occupation, and educational attainment. Prevalences of smoking, inactivity, and obesity increased from IMD 5 to 1. Higher prevalences of major long-term conditions including diabetes mellitus, heart failure, stroke, and ASA physical status 3-4 were observed in more deprived quintiles. Prevalence rates of dementia and renal impairment were similar across quintiles despite the age gradient. Notably, the proportions of patients living with frailty and disability increased with deprivation. Patients presenting for major surgery from more deprived backgrounds do so in poorer overall health. They can encounter barriers to both research participation and available preoperative support. Addressing this unmet need to prevent widening perioperative health inequalities requires interventions tailored to the patient's socioeconomic context.",
@@ -33860,6 +33987,54 @@
       "title": "Association between air quality index and risk of skin cancer: A nationwide population-based cohort study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43171781/"
     },
+    "doi:10.1016/j.canep.2026.103307": {
+      "abstract": "Exposure to artificial light at night (ALAN) can disrupt the circadian rhythm and may increase the risk of colorectal cancer (CRC). We systematically reviewed the epidemiological evidence on ALAN and CRC. The protocol was registered in PROSPERO (CRD42023433543). A systematic search of MEDLINE, Embase, PsycINFO, and Web of Science was conducted (updated in November 2025). Observational studies assessing ALAN in relation to CRC in the general population were eligible, whereas studies using night shift work as a surrogate exposure were excluded. Study selection and risk of bias assessment were performed independently by at least two reviewers. Data were extracted by one reviewer and checked by a second. The certainty of evidence was rated using a GRADE adaptation for aetiological research questions. Three studies met the inclusion criteria, of which two reported a positive relationship. In the case-control study, blue-spectrum ALAN was associated with an increased risk of CRC (highest versus lowest tertile, OR 1.7, 95% CI 1.3-2.3) whereas full-spectrum visual light showed no association. One ecological study reported a positive Pearson correlation with ALAN (Protected Area Light Pollution Indicator (PALI), adjusted r = 0.3, p < 0.001), while the other found no significant association. All studies were judged to have an overall high risk of bias. The certainty of evidence was low for both ALAN without spectral differentiation and blue-spectrum ALAN. Overall, the current evidence suggests a possible association between blue-spectrum ALAN and CRC, but a causal interpretation is not yet warranted. Results of the two non-spectral studies diverged, blue-spectrum ALAN was examined in a single study, and publication bias could not be assessed. Review-level limitations include the language restriction and the absence of a grey literature search. Prospective studies using standardised, individual-level, and spectrally resolved ALAN measurement are needed to strengthen the evidence base.",
+      "doi": "10.1016/j.canep.2026.103307",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772647+00:00",
+      "journal": "Cancer Epidemiology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211413",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Association between exposure to artificial light at night (ALAN) and colorectal cancer: a systematic review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211413/"
+    },
+    "doi:10.1016/j.canep.2026.103309": {
+      "abstract": "Head and neck cancer (HNC) is the sixth most common cancer globally. Incidence and survival rates vary significantly across geographic regions and HNC tumor subsites. This is partly due to differences in risk factor exposure, including tobacco smoking, alcohol consumption and human papillomavirus (HPV) infection, alongside detection and treatment strategies. The VOYAGER (human papillomaVirus, Oral and oropharYngeal cAncer GEnomic Research) consortium is a collaboration between five large North American and European studies which generated data on more than 10,000 participants (7233 cases and 3297 controls). The primary goal of the collaboration was to improve understanding of the role of HPV and genetic factors in oral cavity and oropharyngeal cancer risk and outcome. Demographic and clinical data collected by the five studies were harmonized, and HPV status was determined for the majority of cases. In addition, almost 1000 tumors were sequenced to characterize somatic alterations. The resulting comprehensive biomedical resource can be utilized to answer critical outstanding research questions to help improve HNC prevention, early detection, treatment, and surveillance.",
+      "doi": "10.1016/j.canep.2026.103309",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772715+00:00",
+      "journal": "Cancer Epidemiology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211415",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "VOYAGER: An international consortium investigating the role of human papilloma virus and genetics in oral and oropharyngeal cancer risk and survival.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211415/"
+    },
     "doi:10.1016/j.canep.2026.103310": {
       "abstract": "Numerous studies have demonstrated that migrants experience disadvantages in health outcomes and face various challenges and barriers when accessing and navigating healthcare systems. We conducted a rapid review to synthesise the available evidence on survival outcomes among children and adolescents with cancer from migrant and refugee families. We searched Medline (via PubMed) and Web of Science for original research published from 1990 onwards (last search 8 May 2026). Two reviewers independently screened titles and abstracts, full-text articles, and charted data. Eligible articles were summarised in a narrative synthesis. Of the 119 identified articles, four met the predefined inclusion criteria. In both Finland and Switzerland, migrant children with cancer experienced survival disadvantages. In Germany, lower leukaemia survival among children of Turkish descent was observed during the 1980s, but not in more recent years. A recent study from Turkey revealed poorer cancer survival among wartime Syrian refugees compared to local Turkish children. Our rapid review indicates substantial survival disadvantages for children with cancer from migrant and refugee families, while highlighting a critical gap of evidence. The growing number of migrants and refugees in Europe underscores the urgent need for further studies and robust evidence in this research area.",
       "doi": "10.1016/j.canep.2026.103310",
@@ -33907,6 +34082,30 @@
       "tier": "oncology",
       "title": "Maternal smoking during pregnancy and risk of testicular germ cell tumours in sons.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198475/"
+    },
+    "doi:10.1016/j.canep.2026.103312": {
+      "abstract": "",
+      "doi": "10.1016/j.canep.2026.103312",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772780+00:00",
+      "journal": "Cancer Epidemiology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-17",
+      "pmid": "43211414",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 50,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Corrigendum to \"Impact of the COVID-19 pandemic on cancer incidence in France in 2020 and 2021: A population-based study from Francim cancer registries\" [Cancer Epidemiol. 106 (2026) 103281].",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211414/"
     },
     "doi:10.1016/j.canlet.2026.218702": {
       "abstract": "",
@@ -36584,6 +36783,30 @@
       "title": "Breast Cancer-Derived sEVs: From Tumor Progression to Brain Metastasis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205818/"
     },
+    "doi:10.1016/j.canlet.2026.219044": {
+      "abstract": "Although decades of hard research, pancreatic cancer still has relatively poor prognosis when compared with other malignancies. Clinically used combination regimens such as FOLFIRINOX, and gemcitabine/nab-paclitaxel still face major challenges due to lack of the safe and ratiometric delivery of multiple drugs. Pancreatic tumor microenvironment has extensive collagenous fibers, provide multiple targets for platelet membrane-coated nanoparticles. Macropinocytosis is an intrinsic property of pancreatic cancer cells especially after autophagy inhibitor treatment. Both gemcitabine (Gem) and cisplatin (Cis) could activate the pyroptosis in pancreatic cancer cells. Both of them provide possible way to enhance drug targeting and uptake in treating pancreatic cancer via inducing pyroptosis. We found that hydroxychloroquine (HCQ) is the most effective FDA-approved autophagy inhibitor to induce macropinocytosis. Here, we reported a rationally designed mesoporous silica nanoparticle (MSN)-based platform with platelet (P) membrane for co-delivery of Gem (G) and Cis (C), named as MSNP@GC. We also exhibited that HCQ and MSNP@GC combined therapy effectively stimulated pancreatic cancer cells pyroptosis with low toxicity both in vivo and in vitro. This synergism is associated with a strategic engineering approach, in which HCQ promoted nanoparticles uptake via macropinocytosis and in situ release of Gem/Cis drugs with the goal of stimulating pyroptosis. Our platform is also rendered with additional tumor-specificity via platelet membrane-coated nanoparticles. Overall, HCQ and MSNP@GC combined therapy is promising to suppress pancreatic tumor growth and eliminate the off-target toxicities of a highly toxic chemotherapy combination.",
+      "doi": "10.1016/j.canlet.2026.219044",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772634+00:00",
+      "journal": "Cancer Letters",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211762",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Hydroxychloroquine and Platelet Membrane-Coated Nanoparticles Combined Therapy Promoted Drug Uptake via Macropinocytosis and Stimulated Pyroptosis in Pancreatic Cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211762/"
+    },
     "doi:10.1016/j.canlet.2026.219046": {
       "abstract": "Polyploid giant cancer cells (PGCCs) have been implicated in tumor adaptation under stress; however, their role in generating phenotypic diversity and therapy resistance remains incompletely understood. Here, we investigated the formation and lineage-specific consequences of PGCCs induced by hypoxia or doxorubicin (DOX) stress using a cancer drug resistance accelerator (CDRA) chip and complementary culture models. Both stress conditions induced PGCC formation, and tumors derived from either PGCC population showed limited responses to DOX treatment in vivo. In vitro, however, their progeny exhibited distinct phenotypes: DOX-PGCC-derived progeny retained chemoresistance and enhanced migratory and invasive capacities, whereas hypoxia-PGCC-derived progeny showed limited persistence of these traits under standard culture conditions. Notably, DOX-PGCC-derived progeny maintained elevated expression of MDR1, HIST1H2BK, CD44, and CD133 despite the loss of the resistance-associated HDAC11-NUPR1 expression pattern observed in parental PGCCs. Furthermore, chromosome banding and karyotype analysis revealed a reduction in chromosomal aberrations in DOX-PGCC-derived progeny, despite their persistent chemoresistance in vitro. Together, these findings suggest that stress-induced PGCCs generate progeny with distinct adaptive characteristics and that chemoresistance can persist despite substantial changes in karyotypic and gene expression profiles.",
       "doi": "10.1016/j.canlet.2026.219046",
@@ -38701,6 +38924,30 @@
       "title": "Catecholamines confer cuproptosis susceptibility for cancer therapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166480/"
     },
+    "doi:10.1016/j.cell.2026.11.032": {
+      "abstract": "The role of senescence in cancer pathogenesis and therapy is complex. While the senescence-associated cell-cycle arrest counteracts tumor progression, the long-term prognosis of tumor diseases is limited by therapy-induced intratumoral accumulation of secretory-active senescent cells, which can modulate the tumor microenvironment and suppress anti-tumor immune responses. Senotherapeutics are under development for elimination (senolytics) or modulation (senomorphics) of senescent cells, holding promise to improve the outcome of cancer therapies. However, a prerequisite for the personalized application of such therapeutics is the ability to detect and quantify senescence non-invasively in vivo. We herein describe the development and in vitro and in vivo characterization of [18F]FPyGal, a first-in-class senescence positron emission tomography (PET) tracer based on a radiofluorinated substrate of senescence-associated β-galactosidase. Interim analysis of a clinical phase I/II trial (EudraCT 2019-002846-19) investigating [18F]FPyGal in cancer patients showed a significant correlation of PET signals with histological senescence markers and revealed marked intratumoral senescence heterogeneity after therapy.",
+      "doi": "10.1016/j.cell.2026.11.032",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772560+00:00",
+      "journal": "Cell",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211633",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 69,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "First-in-class positron emission tomography tracer for in vivo imaging of senescence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211633/"
+    },
     "doi:10.1016/j.cels.2026.101707": {
       "abstract": "",
       "doi": "10.1016/j.cels.2026.101707",
@@ -39892,6 +40139,31 @@
       "tier": "specialist",
       "title": "Five-Year Post-Recurrence Survival After High-Frequency CT Surveillance for Non-Small Cell Lung Cancer: Extended Follow-Up of a Danish Multicenter Cohort.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205043/"
+    },
+    "doi:10.1016/j.cllc.2026.11.017": {
+      "abstract": "",
+      "doi": "10.1016/j.cllc.2026.11.017",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772961+00:00",
+      "journal": "Clinical Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-24",
+      "pmid": "43211314",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 25,
+      "publication_types": [
+        "Case Reports",
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Adenosquamous and Squamous Transformation of ALK-Rearranged Lung Adenocarcinomas: A Case Series and Multi-Institutional Experience.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211314/"
     },
     "doi:10.1016/j.cmet.2026.08.017": {
       "abstract": "Metabolic differences between cancer and normal cells are accentuated by the selection pressure of therapy. Persisting cells enter a therapy-induced state of heightened, time-limited metabolic dependency. We argue that this interval can be exploited with metabolic modifiers to achieve persister cell death and improve cancer outcomes.",
@@ -43679,6 +43951,30 @@
       "title": "Negative hyperselection and primary tumor location as drivers of choice of first-line anti-EGFRs versus bevacizumab in pMMR/MSS, RAS and BRAF wild-type, HER2-negative metastatic colorectal cancer: an individual patient data pooled analysis of seven clinical trials.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43072083/"
     },
+    "doi:10.1016/j.esmoop.2026.108646": {
+      "abstract": "Older adults remain underrepresented in cancer clinical trials, particularly in early-phase, and geriatric characterization is rarely carried out. The Geriatric Core Data Set (G-CODE) initiative aims to standardize the assessment of domains relevant to oncology care in older patients. This prospective observational study was conducted in the phase I unit at Gustave Roussy. The G-CODE assessment, including activities of daily living (ADL), instrumental activities of daily living (IADL), timed up and go (TUG), nutritional status, mini-Cog, mini Geriatric Depression Scale (GDS), and Charlson index, was carried out, whenever feasible, during the screening period in patients aged ≥70 years enrolled between June 2021 to April 2022 and January 2025 to June 2025. Feasibility and associations with early toxicity and survival were evaluated. Of 108 patients enrolled, G-CODE was carried out in 81 (75%). The median age was 74.5 years (70-86). The median G8 score was 13.5 (range, 7-17). The most common G-CODE abnormalities were cognition through the mini-Cog (57%), followed by malnutrition (42%) and abnormal mini-GDS (39.5%). The median time to carry out G-CODE was 6.28 min (2.2-15). In univariate and multivariate analyses, TUG > 20 s [odds ratio (OR) 37.9, 95% confidence interval (CI) 2.27-630, P = 0.023] was independently associated with grade ≥ 3 toxicity within the first 3 months. In univariate analysis, an abnormal G8 and an abnormal mini-GDS were associated with a lower probability of being alive at 3 months (OR 0.19, 95% CI 0.05-0.73, P = 0.019 and OR 0.17, 95% CI 0.05-0.60, P = 0.007). In multivariate analysis, the only significant parameter for 3-month survival was an abnormal mini-GDS (OR 0.19, 95% CI 0.04-0.79, P = 0.046). Implementing the G-CODE in a high-volume phase I unit is feasible. The G-CODE could support patient selection and risk stratification in early-phase trials.",
+      "doi": "10.1016/j.esmoop.2026.108646",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772520+00:00",
+      "journal": "ESMO Open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211489",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Feasibility and clinical relevance of the G-CODE in older adults enrolled in phase I clinical trials.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211489/"
+    },
     "doi:10.1016/j.esmoop.2026.108647": {
       "abstract": "The timely dissemination of clinical trial results is a critical scientific and ethical imperative mandated by the World Health Organization (WHO). However, nondisclosure remains a persistent issue in drug development, the extent of which is not fully characterized in early-phase oncology trials. In this study, we evaluate the current trends in the dissemination of results of early-phase trials in solid tumors. Cross-sectional analysis of 1740 interventional phase I trials registered on ClinicalTrials.gov, including 1038 completed and 702 terminated trials initiated between 2018 and 2023 and concluded by March 2025. We manually searched PubMed and LARVOL CLIN for journal publications and ClinicalTrials.gov for results reporting, with 31 March 2026 as the censoring date. We then characterized the rates and timelines of dissemination of trial results and identified key factors associated with dissemination. Among completed trials, 36.7% were published in a peer-reviewed journal and 22.2% reported results on ClinicalTrials.gov; the publication rate reached 48.6% with extended follow-up (trials completed by 2021). Terminated trials had a lower publication rate (18.6%) but a substantially higher registry reporting rate (43.1%) compared with completed trials. gov reporting and conference presentation markedly increased the likelihood of publication. The median time from completion to publication was 24.1 months for completed trials and 29.9 months for terminated trials, whereas for ClinicalTrials.gov reporting it was 20.4 and 15.6 months, respectively. For most trials, the cumulative probabilities of dissemination exceeded the WHO-recommended timelines. Multivariable analysis revealed that larger sample size, nonindustry sponsorship, and trials conducted exclusively in Asia were independent positive predictors of journal publication. These data show that despite long-standing WHO recommendations, contemporary early-phase oncology trials continue to experience low rates and prolonged delays in the dissemination of results. Targeted policy interventions are urgently needed to promote timely reporting of trial results.",
       "doi": "10.1016/j.esmoop.2026.108647",
@@ -44090,6 +44386,30 @@
       "title": "Treatment rechallenge after trastuzumab-deruxtecan-related interstitial lung disease: a real-world international multi-institution retrospective cohort study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198207/"
     },
+    "doi:10.1016/j.esmoop.2026.108677": {
+      "abstract": "The PHERGain trial demonstrated the feasibility of a 18F-fluorodeoxyglucose positron emission tomography (18F-FDG-PET)-guided, pathological complete response (pCR)-adapted strategy for omitting chemotherapy in patients with human epidermal growth factor receptor 2 (HER2)-positive early breast cancer (EBC) receiving neoadjuvant trastuzumab and pertuzumab (HP). The trial met its coprimary endpoints, with a 37.9% pCR rate among 18F-FDG-PET responders and a 94.3% 3-year invasive disease-free survival rate in response-adapted group B. To further refine patient selection for this chemotherapy-sparing approach, we conducted a post hoc analysis comparing outcomes according to baseline tumor burden. PHERGain enrolled patients with centrally confirmed HER2-positive, stage I-IIIA, operable invasive breast cancer (tumor size ≥1.5 cm) and at least one 18F-FDG-PET-evaluable lesion. This exploratory analysis included patients assigned to response-adapted group B, in which neoadjuvant treatment was adapted according to early 18F-FDG-PET response and subsequent pCR, and compared efficacy outcomes between patients with low (cT1c-T2 N0) versus higher (cT3 N0 or cT1c-T3 N+) baseline tumor burden. Among 285 patients in group B, 127 (44.6%) had low baseline tumor burden (median tumor size: 2.7 cm, interquartile range 2.2-3.6). These patients achieved more 18F-FDG-PET responses than those with higher baseline tumor burden (82.7% versus 77.2%). Among 18F-FDG-PET responders, pCR rates were higher in the low baseline tumor burden subgroup [42.9% (45 of 105) versus 33.6% (41 of 122)]. Five-year invasive disease-free survival was 92.8% [95% confidence interval (CI) 88.1% to 97.7%] versus 86.6% (95% CI 81% to 92.6%), and 5-year distant DFS was 97.3% (95% CI 94.4% to 100%) versus 91.2% (95% CI 86.6% to 96.1%), respectively. Only 3 distant recurrences occurred in the low baseline tumor burden subgroup, compared with 11 in the higher baseline tumor burden subgroup. Patients with HER2-positive cT1c-T2N0 tumors had favorable long-term outcomes within the PHERGain response-adapted strategy. These findings support the prognostic relevance of baseline tumor burden and warrant further prospective evaluation of its potential role in refining patient selection for chemotherapy de-escalation.",
+      "doi": "10.1016/j.esmoop.2026.108677",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772615+00:00",
+      "journal": "ESMO Open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211490",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "18F-FDG-PET-based, pathological complete response-adapted dual HER2 blockade in low baseline tumor burden HER2-positive early breast cancer: exploratory results from the PHERGain trial.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211490/"
+    },
     "doi:10.1016/j.esmoop.2026.108678": {
       "abstract": "In patients with estrogen receptor (ER)-positive human epidermal growth factor receptor 2 (HER2)-negative metastatic breast cancer (MBC), chemotherapy (CT) is the cornerstone treatment once endocrine treatment (ET) options have been exhausted. Capecitabine (CAPE) is frequently prescribed as first-line CT treatment in this setting, although no controlled study has validated such choice in this setting. We used the real-world Epidemiological Strategy and Medical Economics (ESME) database to compare the effectiveness of CAPE and intravenous (IV) CT as first-line treatment after tumor progression on ET. The ESME MBC database of Unicancer is an ongoing national real-world cohort of all consecutive patients who initiated a first-line treatment for MBC since 2008 in 1 of the 18 French Comprehensive Cancer Centers. Overall survival (OS) from time of CT initiation was compared between the two groups of patients with ER-positive HER2-negative MBC, after a first or second-line ET, using Cox models including all prognostic factors and a propensity score, without and with adjustment. Between 2008 and 2021, 4158 patients with ER-positive HER2-negative MBC out of 19 390 were treated with CAPE (1573) or IV CT (2585) as first-line CT after one or two lines of ET-based treatment. Median follow-up was 87.2 months. Median age was 63 years (interquartile range 53-72). 25.6% of all patients had received previous CDK4/6 inhibitor. In the multivariable analysis, after adjusting for the major prognostic factors and matching on a propensity score, median OS was significantly higher with CAPE (23.6 versus 19.7 months with IV CT, P = 0.02). Median progression-free survival was identical in both groups (6.9 months with CAPE versus 6.5 months with IV CT, P = 0.60). CAPE is a relevant treatment option after ET among patients with ER-positive HER2-negative MBC as our analysis showed significantly longer OS among patients receiving CAPE compared with those receiving IV CT.",
       "doi": "10.1016/j.esmoop.2026.108678",
@@ -44113,6 +44433,30 @@
       "tier": "core",
       "title": "Is capecitabine a reasonable treatment option for estrogen receptor-positive HER2-negative metastatic breast cancer after progression on endocrine treatment? An analysis of the ESME real-world database.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198205/"
+    },
+    "doi:10.1016/j.esmoop.2026.108679": {
+      "abstract": "Despite reduction in the risk of recurrence with adjuvant immune checkpoint inhibitors (ICIs) and targeted therapy (TT) in resected stage IIB-III melanoma, the optimal treatment sequence in the post-adjuvant relapse setting is unclear. A single-center retrospective cohort study included patients with American Joint Committee on Cancer stage IIB-III cutaneous melanoma who relapsed after starting adjuvant treatment and had sufficient data on post-relapse management. The objective was to characterize treatment patterns of post-adjuvant relapse and to examine how treatment sequencing affects survival. Outcomes measured were progression-free survival (PFS), time to second progression (TTSP), and overall survival (OS). Sequencing groups were (i) ICI→ICI (rechallenge; group A), (ii) ICI→TT (switch; group B), (iii) TT→ICI (switch; group C), and (iv) TT→TT (rechallenge; group D). Prespecified subgroup analyses assessed relapse resectability, BRAF status, and relapse ON or OFF adjuvant treatment. A total of 306 patients received adjuvant treatment; 63 and 243 had stage II and III melanoma, respectively, and 126 had BRAF-mutant tumors. Eighty-eight patients experienced recurrence, 57 ON and 31 OFF adjuvant treatment, and 78 of 88 had received adjuvant ICIs. Forty-three of 88 patients developed resectable relapse and 41 received a second course of adjuvant systemic treatment. Sixteen of 41 subsequently relapsed but neither adjuvant treatment-related factors nor sequencing strategy significantly affected PFS. Forty-five patients with unresectable relapse received only systemic therapy, 29 in group A, 11 in group B, and five in group C. In patients with BRAF-mutant tumors, treatment switch from an ICI to TT yielded better PFS than rechallenge. Finally, patients with unresectable relapse occurring during adjuvant ICI treatment demonstrated prolonged TTSP when subsequent treatment was TT but not ICI rechallenge. Median OS was not reached for the total cohort. Treatment sequencing is considered an important determinant of survival of patients with adjuvant treatment failure. Treatment switch after progression under ICI may improve survival of patients with BRAF-mutant melanoma and adverse prognostic features, such as early and unresectable relapse, possibly informing future therapeutic decision-making.",
+      "doi": "10.1016/j.esmoop.2026.108679",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772611+00:00",
+      "journal": "ESMO Open",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211491",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Treatment sequencing after adjuvant treatment failure in patients with melanoma: a retrospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211491/"
     },
     "doi:10.1016/j.esmoop.2026.108680": {
       "abstract": "Access to new anticancer drugs varies across countries, but the intervals before and after local regulatory approval are rarely examined separately. We examined both stages in four Asia-Pacific countries. In this retrospective cohort study, 116 of 415 novel drugs and biologics with initial US Food and Drug Administration (FDA) approval in 2015-2023 for a neoplastic disease were followed in Japan, China, South Korea, and Australia through 31 May 2026. The two primary outcomes were time from FDA approval to first local regulatory approval and to first public reimbursement listing; the secondary was time from local approval to listing. All were prespecified and estimated as one minus the Kaplan-Meier survival function, with drugs not reaching a milestone censored. Between-country hazard ratios were post hoc. Among 116 drugs, 68-78 were locally approved and 39 (China) to 73 (Japan) publicly reimbursed. At 72 months after FDA approval, the cumulative probability of local approval spanned <6 percentage points (64.2% in China to 70% in Australia), whereas public reimbursement ranged from 31% [95% confidence interval (CI) 22.6% to 41.6%] in China to 60.8% (95% CI 51.5% to 70.3%) in Japan. The Kaplan-Meier median time to local approval was longest in China (54.0 months) and shortest in Australia (22.5 months). Among drugs approved in each country, all 73 in Japan were reimbursed within 11 months of approval, whereas the 36-month probability was 69.5% in Australia, 62.2% in China, and 51.8% in South Korea. For novel anticancer drugs with initial FDA approval in 2015-2023, the 72-month probability of local approval varied little across the four countries, whereas public reimbursement differed substantially. Approval took the longest in China, and reimbursement after approval was rapid and complete only in Japan. Observed intervals combine sponsor, regulatory, and payer decisions and cannot identify causes.",
@@ -45565,6 +45909,30 @@
       "tier": "specialist",
       "title": "Circulating Tumor DNA Analyses from the FIRSTANA, PROSELICA and CARD Randomized Taxane Trials for Metastatic Prostate Cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43149413/"
+    },
+    "doi:10.1016/j.euo.2026.11.019": {
+      "abstract": "",
+      "doi": "10.1016/j.euo.2026.11.019",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772788+00:00",
+      "journal": "European Urology Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43212174",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Reply to Sebastiano Buti, Satoru Taguchi, and Sara Elena Rebuzzi's Letter to the Editor re: Daniel D. Shapiro, Daniel F. Roadman, Viraj A. Master, et al. Risk-dependent Benefit of Adjuvant Pembrolizumab in High-risk Clear Cell Renal Cell Carcinoma: A Multi-institutional Study. Eur Urol Oncol. In press. http://dx.doi.org/10.1016/j.euo.2026.08.004.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212174/"
     },
     "doi:10.1016/j.euo.2026.11.020": {
       "abstract": "",
@@ -53953,6 +54321,167 @@
       "title": "Efficacy and safety of primary granulocyte colony-stimulating factor prophylaxis in patients with small-cell lung cancer receiving first-line platinum–etoposide plus a programmed death-ligand 1 inhibitor: A multicenter retrospective observational study",
       "url": "https://doi.org/10.1016/j.lungcan.2026.109671"
     },
+    "doi:10.1016/j.lungcan.2026.109718": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109718",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772934+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 36,
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Corrigendum to “Patient-reported outcomes with tarlatamab in extensive-stage small cell lung cancer after platinum-based chemotherapy: results from the phase 3 DeLLphi-304 trial” [Lung Cancer 220 (2026) 109581]",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109718"
+    },
+    "doi:10.1016/j.lungcan.2026.109728": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109728",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772955+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 28,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Real-World efficacy and safety of lenvatinib in refractory thymic epithelial Tumors: A brief report from A multicenter retrospective study",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109728"
+    },
+    "doi:10.1016/j.lungcan.2026.109730": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109730",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772928+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 36,
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Conditioning on response reverses the randomized comparison of lung screening recruitment",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109730"
+    },
+    "doi:10.1016/j.lungcan.2026.109731": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109731",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772952+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 28,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Initial EGFR TKI-Based treatment for unresectable stage III EGFR-mutant NSCLC (KCSG-LU25-04): a multicenter retrospective comparative study",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109731"
+    },
+    "doi:10.1016/j.lungcan.2026.109735": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109735",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772842+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 44,
+      "requires_oncology_context": false,
+      "research_types": [
+        "meta_analysis",
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Harnessing the gut microbiome to improve immunotherapy outcomes in thoracic malignancies: a systematic review and meta-analysis",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109735"
+    },
+    "doi:10.1016/j.lungcan.2026.109738": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109738",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772931+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 36,
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Active surveillance versus surgery after a PET/CT-confirmed clinical complete response to induction chemoimmunotherapy in non-small cell lung cancer: A retrospective single-center cohort study",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109738"
+    },
+    "doi:10.1016/j.lungcan.2026.109740": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109740",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772937+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 36,
+      "requires_oncology_context": false,
+      "research_types": [
+        "meta_analysis"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "First-line therapies for EGFR exon 20 insertion–mutant non-small cell lung cancer: A systematic review and network meta-analysis highlighting brain metastasis status and insertion location",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109740"
+    },
+    "doi:10.1016/j.lungcan.2026.109741": {
+      "abstract": "",
+      "doi": "10.1016/j.lungcan.2026.109741",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772958+00:00",
+      "journal": "Lung Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 28,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Cemiplimab monotherapy for the first-line treatment of patients with advanced NSCLC with PD-L1 expression ≥ 50%: 6-year outcomes of EMPOWER-Lung 1",
+      "url": "https://doi.org/10.1016/j.lungcan.2026.109741"
+    },
     "doi:10.1016/j.modpat.2026.101051": {
       "abstract": "",
       "doi": "10.1016/j.modpat.2026.101051",
@@ -57390,6 +57919,31 @@
       "title": "Artificial intelligence-driven multi-omics and multi-modal integration: a new paradigm for precision diagnosis and treatment of cholangiocarcinoma.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198302/"
     },
+    "doi:10.1016/j.tranon.2026.103161": {
+      "abstract": "The metabolism of branched-chain amino acids (BCAA) usually drives the growth of cancer cells, but the role and mechanism of BCAA in the progression of prostate cancer and the formation of the immunosuppressive microenvironment remain unclear. In this study, single-cell sequencing technology was used to analyze the compositional differences in the tumor immune microenvironment of different BCAA catabolism levels (LOW/Med/HIGH). It was found that BCAA-HIGH inhibited the infiltration, cytotoxicity, and proliferation of CD8 T cells, which impaired the anti-tumor immune response of T cells. Mechanistically, this study identified that ACAT1 (acetyl-CoA acetyltransferase 1), in response to BCAA, not only promoted the malignant proliferation of prostate cancer cells but also promoted the acetylation modification of citrate synthase (CS), leading to increased CS activity and citrate production, which promoted the formation of an immunosuppressive microenvironment and further led to the malignant progression of prostate cancer. In summary, the exploration of the BCAA-ACAT1-CS acetylation axis expands our understanding of the role of BCAA in prostate cancer, identifies ACAT1 as a target with dual roles in metabolism and post-translational modification (PTM), and it may become a new target for metabolic/immunotherapy of prostate cancer in the future.",
+      "doi": "10.1016/j.tranon.2026.103161",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772554+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211263",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "BCAA metabolism unveils ACAT1-dependent CS acetylation as a metabolic checkpoint for immunosuppression in prostate cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211263/"
+    },
     "doi:10.1016/j.tranon.2026.103164": {
       "abstract": "Breast cancer brain metastasis (BCBrM) is a devastating clinical problem with limited therapeutic options. Identification of reliable molecular markers is urgently needed. This study aimed to identify key genes specifically associated with BCBrM through integrated bioinformatics analysis and single-cell validation. We analyzed public GEO datasets to identify differentially expressed genes (DEGs) between clinical BCBrM and primary breast tumors, as well as between MDA-MB-231 parental cells and MDA-MB-231 BCBrM cells. Overlapping genes were subjected to KEGG, GO, and GSEA analyses. Six BCBrM clinical samples were subjected to single-cell sequencing to validate the expression of candidate genes. CD24 expression was further verified by immunofluorescence and analyzed in multiple metastasis datasets. Prognostic value was assessed using TCGA data. A total of 46 commonly upregulated genes were identified in BCBrM. Enrichment analyses revealed significant associations with neurodegenerative diseases, ribonucleoprotein complex biogenesis, mitotic cell cycle, oxidative phosphorylation, and TNF-α/NF-κB, estrogen response, EMT, and interferon signaling pathways. Single-cell sequencing validation in six BCBrM samples identified 12 genes with an upregulation greater than 2-fold, among which CD24 showed the most significant upregulation. Importantly, CD24 expression was specifically elevated in brain metastases but not in lung, bone, liver metastases, etc. Immunofluorescence confirmed high CD24 protein expression in BCBrM tissues. Multivariate analysis showed that high CD24 expression was independently associated with poorer survival in breast cancer patients. CD24 is significantly upregulated in BCBrM and may serve as a prognostic marker or therapeutic target for BCBrM.",
       "doi": "10.1016/j.tranon.2026.103164",
@@ -57533,6 +58087,30 @@
       "tier": "oncology",
       "title": "Patient-derived organoids for individualized targeted therapy selection in locally advanced and metastatic differentiated thyroid cancer: an exploratory feasibility case series.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43198299/"
+    },
+    "doi:10.1016/j.tranon.2026.103173": {
+      "abstract": "To characterize the expression patterns, co-expression networks, molecular subtypes, and prognostic value of ROR1, TROP2, B7-H3, PD-L1, and FRα in ovarian cancer, supporting biomarker-driven patient selection for ADCs and immunotherapy. Immunohistochemical staining was performed on 129 ovarian cancer specimens. H-score and CPS were used for quantification. Spearman correlation, K-means clustering, Kaplan-Meier analysis, and Cox regression were employed. B7-H3 showed the highest positivity (78.3%), followed by FRα (65.9%), PD-L1 (56.6%), ROR1 (31.0%), and TROP2 (22.5%). Significant positive correlations were found between PD-L1 and B7-H3 (R² = 0.070, p = 0.002) and PD-L1 and TROP2 (R² = 0.077, p = 0.002). Co-expression analysis revealed 29.5% of patients expressed at least two targets, and 14.0% were triple-positive for B7-H3/TROP2/PD-L1. K-means clustering identified an \"immune-hot\" subtype (57.7%) and an \"immune-cold\" subtype (42.3%). The FRα/PD-L1 dual-positive group showed significantly worse recurrence-free survival (Log-rank p = 0.005). Multivariate analysis identified high-grade serous carcinoma (HGSC) (HR = 4.883, p = 0.002) and advanced International Federation of Gynecology and Obstetrics (FIGO) stage (HR = 4.404, p = 0.007) as independent prognostic factors. This study provides the first systematic profiling of five therapeutic targets in ovarian cancer. The high B7-H3 expression, PD-L1 correlations, and molecular subtypes offer a framework for patient selection. FRα/PD-L1 co-expression was associated with worse recurrence-free survival in univariate analysis and may help identify a high-risk subgroup; however, this association was not independent of histological subtype and FIGO stage and requires validation in larger cohorts before it can guide treatment decisions involving FRα-ADC and immunotherapy.",
+      "doi": "10.1016/j.tranon.2026.103173",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772650+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211262",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Co-expression profiling and unsupervised molecular subtyping of ROR1, TROP2, B7-H3, PD-L1, and FRα in ovarian cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211262/"
     },
     "doi:10.1016/j.xcrm.2025.102418": {
       "abstract": "",
@@ -59073,6 +59651,30 @@
       "title": "A high-resolution pan-cancer dendritic cell atlas reveals diverse cDC2 states linked to checkpoint blockade resistance.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166476/"
     },
+    "doi:10.1016/j.xcrm.2026.103227": {
+      "abstract": "Metastatic outgrowth is driven by tumor cell-intrinsic programs and the host immune microenvironment. Although TEA domain (TEAD) transcription factors are established regulators of tumor biology, their role in metastatic immunity is still evolving. Here, pharmacologic TEAD inhibition selectively suppresses lung metastases in syngeneic triple-negative breast cancer (TNBC) models without altering primary tumor growth. Single-cell and functional profiling reveal modulation of immune cell crosstalk, particularly within tissue-resident alveolar macrophages (AlvMacs). TEAD inhibition intrinsically reprograms AlvMacs toward a CD86+ phenotype and induces AlvMac-specific Il12a transcription and IL-12p70 secretion. Concurrently, immune remodeling is marked by expansion of Il12rb2+ cytotoxic CD8+ effector memory T cells, natural killer (NK) cells, and γδ T cells expressing Gzmb and Ifng, supported by enhanced CD80/CD86-CD28 co-stimulation. IL-12p70 neutralization abrogates the anti-metastatic efficacy of TEAD inhibition, whereas IL-12p40 blockade enhances protection. These findings highlight the therapeutic potential of TEAD inhibition to modulate the lung metastatic immune microenvironment in TNBC.",
+      "doi": "10.1016/j.xcrm.2026.103227",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772583+00:00",
+      "journal": "Cell Reports Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211641",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 69,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "TEAD inhibition reprograms alveolar macrophages and drives cytotoxic immunity to suppress breast cancer lung metastasis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211641/"
+    },
     "doi:10.1016/j.xcrm.2026.103228": {
       "abstract": "DNA mismatch repair deficiency (MMRd) causes a distinct, microsatellite-unstable colorectal cancer (CRC) subtype marked by elevated neoantigen presentation, arising in both hereditary (Lynch syndrome [LS]) and sporadic forms. To define targets for immunoprevention, we perform whole-genome sequencing of 52 LS adenomas and carcinomas and 3 sporadic MMRd carcinomas and integrate 47 LS and 113 sporadic exomes, assembling a large MMRd colorectal cohort. LS and sporadic MMRd neoplasia are genomically highly similar, and LS adenoma and carcinoma transcriptomes closely resemble one another. We describe a feature, bi-allelic microsatellite mutations, that elevates recurrent frameshift neoantigen (rFSP) and driver gene levels; develop MSMutSig2, which identifies nine driver microsatellite loci (MS-loci); and use MutSig2CV to identify 33 SNV-affected driver genes. Neoantigen and immunogenicity modeling support both \"off-the-shelf\" and HLA-based preventive vaccines targeting shared rFSPs across tumor types and ethnicities. Immunopeptidomics confirms rFSP presentation on LS CRC HLA-I, and selected neoantigens are immunogenic in healthy controls and LS mutation carriers.",
       "doi": "10.1016/j.xcrm.2026.103228",
@@ -59120,6 +59722,30 @@
       "tier": "cross",
       "title": "An orally bioavailable bifunctional PGK1 inhibitor suppresses solid tumor growth by inhibiting PGK1 glycolytic and protein kinase activities.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205393/"
+    },
+    "doi:10.1016/j.xcrm.2026.103231": {
+      "abstract": "Reducing disease-associated microbiome members while preserving broader microbial communities remains challenging. Here, we show that membrane-associated biophysical differences can be exploited to identify peptides with preferential activity against Fusobacterium, including Fusobacterium nucleatum, a colorectal cancer-associated pathobiont linked to impaired responses to immune checkpoint blockade. Comparative lipidomics and cryo-electron tomography reveal enrichment of ether-linked phosphatidylethanolamine (PE-O) and plasmalogen lysophosphatidylethanolamine (LPE-P) lipid classes and increased outer-membrane curvature in Fusobacterium. Screening a 63-member β-strand peptide library identifies P24, which shows preferential activity against Fusobacterium. P24 adopts a β-sheet-rich conformation, self-assembles into nanofibers, preferentially disrupts F. nucleatum membranes, and achieves micromolar gastrointestinal luminal exposure after oral administration. In F. nucleatum-colonized tumor-bearing mice, oral P24 reduces established intestinal F. nucleatum burden, causes less community-level displacement than metronidazole, and potentiates anti-PD-1 therapy in an F. nucleatum-dependent manner. Together, these findings provide preclinical support for targeted reduction of a tumor-associated pathobiont to enhance cancer immunotherapy while limiting microbiome disruption.",
+      "doi": "10.1016/j.xcrm.2026.103231",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772578+00:00",
+      "journal": "Cell Reports Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211642",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 69,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "Targeting intestinal Fusobacterium nucleatum potentiates anti-PD-1 therapy with limited microbiome disruption.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211642/"
     },
     "doi:10.1016/j.xgen.2022.100195": {
       "abstract": "",
@@ -59774,6 +60400,30 @@
       "tier": "cross",
       "title": "Single-cell analysis of Barrett's esophagus and carcinoma reveals cell types conferring risk via genetic predisposition.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43166487/"
+    },
+    "doi:10.1016/j.xgen.2026.101491": {
+      "abstract": "",
+      "doi": "10.1016/j.xgen.2026.101491",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772747+00:00",
+      "journal": "Cell Genomics",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43211643",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 53,
+      "publication_types": [
+        "Published Erratum"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "cross",
+      "title": "RNA sequencing reveals molecular subtypes across adenocarcinoma, squamous, and small cell lung cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211643/"
     },
     "doi:10.1016/j.ygyno.2026.09.008": {
       "abstract": "Folate receptor alpha (FRα) is an established therapeutic target in ovarian cancer, but information on its expression distribution, staining heterogeneity, and molecular context in Chinese patients remains limited. We evaluated these features in ovarian high grade serous carcinoma (HGSC). This retrospective multicenter study included 1002 patients with resected HGSC from 14 Chinese hospitals. FRα expression was assessed using the VENTANA FOLR1 (FOLR1-2.1) RxDx Assay based on the percentage of viable tumor cells with moderate or strong (2+/3+) membranous staining. Intensity specific percentages were available for 992 tumors. Associations with clinicopathologic features and BRCA1/2, HRD, TMB, MSI, MMR, HER2, and PD-L1 were exploratory. Temporal concordance was evaluated in 53 paired primary and recurrent tumors. High FRα expression, defined as 2+/3+ staining in ≥75% of viable tumor cells, was observed in 435 of 1002 tumors (43.41%). Among 992 tumors with intensity data, 972 (98.0%) contained at least two staining categories, and 924 (93.1%) contained both negative or weak and moderate or strong tumor cell populations. No significant associations were detected with age, FIGO stage, tumor size, or the biomarkers evaluated, although analyses were limited and underpowered. Paired tumors showed 71.7% categorical agreement (Cohen's κ = 0.44) and moderate correlation of FRα percentages (Spearman ρ = 0.59). FRα expression showed substantial variation between tumors and frequent intensity admixture within specimens. Biomarker associations remain inconclusive because of limited testing. Moderate primary and recurrent concordance supports archival testing, while discordance suggests repeat testing at recurrence may be appropriate in selected patients.",
@@ -106971,6 +107621,30 @@
       "title": "Seizures in Adult Patients on Venovenous Extracorporeal Membrane Oxygenation Support: An Analysis of the Extracorporeal Life Support Organization Registry.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161186/"
     },
+    "doi:10.1053/j.jvca.2026.11.032": {
+      "abstract": "",
+      "doi": "10.1053/j.jvca.2026.11.032",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772626+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-26",
+      "pmid": "43212185",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 10,
+      "publication_types": [
+        "Editorial"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "From Incidence to Consequence: What the 2026 STS Postoperative Atrial Fibrillation Guideline Asks of the Perioperative Team.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212185/"
+    },
     "doi:10.1053/j.jvca.2026.11.033": {
       "abstract": "To determine whether ultra-low tidal volume (ULTV) ventilation during cardiopulmonary bypass (CPB) preserves postoperative diaphragm excursion (DE) compared with complete apnea in patients undergoing elective coronary artery bypass grafting (CABG), a question that remains unresolved. Prospective, randomized, participant- and assessor-blinded clinical trial. Single-center tertiary cardiac surgery center. Adult patients undergoing elective CABG with CPB. Patients were randomized to receive either ULTV ventilation or complete apnea during the aortic cross-clamp period of CPB. In the ULTV group, mechanical ventilation was maintained using a tidal volume of 3 to 4 mL/kg of ideal body weight with a positive end-expiratory pressure of 5 to 8 cmH2O, whereas mechanical ventilation was discontinued in the apnea group. DE was measured by ultrasonography during deep inspiration and quiet breathing preoperatively, before extubation, and at 24 hours postoperatively. Secondary outcomes were extubation time, intensive care unit (ICU) length of stay, and postoperative atelectasis severity. Before extubation and at 24 hours postoperatively, median DE was higher in the ULTV group by 0.90 cm (95% confidence interval [CI], 0.56-1.18 cm) and 0.92 cm (95% CI, 0.60-1.30 cm), respectively (both p < 0.001). Linear mixed-effects analysis confirmed a significant overall treatment effect favoring ULTV ventilation (adjusted mean difference, 0.71 cm [95% CI, 0.55-0.87 cm]; p < 0.001). Extubation time was shorter and postoperative atelectasis severity was lower in the ULTV group, whereas ICU length of stay did not differ significantly between the groups. In patients undergoing elective CABG, ULTV ventilation during CPB was associated with better preservation of postoperative DE, lower postoperative atelectasis severity, and shorter time to extubation than complete apnea. These findings suggest that maintaining ULTV ventilation during CPB may help preserve diaphragmatic function; whether this translates into improved clinical outcomes should be evaluated in larger multicenter studies.",
       "doi": "10.1053/j.jvca.2026.11.033",
@@ -106994,6 +107668,32 @@
       "tier": "specialist",
       "title": "Effect of Ultra-Low Tidal Volume Ventilation During Cardiopulmonary Bypass on Postoperative Diaphragm Excursion in Patients Undergoing Coronary Artery Bypass Grafting: A Randomized Controlled Trial.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43181413/"
+    },
+    "doi:10.1053/j.jvca.2026.11.035": {
+      "abstract": "Intraoperative electroencephalography (EEG) features have been proposed as risk markers for postoperative delirium (POD), but their value in cardiac surgery is uncertain. This review consolidated the evidence on intraoperative EEG and POD after cardiac surgery. Following PRISMA 2020 and a registered protocol, we searched MEDLINE, Embase, PsycInfo, and Google Scholar from January 2000 to January 2025 for comparative studies of adults undergoing cardiac surgery reporting perioperative EEG and POD. Reports from the same cohort were counted once. Risk of bias was assessed with Joanna Briggs Institute tools and RoB 2 and certainty with GRADE. Twenty-four reports from 20 cohorts were included. Among 10 cohorts studying intraoperative EEG as a prognostic factor, suppression or burst suppression was related to POD in the expected direction in all 5 that measured it, with adjusted associations in 3 (low certainty). Lower frontal alpha activity was associated with POD in unadjusted analyses but not consistently after adjustment for age and baseline cognition (low certainty). Reported c-statistics ranged from 0.62 to 0.74, and no model was externally validated. In 3 randomized trials, EEG-guided anesthesia did not reduce POD, even where it reduced suppression, and 2 observational analyses found no association between processed EEG use and POD. Intraoperative EEG suppression, and less consistently reduced alpha activity, is associated with POD after cardiac surgery and is best interpreted as a marker of a vulnerable brain. These signatures have not been validated for individual risk prediction, and EEG-guided anesthesia has not reduced POD in randomized trials.",
+      "doi": "10.1053/j.jvca.2026.11.035",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772565+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-11-27",
+      "pmid": "43212187",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 49,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial",
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Intraoperative EEG and Postoperative Delirium in Patients Undergoing Cardiac Surgery: A Systematic Review.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212187/"
     },
     "doi:10.1053/j.jvca.2026.11.037": {
       "abstract": "",
@@ -107042,6 +107742,31 @@
       "tier": "specialist",
       "title": "Peri-Induction Hemodynamic Instability After Septal Myectomy: Reconciling Dynamic Outflow Findings With Structural Mitral Regurgitation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43193237/"
+    },
+    "doi:10.1053/j.jvca.2026.11.045": {
+      "abstract": "Arterial tortuosity syndrome is a rare autosomal recessive connective tissue disorder, characterized by generalized elongation and tortuosity of the medium- and large-sized arteries, predisposing affected individuals to aneurysm formation, narrowing, and impaired blood flow at sites of focal arterial stenosis or vessel kinking. Pulmonary branch arteries are also affected and commonly require interventions to relieve stenosis. Multisystemic extravascular manifestations overlap with characteristics of generalized connective tissue disorders and impact anesthetic management. The pathogenesis of arterial tortuosity syndrome, clinical manifestations, and perianesthetic considerations for safe patient outcomes are presented and discussed below.",
+      "doi": "10.1053/j.jvca.2026.11.045",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772600+00:00",
+      "journal": "Journal of cardiothoracic and vascular anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-01",
+      "pmid": "43212186",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 33,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Perianesthetic Considerations in the Patient With Arterial Tortuosity Syndrome.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212186/"
     },
     "doi:10.1053/j.jvca.2026.11.046": {
       "abstract": "",
@@ -114203,6 +114928,30 @@
       "tier": "specialist",
       "title": "Response to the Letter to the Editor regarding \"Stem cell morphology defines functional heterogeneity and therapeutic vulnerabilities in glioblastoma\".",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43204459/"
+    },
+    "doi:10.1093/neuonc/noag322": {
+      "abstract": "",
+      "doi": "10.1093/neuonc/noag322",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772791+00:00",
+      "journal": "Neuro-Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-17",
+      "pmid": "43209969",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Letter regarding \"Stem cell morphology defines functional heterogeneity and therapeutic vulnerabilities in glioblastoma\".",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209969/"
     },
     "doi:10.1097/aln.0000000000006230": {
       "abstract": "",
@@ -126590,6 +127339,30 @@
       "title": "Burden of liver fibrosis and steatosis coexisting with hepatitis B or C infection in China: a population-based study from the 2020 National Serological Survey.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42863977/"
     },
+    "doi:10.1136/gutjnl-2026-338553": {
+      "abstract": "Persistent activation of the integrated stress response (ISR) suppresses canonical translation initiation, but tumour cells may maintain selective protein synthesis during therapeutic stress. The mechanisms supporting this adaptation in lenvatinib-resistant hepatocellular carcinoma (HCC) remain incompletely understood. To investigate whether lactate-dependent protein modification supports stress-adaptive translation in lenvatinib-resistant HCC and to identify potentially targetable components of this pathway. Lenvatinib-resistant HCC cell lines, patient-derived organoids, orthotopic xenografts and patient-derived xenografts were studied using metabolic, proteomic, ribosome-profiling, biochemical and genetic approaches. Paired pre-/post-lenvatinib biopsies and a retrospectively selected post-lenvatinib surgical cohort were used for exploratory human-tissue analyses. Structure-guided screening was used to identify compounds targeting the AARS1-eIF2A interaction. Lenvatinib-resistant models exhibited increased lactate metabolism and maintained partial protein synthesis despite persistent ISR activation. Lactate-dependent eIF2A K486 lactylation enhanced eIF2A-eIF5B binding and eIF5B recruitment to the 40S ribosomal subunit. Genetic substitution of K486 reduced stress-adaptive translation, upstream open reading frame (uORF)-dependent translation of LGR4 and other stemness-associated programmes and lenvatinib resistance. AARS1 mediated eIF2A K486 lactylation in the experimental models. Structure-guided screening identified T9219, which bound AARS1, disrupted its interaction with eIF2A, reduced K486 lactylation and enhanced lenvatinib activity in organoid and xenograft models. Associations between K486 lactylation, radiological response and survival in the selected post-treatment cohort were exploratory and were not statistically significant after adjustment for Barcelona Clinic Liver Cancer (BCLC) stage. These findings identify a lactate-AARS1-eIF2A pathway that supports stress-adaptive translation and lenvatinib resistance in experimental HCC models. Disruption of the AARS1-eIF2A interaction warrants further investigation as a therapeutic strategy, but its clinical and pharmacological relevance requires prospective validation.",
+      "doi": "10.1136/gutjnl-2026-338553",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772664+00:00",
+      "journal": "Gut",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43212097",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": true,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "eIF2A K486 lactylation links lactate metabolism to stress-adaptive translation and lenvatinib resistance in hepatocellular carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212097/"
+    },
     "doi:10.1136/gutjnl-2026-338595": {
       "abstract": "",
       "doi": "10.1136/gutjnl-2026-338595",
@@ -128117,6 +128890,30 @@
       "tier": "core",
       "title": "Epigenetic repression of oncogenic signaling defines immune-permissive tumor states associated with response to immune checkpoint inhibitors in advanced NSCLC.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42951312/"
+    },
+    "doi:10.1136/jitc-2026-015747": {
+      "abstract": "Tumor-infiltrating lymphocyte (TIL) therapy produces durable responses in advanced melanoma. Interleukin 2 (IL-2) is administered after TIL infusion to promote T-cell proliferation and persistence, but optimal dosing remains uncertain. We conducted a meta-analysis to evaluate the relationship between IL-2 dosing and clinical outcomes in TIL protocols. Using studies identified in the systematic review, we analyzed 11 studies reporting TIL outcomes and IL-2 dosing. Random-effects meta-analyses evaluated overall response rate (ORR), complete response rate (CRR), and 1-year overall survival (1-year OS). Subgroup analyses stratified studies by median number of IL-2 doses (≤4 vs ≥6). Meta-regressions assessed IL-2 dose (total and cumulative) and median TIL dose as continuous variables, with multivariable models including cumulative IL-2 dose and TIL dose. Across 676 patients in 11 studies, ORR did not differ by IL-2 intensity (≤4 doses: 48%, 95% CI 40% to 56%; ≥6 doses: 42%, 95% CI 33% to 51%; p=0.35). IL-2 dose was not associated with ORR in meta-regression (OR 0.99, 95% CI 0.79 to 1.24; p=0.96). In contrast, CRR and 1-year OS were significantly greater in the lower total number IL-2 group (≤4 doses). CRR was 21% (95% CI 15% to 29%) with ≤4 doses versus 9% (95% CI 7% to 12%) with ≥6 doses (p<0.0001). Increasing IL-2 doses were associated with lower odds of complete response (OR 0.76, 95% CI 0.62 to 0.95; p=0.01). Increased cumulative IL-2 dose correlated with worse CRR (OR 0.74, 95% CI 0.54 to 1.00; p=0.048). Similarly, 1-year OS was significantly higher with ≤4 doses (73%, 95% CI 65 to 80%) versus ≥6 doses (54%, 95% CI 49% to 59%; p=0.0001). TIL dose was not independently associated with outcomes. A greater number of IL-2 doses was not associated with improved TIL therapy efficacy and correlated with inferior CRR and survival. These hypothesis-generating findings suggest prospective evaluation of IL-2 dosing strategies and whether fewer doses can preserve efficacy in selected patients. Prospective trials are warranted to define optimal IL-2 support for TIL therapy.",
+      "doi": "10.1136/jitc-2026-015747",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772511+00:00",
+      "journal": "Journal for ImmunoTherapy of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43212061",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "Reduced IL-2 intensity is associated with improved outcomes in tumor-infiltrating lymphocyte therapy: a meta-analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212061/"
     },
     "doi:10.1136/jitc-2026-015764": {
       "abstract": "",
@@ -130009,6 +130806,31 @@
       "tier": "core",
       "title": "Steering the immune response: cancer vaccines and the next era of cancer immunotherapy.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42988573/"
+    },
+    "doi:10.1136/jitc-2026-017184": {
+      "abstract": "The US Food and Drug Administration (FDA) classifies human cells, tissues, and cellular and tissue-based products into two categories under 21 CFR Part 1271. For several indications, minimally manipulated products, like peripheral blood hematopoietic stem cells, are reimbursed by the Center for Medicare and Medicaid Services and private insurers as \"incident to stem cell transplantation\" and are regulated solely under 21 CFR Part 1271 and Section 361 of the Public Health Service (PHS) Act (361 products). In contrast, more than minimally manipulated cell-based products, including adoptive immunotherapeutics and genetically modified therapies such as chimeric antigen receptor T cells, are regulated as biological products under Section 351 of the PHS Act (351 products). This regulatory distinction means that academic medical institutions can only manufacture 351 products for in-house use as experimental therapeutics under an FDA investigational new drug designation. Reimbursement for approved therapies requires licensure as a commercial product. We propose adoption of a conditional use authorization (CUA) framework that would enable reimbursement of academic and not-for-profit medical institutions for the cost of in-house manufacture of cellular therapeutics under a specific set of conditions, independent of the intent to pursue commercial licensure. Instituting the CUA framework would vet investigator-initiated clinical trials of novel therapeutics that have already shown promise in phase I trials, increase availability of biological therapeutics for orphan diseases, and provide more and better candidates for industry-sponsored registration trials toward fully licensed drugs.",
+      "doi": "10.1136/jitc-2026-017184",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T08:31:57.772515+00:00",
+      "journal": "Journal for ImmunoTherapy of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "pmid": "43212060",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 74,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "core",
+      "title": "In-house manufacture of cellular therapeutics: opportunities and barriers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212060/"
     },
     "doi:10.1136/jitc-2026-017213": {
       "abstract": "Background Only ~50% of patients with metastatic Merkel cell carcinoma (MCC) respond to immune checkpoint inhibitor (ICI) therapy, necessitating alternative salvage options. Talimogene laherparepvec (T-VEC) is an oncolytic herpes simplex virus approved by the US Food and Drug Administration for metastatic melanoma, but data on its use in MCC remain limited. Methods We retrospectively evaluated eight patients with MCC who progressed on prior systemic therapy and were subsequently treated with T-VEC between 2017 and 2024. Response was assessed by investigator-interpreted Response Evaluation Criteria in Solid Tumors (RECIST) criteria, and adverse events were recorded for all patients. Two patients received multiple T-VEC courses. Paired pretreatment and post-treatment biopsies were analyzed in two patients. Results Of the eight patients treated with T-VEC, seven were evaluable for response. Four of seven patients (57%) achieved objective response (OR) in injected lesions—one complete response (CR) and three partial responses—with a median time to OR of 9 months (range, 1.2–14.2). Two of those four responders did not have any non-injected lesions and, therefore, were classified as having an OR across all assessable lesions (median time to OR: 11 months; range, 7.8–14.2), with lasting responses after therapy completion at the last follow-up (range, 0.9–5.1 years). The remaining two responders possessed non-injected disease that remained stable or progressed, with no lesions regressing without additional intervention of concurrent systemic and radiation therapy (RT), indicating a lack of clinically evident abscopal effect. Additionally, one of these patients developed additional distant metastases over their T-VEC treatment course. Two patients who achieved initial CR received repeat T-VEC courses, with one progressing on the final course. Grade 3 adverse events occurred in two of eight patients. Pathologic analysis of paired pretreatment and post-treatment biopsies from two patients showed that the patient who achieved CR (also received simultaneous neutron RT) had greater tumor viability and mitotic activity prior to T-VEC and RT and then developed more prominent lymphohistiocytic inflammation in the treated area compared with the patient who did not respond. Conclusions T-VEC is a minimally toxic salvage option that provided meaningful clinical benefit in four of eight evaluable patients with ICI-refractory MCC.",
