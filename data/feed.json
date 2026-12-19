@@ -1,12 +1,32 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-19T18:48:38.696404+00:00",
+  "generated_at": "2026-12-19T21:45:59.274002+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "",
+      "doi": "10.1159/lic/admag040",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T21:45:59.127724+00:00",
+      "journal": "Liver Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-19",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Response to letter \"Selective Conventional Transarterial Chemoembolization Using a Glass Membrane Emulsification Device in Hepatocellular Carcinoma: Multicenter Clinical Trial in Japan\"",
+      "url": "https://doi.org/10.1159/lic/admag040"
+    },
     {
       "abstract": "We explored the pathogenesis of mitral valve prolapse (MVP) using multiomics and single-cell RNA sequencing (scRNA-seq). Plasma samples were collected from patients with MVP and healthy controls for metabolomics and proteomics analyses. Prolapsed valves obtained from MVP patients and control valves from patients who accepted heart transplantation were used for scRNA-seq. Additionally, bulk RNA sequencing datasets from the GEO database were used for integrated analysis. AAV9 with CD68 promoter was used to promote overexpression of C1QA in mitral valve macrophages in mice by intramyocardial injection. Then, every 2 months we performed echocardiograms on the mice to check the length of the mitral valve leaflets and the degree of regurgitation. After euthanising the mice, we used Masson and immunohistochemistry staining to check the degree of mitral valve fibrosis and the expression of TGF-β1. Plasma from 10 MVP patients and 10 healthy controls underwent metabolomics and proteomics sequencing. We performed scRNA-seq on valves from 4 patients with MVP and 2 patients who accepted heart transplantation. Meanwhile, we included single-cell data of mitral valves from 3 heart transplant patients from GEO databases for co-analysis. Integrated analysis revealed that C1QA+ macrophages were significantly associated with MVP. Follow-up results demonstrated a negative correlation between C1QA expression and postoperative cardiac function recovery. Cell communication and MAGMA cell typing analyses highlighted fibrosis, characterised by collagen deposition, of valvular interstitial cells (VICs) as characteristic of the MVP phenotype. In vitro experiments confirmed that C1QA enhanced macrophage efferocytosis, leading to excessive secretion of TGF-β1, which subsequently promoted VIC fibrosis. Finally, vivo experiments verified that macrophage-specific overexpression of C1QA induced mitral valve regurgitation, leaflet prolongation, and fibrosis. C1QA can promote macrophage efferocytosis and result in increased fibrosis of VICs and the subsequent development of MVP.",
       "doi": "10.1002/ctm2.70961",
@@ -202,6 +222,47 @@
       "tier": "oncology",
       "title": "Explainable Machine Learning With SHAP Analysis: Biomarker Discovery for Indolent Lesion Characterization in Subcentimeter Lung Adenocarcinoma and Cross-Validation.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43210941/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1159/lic/admag031",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T21:45:59.127718+00:00",
+      "journal": "Liver Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Reply to the Comment on “Conversion Ability of Immunotherapy in Hepatocellular Carcinoma: Insights from the International Converse Study”",
+      "url": "https://doi.org/10.1159/lic/admag031"
+    },
+    {
+      "abstract": "Abstract Introduction: Patients with intrahepatic cholangiocarcinoma (iCCA) have a poor 5-year survival (5–10%) and limited treatment options. Chemoresistance is increasingly linked to the desmoplastic tumor microenvironment shaped by cancer-associated fibroblasts (CAFs) and immune cells. Stiffening of the extracellular matrix may impede drug delivery and provide pro-survival and immune-modulating cues, but the spatial organization of these cells and its clinical relevance remain unresolved. Methods: We applied imaging mass cytometry to 90 tumor regions of interest from 30 patients with resected iCCA. Cell types were annotated by unsupervised clustering, and cellular neighborhoods were defined from spatial nearest-neighbor graphs. Cell composition, CAF subsets, cellular neighborhoods and CD8+ T-cell infiltration were analyzed in relation to recurrence and survival. Results: Among 68,993 segmented cells, we resolved seven major cell classes, five CAF subsets and six immune subtypes. By integrating CD8+ T-cell density and proximity to tumor cells, we classified tumors into desert (n = 8), indeterminate (n = 7), excluded (n = 12) and hot (n = 3) CD8-based immune phenotypes. These phenotypes showed an exploratory, non-significant gradient in recurrence and survival (iCCA-related survival, log-rank P = 0.075), with the least favorable observed outcomes in desert tumors (exploratory hazard ratio versus indeterminate tumors, 6.21; 95% CI, 1.27–60.48). Recurrence occurred in 7 of 8 desert and 10 of 12 excluded tumors (Fisher’s exact P = 0.052). CAF-centered neighborhood analysis identified CAF–immune neighborhood patterns that differed descriptively between recurrent and non-recurrent tumors but were not robust to multiple-testing correction or to alternative neighborhood definitions, and bulk CAF abundance was not associated with clinical outcome. Conclusion: This spatial single-cell map resolves the cellular and CAF heterogeneity of the iCCA microenvironment and identifies CD8-based immune phenotypes and CAF–immune neighborhoods as candidate spatial features for further evaluation in independent clinical cohorts.",
+      "doi": "10.1159/lic/admag037",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-19T21:45:59.127466+00:00",
+      "journal": "Liver Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-18",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 71,
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell",
+        "mechanism"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Spatial proteomic mapping of the tumor microenvironment in intrahepatic cholangiocarcinoma and its clinical associations",
+      "url": "https://doi.org/10.1159/lic/admag037"
     },
     {
       "abstract": "Abstract Black women experience a disproportionate burden of colorectal cancer (CRC), and chronic stress may contribute to CRC risk through neuroendocrine, inflammatory, metabolic, and microbial pathways. Mindfulness is a promising stress-reduction strategy, but its feasibility in Black women at elevated CRC risk is understudied. We evaluated the feasibility and acceptability of an 8-week hybrid mindfulness intervention and explored changes in stress-related, cardiometabolic, lifestyle, and gut microbiome outcomes. This single-arm feasibility pilot enrolled Black women aged 45–65 years with a recent colorectal adenoma, moderate-to-high perceived stress, and residence in a high-stress Chicago community. The intervention combined weekly synchronous mindfulness sessions with asynchronous web-based content. Feasibility outcomes included recruitment, retention, attendance, engagement, and acceptability. Of 101 women assessed through electronic health record screening, 24 consented, 22 completed baseline assessments, and 20 completed post-intervention assessments, yielding 83% retention. Among women who completed screening and were confirmed eligible, 63% enrolled. Synchronous attendance averaged 69.7%; mean asynchronous engagement was 29.27 minutes per participant-week, with 48.8% meeting the weekly engagement threshold. Acceptability was high (89.3%–100%). Perceived stress decreased significantly (22.55±5.29 to 14.10±6.24; mean change, −8.45±5.50; p&lt;0.001; Cohen’s d=−1.54), as did systolic blood pressure (−9.28 mmHg; p=0.004). No significant changes were observed in other biomarkers, diet, physical activity, or gut microbiome outcomes. The intervention was acceptable with high retention, although recruitment and sustained engagement were challenging. Larger controlled trials with refined recruitment and engagement strategies are warranted.",
@@ -3733,79 +3794,6 @@
       "tier": "specialist",
       "title": "Genomic drivers of leukemia in adult B-ALL.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43203654/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1001/jamaoncol.2026.5433",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-17T23:31:54.465558+00:00",
-      "journal": "JAMA Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": null,
-      "pmid": "43203484",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 43,
-      "publication_types": [
-        "Journal Article",
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Errors in the Abstract, Results, and Supplement 1.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43203484/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1093/neuonc/noag321",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-17T23:31:54.465513+00:00",
-      "journal": "Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-17",
-      "pmid": "43204459",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Response to the Letter to the Editor regarding \"Stem cell morphology defines functional heterogeneity and therapeutic vulnerabilities in glioblastoma\".",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204459/"
-    },
-    {
-      "abstract": "Menin inhibitors targeting the Menin-KMT2A chromatin complex have emerged as highly selective therapies for KMT2A-rearranged (KMT2A-r) and NPM1-mutated (NPM1mut) acute myeloid leukemia (AML), with recent regulatory approval and increasing interest in combination strategies. However, CAR cell therapies have not yet been successfully established for AML. Here, we show that menin-inhibition sensitizes KMT2A-r and NPM1mut AML for CAR-based targeting through robust and uniform expression of the myeloid antigen CLEC12A (CLL-1). Menin inhibitors did not impair T or NK cell viability, phenotype, or effector function. We engineered a second-generation CLEC12A-directed CAR T cell construct that efficiently eliminated CLEC12A-positive AML. In vitro assays and xenograft models demonstrated superior anti-leukemic activity of the combination compared with either monotherapy, including improved disease control and significantly prolonged survival in vivo. These findings indicate that menin-inhibition can enhance CLEC12A-directed CAR cell-therapy in these AML subtypes. Together, menin inhibitors, now approved for AML treatment, induce CLEC12A expression in NPM1mut and KMT2A-r AML and increase susceptibility to CLEC12A-directed CAR T cells without compromising immune effector cell function. As CLEC12A-directed CAR therapies are already being evaluated clinically, this combination is readily available for clinical investigation.",
-      "doi": "10.1182/blood.2026034284",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-17T23:31:54.465464+00:00",
-      "journal": "Blood",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-17",
-      "pmid": "43204462",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": true,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Menin-Inhibition Induces CLEC12A Expression and Sensitizes AML to CAR Cell Therapy.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43204462/"
     },
     {
       "abstract": "",
