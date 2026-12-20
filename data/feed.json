@@ -1,12 +1,52 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-20T00:11:16.761392+00:00",
+  "generated_at": "2026-12-20T04:58:15.798629+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "",
+      "doi": "10.1038/s41408-026-01691-9",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-20T04:58:15.708761+00:00",
+      "journal": "Blood Cancer Journal",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-19",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Infection outcomes after implementation of a standardized antimicrobial prophylaxis pathway for T-cell-engaging therapies",
+      "url": "https://doi.org/10.1038/s41408-026-01691-9"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1038/s41408-026-01704-7",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-20T04:58:15.708744+00:00",
+      "journal": "Blood Cancer Journal",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-19",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "crossref",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "APOBEC3B links the hyper-APOBEC phenotype to replication-stress signaling in multiple myeloma",
+      "url": "https://doi.org/10.1038/s41408-026-01704-7"
+    },
     {
       "abstract": "",
       "doi": "10.1159/lic/admag040",
@@ -3659,54 +3699,6 @@
       "tier": "oncology",
       "title": "Akkermansia muciniphila extracellular vesicles suppress immune exclusion by disrupting the extracellular matrix via the glycolysis-Piezo1 axis.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205815/"
-    },
-    {
-      "abstract": "The efficacy of immune checkpoint inhibitors in hepatocellular carcinoma (HCC) is limited by complex resistance mechanisms. How metabolic pathways, particularly the urea cycle, contribute to immunotherapy failure remains elusive. This study aimed to investigate the role of N-acetylglutamate synthase (NAGS), the rate-limiting enzyme of the urea cycle, in driving HCC resistance to anti-programmed cell death protein 1 (PD-1) therapy. Differential gene expression was analyzed via RNA sequencing of tumor tissues from 10 anti-PD-1-treated patients with HCC. NAGS expression, immune infiltration and clinical relevance were evaluated using immunohistochemistry, multiplex immunofluorescence and cytometry by time-of-flight. Functional and mechanistic studies were conducted in orthotopic and spontaneous HCC mouse models, alongside in vitro co-culture systems assessing tumor cell, neutrophil and T-cell interactions. NAGS was uniquely upregulated in immunotherapy-resistant HCC, strongly correlating with reduced CD8+ T-cell infiltration and poor prognosis. In immunocompetent mice, NAGS overexpression abrogated anti-PD-1 efficacy by impairing CD8+ T-cell cytotoxicity, whereas NAGS silencing restored T-cell-dependent tumor control. Crucially, NAGS-overexpressing tumor cells directly engaged neutrophils, driving immunosuppressive polarization to establish a C-X-C motif chemokine ligand 5 (CXCL5)-dependent feed-forward loop. Mechanistically, NAGS activates the Rho/Rac guanine nucleotide exchange factor 2 (ARHGEF2)-Mitogen-Activated Protein Kinase (MAPK)-Krüppel-like factor 5 (KLF5) signaling axis, upregulating tumorous V-domain Ig suppressor of T-cell activation (VISTA) expression. Tumor-derived VISTA interacts with P-selectin glycoprotein ligand-1 (PSGL-1) on neutrophils to amplify CXCL5 production and on CD8+ T cells to directly suppress their activity. Therapeutically, blocking CXCL5, VISTA, or KLF5 effectively reversed NAGS-mediated immunosuppression and restored anti-PD-1 responsiveness. Through ARHGEF2-MAPK-KLF5-dependent VISTA upregulation, NAGS orchestrates both neutrophil-dependent and neutrophil-independent CD8+ T-cell suppression. Targeting the NAGS-VISTA axis may represent a promising strategy for overcoming PD-1 resistance in patients with HCC.",
-      "doi": "10.1136/jitc-2026-015936",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-18T08:50:28.896975+00:00",
-      "journal": "Journal for ImmunoTherapy of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-17",
-      "pmid": "43206075",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "NAGS-VISTA axis promotes neutrophil recruitment and CD8+ T-cell suppression to drive resistance to PD-1 blockade in hepatocellular carcinoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43206075/"
-    },
-    {
-      "abstract": "Tumor immunologists frequently describe tumors as being \"cold\" based on a poor degree of immune infiltration and inflammatory activity within the tumor microenvironment. However, whether tumor-bearing laboratory mice are actually \"feeling cold\" is rarely considered as a determinant of these tumor phenotypes. Our research has revealed that mild thermal stress associated with mandated housing temperatures can be a major determinant of immunological activity within murine tumors. In this Commentary, we discuss the possibility that the high physiological priority of thermoregulation contributes to diminished antitumor immunity and promotes the development of an immunologically \"cold\" tumor microenvironment. We argue that consideration of thermal physiology and body temperature should become an integral component of tumor immunology research, as this may improve the translational relevance of murine cancer models for assessment of immunotherapies.",
-      "doi": "10.1136/jitc-2026-016974",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-18T08:50:28.896969+00:00",
-      "journal": "Journal for ImmunoTherapy of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-17",
-      "pmid": "43206076",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Cold mice, cold tumors? The underappreciated influence of thermal physiology on cancer immunity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43206076/"
     },
     {
       "abstract": "The intraforaminal relationships among neural, venous, and adipose tissues remain incompletely characterized despite their relevance to percutaneous access through the foramen ovale (FO). This study examined their spatial arrangement within the FO canal and their relationships with adjacent structures. 23 cadaveric donors and 45 dry-skull sides were studied. 22 donors provided 44 sides prepared as ultrathin plastinated slices (17 transverse, 16 coronal, and 11 sagittal series). One donor provided a transverse epoxy sheet plastination series for whole-skull reconstruction. Morphometry, tissue area fractions, and distances to adjacent structures were measured. Qualitative contour registration and superimposition used central transverse slices from 17 sides. Three-dimensional reconstructions illustrated spatial relationships. The mandibular division of the trigeminal nerve (V3) occupied predominantly central-to-posteromedial regions of the FO, whereas the FO venous plexus (FOVP) lay mainly anteriorly, medially, and laterally, with intervening adipose tissue. Median V3, FOVP, and fat area fractions were 39.34%, 43.36%, and 8.47% on the left (nine sides) and 35.89%, 53.64%, and 7.42% on the right (eight sides). The internal carotid artery lay medial or posterosuperior to the FO, and the Eustachian tube lay posterior or posteroinferior. Arachnoid granulations protruded toward the FOVP near the intracranial opening. The intraforaminal arrangement of neural, venous, and adipose tissues provides an anatomical basis for interpreting needle position and potential tissue encounters during transoval access.",
