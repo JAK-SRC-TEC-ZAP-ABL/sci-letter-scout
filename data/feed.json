@@ -1,12 +1,36 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-20T19:42:20.538879+00:00",
+  "generated_at": "2026-12-20T22:55:21.680393+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "",
+      "doi": "10.1007/s12630-026-03271-8",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-20T22:55:21.534605+00:00",
+      "journal": "Canadian journal of anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-20",
+      "pmid": "43217766",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "News"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Guest Reviewers.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217766/"
+    },
     {
       "abstract": "",
       "doi": "10.1016/j.canlet.2026.219052",
@@ -6914,35 +6938,11 @@
       "tier": "specialist",
       "title": "A practical framework for in-house artificial intelligence rostering in anaesthesia and intensive care.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161117/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.bja.2026.09.045",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T04:42:12.773474+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161118",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Agreement of minimally invasive pulse wave analysis with pulmonary artery and transpulmonary thermodilution cardiac output measurements in perioperative and intensive care medicine: minimally invasive pulse wave analysis for cardiac output monitoring. Response to Br J Anaesth 2026 137: 1303-4.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161118/"
     }
   ],
   "schema_version": "0.3",
   "source_health": {
-    "crossref": "partial:missing_issn:12",
+    "crossref": "error:RuntimeError",
     "pubmed": "ok"
   },
   "subjects": [
