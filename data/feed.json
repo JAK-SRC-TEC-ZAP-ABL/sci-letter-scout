@@ -1,12 +1,62 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-21T01:52:51.160203+00:00",
+  "generated_at": "2026-12-21T08:04:44.011450+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Outcomes remain poor for patients with initially unresectable intrahepatic cholangiocarcinoma (iCCA). We evaluated gemcitabine-based chemotherapy combined with PD-1/PD-L1 inhibitors and tyrosine kinase inhibitors (TKIs) in a multicenter retrospective cohort of 392 patients treated at 12 Chinese hospitals between January 2016 and December 2024. The primary analysis compared GEMCIS/GEMOX alone (n = 88) with chemotherapy plus PD-1/PD-L1 inhibitors and TKIs (n = 177). Overall survival (OS) was the primary outcome, and propensity-score matching (PSM) was used to reduce measured confounding. In the full cohort, combination therapy was associated with longer median OS than chemotherapy alone (26.7 vs. 15.3 months; hazard ratio [HR] 0.47, 95% confidence interval [CI] 0.35-0.63; P < 0.001). After PSM (82 patients per group), median OS was 24.8 versus 14.8 months (HR 0.56, 95% CI 0.38-0.83; P = 0.004), and median progression-free survival was 11.0 versus 7.0 months (HR 0.46, 95% CI 0.32-0.66; P < 0.001). Objective response rates were 40% versus 18% (P = 0.003). Recorded grade 3-4 adverse events occurred in 30% versus 27% (P = 0.604). Among patients with locally advanced disease, conversion surgery was more frequent with combination therapy (42% vs. 5%; P < 0.001); after PSM, surgery was associated with longer OS (HR 0.17, 95% CI 0.05-0.61). Gemcitabine-based chemotherapy plus PD-1/PD-L1 inhibitors and TKIs was associated with improved survival, tumor response, and conversion-surgery rates. These observational findings support prospective evaluation, while incomplete toxicity capture limits conclusions regarding overall safety.",
+      "doi": "10.1016/j.canlet.2026.219041",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T08:04:43.860133+00:00",
+      "journal": "Cancer Letters",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-20",
+      "pmid": "43217961",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Gemcitabine-based chemotherapy plus PD-1/PD-L1 inhibitors and tyrosine kinase inhibitors for initially unresectable intrahepatic cholangiocarcinoma: A multicenter, retrospective cohort study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217961/"
+    },
+    {
+      "abstract": "Volatile anaesthetics can replace intravenous sedation in ventilated critically ill adults. Earlier syntheses suggested surrogate benefits, but a randomised-trial meta-analysis reported higher mortality. We examined whether this reflects the evidence or its synthesis. We searched MEDLINE, Embase, the Cochrane Database of Systematic Reviews and Epistemonikos to 18 August 2026 (PROSPERO CRD420261478573) for systematic reviews with pairwise meta-analyses of volatile versus intravenous sedation, and appraised methodological confidence (AMSTAR-2), overlap (corrected covered area, CCA), credibility (Ioannidis criteria) and certainty (GRADE). Primary-study data from one reference review per track were re-analysed. Sixteen reviews (86 primary studies) were included; CCA was 9.0% overall, 31.2% in the randomised track. No review reached high methodological confidence. Primary randomised analysis showed higher mortality with volatile sedation (risk ratio [RR] 1.175, 95% confidence interval [CI] 1.024-1.347); one sevoflurane trial in acute respiratory distress syndrome (ARDS) carried 78.2% of weight. Adding, post hoc, SAVE-ICU (an isoflurane-based sedation strategy) gave RR 1.084 (0.976-1.204): sevoflurane 1.173 (1.013-1.359), isoflurane 0.999 (0.861-1.160); updated-pool subgroup difference p = 0.13. Non-randomised mortality did not differ (RR 0.885, 0.616-1.272). Time to extubation was shorter (mean difference - 90.6 min, -124.6 to -56.6) but heterogeneous. Other pooled randomised outcomes did not differ; no association exceeded class IV credibility or low certainty. Abundant, overlapping syntheses rest on sparse independent evidence. No consistent benefit on major patient-centred outcomes has been demonstrated; the evidence supports neither routine adoption nor avoidance. The mortality signal is driven by one trial of prolonged sevoflurane sedation in moderate-to-severe ARDS and was not confirmed in the largest isoflurane trial.",
+      "doi": "10.1016/j.jclinane.2026.112410",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T08:04:43.860021+00:00",
+      "journal": "Journal of clinical anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-20",
+      "pmid": "43217895",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 71,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial",
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Volatile versus intravenous sedation in invasively ventilated adults: An umbrella review of abundant syntheses and sparse independent evidence.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217895/"
+    },
     {
       "abstract": "",
       "doi": "10.1007/s12630-026-03271-8",
@@ -3803,30 +3853,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43205323/"
     },
     {
-      "abstract": "Breast cancer brain metastasis (BCBrM) is a devastating clinical problem with limited therapeutic options. Identification of reliable molecular markers is urgently needed. This study aimed to identify key genes specifically associated with BCBrM through integrated bioinformatics analysis and single-cell validation. We analyzed public GEO datasets to identify differentially expressed genes (DEGs) between clinical BCBrM and primary breast tumors, as well as between MDA-MB-231 parental cells and MDA-MB-231 BCBrM cells. Overlapping genes were subjected to KEGG, GO, and GSEA analyses. Six BCBrM clinical samples were subjected to single-cell sequencing to validate the expression of candidate genes. CD24 expression was further verified by immunofluorescence and analyzed in multiple metastasis datasets. Prognostic value was assessed using TCGA data. A total of 46 commonly upregulated genes were identified in BCBrM. Enrichment analyses revealed significant associations with neurodegenerative diseases, ribonucleoprotein complex biogenesis, mitotic cell cycle, oxidative phosphorylation, and TNF-α/NF-κB, estrogen response, EMT, and interferon signaling pathways. Single-cell sequencing validation in six BCBrM samples identified 12 genes with an upregulation greater than 2-fold, among which CD24 showed the most significant upregulation. Importantly, CD24 expression was specifically elevated in brain metastases but not in lung, bone, liver metastases, etc. Immunofluorescence confirmed high CD24 protein expression in BCBrM tissues. Multivariate analysis showed that high CD24 expression was independently associated with poorer survival in breast cancer patients. CD24 is significantly upregulated in BCBrM and may serve as a prognostic marker or therapeutic target for BCBrM.",
-      "doi": "10.1016/j.tranon.2026.103164",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-18T08:50:28.897135+00:00",
-      "journal": "Translational Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-17",
-      "pmid": "43205324",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "single_cell"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "CD24 is specifically upregulated in breast cancer brain metastasis and associated with poor prognosis: integrated bioinformatics analysis and single-cell validation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43205324/"
-    },
-    {
       "abstract": "",
       "doi": "10.1111/anae.70477",
       "evidence_level": "metadata_or_abstract_only",
@@ -6914,30 +6940,6 @@
       "tier": "specialist",
       "title": "Somatic and psychological predictors of chronic postsurgical pain in cancer patients: requirements for clinically actionable risk stratification. Comment on Br J Anaesth 2026; 136: 1330-40.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43161116/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.bja.2026.08.102",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-10T04:42:12.773478+00:00",
-      "journal": "British journal of anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-09",
-      "pmid": "43161117",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "A practical framework for in-house artificial intelligence rostering in anaesthesia and intensive care.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43161117/"
     }
   ],
   "schema_version": "0.3",
