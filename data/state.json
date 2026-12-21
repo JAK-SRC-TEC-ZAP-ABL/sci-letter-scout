@@ -1,7 +1,7 @@
 {
   "ai_calls_per_day": {},
-  "crossref_cursor": 68,
-  "last_scan": "2026-12-21T17:52:02.662379+00:00",
+  "crossref_cursor": 71,
+  "last_scan": "2026-12-21T23:53:02.032421+00:00",
   "notify_attempts_by_day": {},
   "seen": {
     "doi:10.1001/jama.2025.16073": {
@@ -10596,7 +10596,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 43,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Multicenter Study"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -20243,6 +20244,30 @@
       "title": "KHYG-1 cells retain functionality following exposure to the tumour and omental microenvironments of patients with obesity-associated cancer.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43155247/"
     },
+    "doi:10.1007/s00432-026-06621-7": {
+      "abstract": "Triple-negative breast cancer (TNBC) exhibits pronounced epithelial-state plasticity, aggressive clinical behavior, and heterogeneous responses to immune checkpoint blockade (ICB)-based neoadjuvant therapy. Bulk transcriptomic analyses cannot resolve epithelial-state heterogeneity or spatial organization, limiting the interpretation of subtype-associated malignant programs. Integrating single-cell RNA sequencing (scRNA-seq) with spatial transcriptomics (ST) provides an opportunity to characterize TNBC-enriched epithelial programs within their tissue context. We integrated scRNA-seq profiles from 96 breast specimens across multiple breast cancer subtypes with ST datasets to characterize epithelial heterogeneity, pathway activity, transcriptional programs, and spatial organization. EP5-associated signatures were evaluated in independent bulk transcriptomic cohorts for clinicopathological, prognostic, and immunological associations. Non-negative matrix factorization (NMF), survival analyses, and in vitro siRNA-mediated knockdown assays in TNBC cell lines were used to prioritize candidate mediators. EP5 was characterized as a TNBC-enriched epithelial program associated with cell-cycle activation, malignant-like CNV features, spatially pathway-active regions, adverse clinicopathological characteristics, and unfavorable survival-related patterns in retrospective cohorts. Spatial transcriptomic analysis suggested that EP5-high regions were associated with proliferative and pathway-active tissue niches, including regions with higher MKI67 expression. EP5-high tumors also showed increased immune checkpoint expression, higher tertiary lymphoid structure scores, and an observational association with pathological complete response after ICB plus neoadjuvant chemotherapy. Within EP5, NMF identified MP1 as an adverse-prognosis transcriptional program, and REEP4 was prioritized as a candidate functional mediator. siRNA-mediated REEP4 knockdown reduced TNBC cell proliferation and migration in vitro. This study refines prior single-cell and spatial transcriptomic observations by characterizing EP5 as a spatially heterogeneous, TNBC-enriched epithelial program associated with adverse clinicopathological, prognostic, and immune-related features. The MP1/REEP4 axis may represent a candidate vulnerability within this program. Further subtype-adjusted, patient-derived, prospective, and mechanistic validation is required before EP5- or REEP4-related strategies can inform TNBC risk assessment or therapeutic guidance.",
+      "doi": "10.1007/s00432-026-06621-7",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T23:53:01.878945+00:00",
+      "journal": "Journal of Cancer Research and Clinical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-09-25",
+      "pmid": "43222085",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 44,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Integrated single-cell and spatial transcriptomic analysis characterizes a TNBC-enriched EP5-associated malignant epithelial program and prioritizes REEP4 in breast cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222085/"
+    },
     "doi:10.1007/s00432-026-06625-3": {
       "abstract": "Older adults bear a rising share of India's cancer burden; however, chronological age is often used to withhold curative treatments. We quantified whether age, independent of disease stage and performance status, determines curative versus non-curative treatment intent in older adults with gastrointestinal cancer. A retrospective analysis of 333 patients aged ≥65 years with histologically confirmed GI malignancies managed at a tertiary care center in India was performed. Demographic, clinical, tumor, and treatment data were also collected. The outcome, treatment intent, was dichotomized as curative versus non-curative (palliative or no treatment intent). Predictors were tested using the chi-square test and multivariable binary logistic regression, and model discrimination was assessed using the area under the receiver operating characteristic curve. mean age was 70.7 ± 5.2 years; 73/333 (21.9%) were aged ≥75 years, and 229 (68.8%) were male (male-to-female ratio 2.2:1). Tumors were located in the upper gastrointestinal tract tract in 151 (45.3%), lower Gastrointestinal tract in 117 (35.1%), and hepato-pancreato-biliary tract in 65 (19.5%) patients. At presentation, 242 patients (72.7%) had stage III-IV disease and 206 (61.9%) had aperformance status ≥3. Curative intent was assigned to 169 patients (50.8%). The crude curative-intent rate fell from 53.8% (aged 65-74 years) to 39.7% (≥ 75 years; OR 0.56, 95% CI 0.33-0.96, p=0.034), from 78.9% (Performance Status 0-1) to 1.1% (Performance Status 4), and from 92.3% (stage I) to 18.9% (stage IV). After adjustment, age ≥75 years was no longer significant (adjusted OR 0.54, 95% CI 0.28-1.02; p=0.059), whereas stage IV (aOR 0.09, 95% CI 0.05-0.17) and ECOG 3-4 (aOR 0.16, 95% CI 0.09-0.30) remained iassociated with non-curative intent (both p<0.001; AUC 0.85, McFadden pseudo-R2 = 0.31). Only 117/333 patients (35.1%) received and completed cancer-directed treatment, whereas 129 (38.7%) were advised to undergo treatment but did not accept it. Disease stage and performance status, not age, was associated with curative-versus-palliative decision; the crude age effect reflected confounding by stage and performance status. Advanced-stage, poor-performance-status presentation (72.7% stage III-IV; 61.9% Performane Status≥3) and 38.7% treatment non-acceptance argue for earlier diagnosis rather than age-based treatment limitations.",
       "doi": "10.1007/s00432-026-06625-3",
@@ -20314,6 +20339,30 @@
       "tier": "oncology",
       "title": "Determinants of synchronous and metachronous metastatic breast cancer (2000-2024)-an analysis based on data from German cancer registries.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/42980852/"
+    },
+    "doi:10.1007/s00432-026-06633-3": {
+      "abstract": "Fertility-sparing progestin therapy with medroxyprogesterone acetate (MPA) is an important option for young patients with endometrioid endometrial carcinoma (EEC); however, resistance limits its efficacy. Malic enzyme 1 (ME1) provides NADPH for biosynthesis and redox homeostasis, but its roles in EEC and progestin sensitivity remain unclear. We investigated the prognostic significance of ME1 and whether its inhibition enhances MPA sensitivity in EEC. ME1 protein expression was assessed by immunohistochemistry in specimens from 172 patients with EEC and 6 normal endometria, and its association with progression-free survival (PFS) was analyzed. In vitro, ME1 was suppressed by siRNA-mediated knockdown and a pharmacological inhibitor in EEC cell lines. Proliferation, progesterone receptor (PR) expression, and reactive oxygen species (ROS) were evaluated after ME1 suppression alone or in combination with MPA; the combination was also tested in a xenograft model. ME1 expression was significantly higher in EEC than in normal endometrium, and high ME1 expression (H-score ≥ 75.66) was independently associated with shorter PFS (HR 1.89, 95% CI 1.07-3.34, P = 0.028). ME1 suppression inhibited proliferation in all EEC cell lines. In PR-positive Ishikawa cells, ME1 inhibition increased ROS, upregulated PR, and synergized with MPA (maximum ΔBliss score, 0.51). In vivo, the ME1 inhibitor plus MPA suppressed tumor growth more than either agent alone, without apparent toxicity. ME1 overexpression is associated with poor prognosis in EEC. ME1 inhibition synergistically enhances MPA sensitivity by promoting ROS accumulation and upregulating PR, supporting ME1 as a candidate target for improving progestin-based fertility-sparing therapy in EEC.",
+      "doi": "10.1007/s00432-026-06633-3",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T23:53:01.878977+00:00",
+      "journal": "Journal of Cancer Research and Clinical Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-09-30",
+      "pmid": "43222101",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 36,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Malic enzyme 1 is a prognostic factor and a therapeutic target to enhance progestin sensitivity in endometrial cancer.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222101/"
     },
     "doi:10.1007/s00432-026-06635-1": {
       "abstract": "Chimeric antigen receptor-natural killer (CAR-NK) cells combine innate cytotoxicity with antigen-directed killing and promise as an immunotherapy with lower cytokine toxicity than CAR-T approaches. However, clinical translation is limited by challenges in transduction, persistence, tumor infiltration, and the immunosuppressive tumor microenvironment (TME). We performed a comprehensive literature review of recent preclinical and early-phase clinical studies, engineering strategies (CAR design, transduction technologies, gene-editing), manufacturing and expansion protocols, and trial outcomes in this review. We noted a reference to the advantages of CAR-NK, like multimodal killing (CAR-dependent and innate pathways), potential for allogeneic \"off-the-shelf\" use, and favorable early safety profiles. However, NK-specific obstacles persist: lower viral transduction efficiencies, short in vivo persistence, poor infiltration into solid tumors, and TME-mediated suppression (TGF-β, adenosine, metabolic stress). Engineering countermeasures such as IL-15 expression, checkpoint receptor knockout, chemokine receptor co-expression (e.g., CXCR1/4), DAP10/DAP12-based signaling domains, and non-viral delivery (transposons/CRISPR) have shown preclinical promise. CAR-NK therapy has developed from concept to a clinically actionable treatment line for hematologic malignancies and shows emerging potential in solid tumors when combined with TME-modulating strategies. This review provides robust evidence about CAR-NK therapies in hematological and solid tumors, with a great emphasis on the challenges they encounter, strategies, and innovative approaches to overcome these challenges, and forward-looking perspectives to improve future therapeutic CAR-NK designs and clinical outcomes.",
@@ -25529,7 +25578,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 55,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Comparative Study"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -25613,6 +25663,30 @@
       "tier": "specialist",
       "title": "Preoperative peritumoural arterial spin labelling MRI signal correlates with the overall survival of glioblastoma patients.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43216058/"
+    },
+    "doi:10.1007/s11060-026-05925-5": {
+      "abstract": "Diagnostic delay in primary central nervous system lymphoma (PCNSL) may coincide with neurological decline. We examined where time accrued in the diagnostic pathway and whether longer intervals were associated with deterioration or survival. We retrospectively evaluated 56 patients diagnosed at a UK tertiary centre during 2013-2026. Clinical records were used to reconstruct pathway stages. Age- and year-adjusted Firth logistic regression assessed deterioration; Cox models assessed overall and progression-free survival, including analyses starting at first abnormal imaging. Median imaging-to-diagnosis time was 31.5 days (interquartile range 21.25-50.75); 31/53 patients (58.5%) deteriorated. Those who deteriorated had longer pathways (42 versus 25 days; P=.0017). Each approximate doubling of imaging-to-diagnosis time was associated with deterioration (adjusted odds ratio 1.93, 95% confidence interval 1.18-3.81; P=.0060). Imaging-to-first-sampling time was also associated with deterioration (odds ratio 2.28, 95% confidence interval 1.35-4.80; P=.00061). Non-diagnostic first sampling occurred in 8/55 patients; longer pathways were observed (80.5 versus 30 days), but the adjusted association was uncertain (P=.106). Survival associations attenuated when follow-up began at imaging. Neurological deterioration was common before PCNSL diagnosis. Longer diagnostic pathways, including the interval before first sampling, were associated with deterioration. These findings identify a candidate target for service evaluation but do not establish that delay causes decline.",
+      "doi": "10.1007/s11060-026-05925-5",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T23:53:01.878917+00:00",
+      "journal": "Journal of Neuro-Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-21",
+      "pmid": "43222112",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "From imaging to tissue: diagnostic delays and neurological deterioration in primary central nervous system lymphoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222112/"
     },
     "doi:10.1007/s12630-026-03172-w": {
       "abstract": "",
@@ -26507,6 +26581,30 @@
       "tier": "specialist",
       "title": "Building trust with family during first intensive care unit encounters: a systematic review.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170841/"
+    },
+    "doi:10.1007/s12630-026-03242-z": {
+      "abstract": "Patient engagement and formal exercises to identify research priorities are common in clinical research, yet both remain scarce in preclinical (i.e., laboratory-based) research. To address this gap, the National Preclinical Sepsis Platform (NPSP)-a pan-Canadian network of clinician-scientists, preclinical researchers, veterinarians, trainees, and patient partners sought to conduct a structured priority-setting exercise for preclinical sepsis research. Using a modified nominal group technique (NGT), 28 panelists, including 8 patient partners, 10 principal investigators, 4 research staff, and 6 trainees, generated 118 research ideas. Lead researchers and patient partners then consolidated and refined these ideas into 20 summary questions. All panelists then ranked these questions via an online survey. We analyzed the results with a weighted Borda count to balance researcher and patient partner perspectives. The collaborative NGT exercise produced a \"top 10\" list of priorities that reflected both scientific and experiential input. Shared priorities in preclinical sepsis research included improving early diagnosis and biomarker detection, developing translationally relevant preclinical models, understanding long-term health and immune impacts, and advancing novel therapeutics and personalized treatment approaches. During a final discussion session, panelists agreed that the \"top 10\" list represented their perspectives, with strong alignment between the priorities of patient partners and researchers. This initiative shows that inclusive and rigorous priority setting is feasible in preclinical research. Although this exercise focused on the NPSP and preclinical sepsis research, our approach may serve as a model for other preclinical fields seeking to embed patient engagement and priority setting into research planning. OSF.io ( https://doi.org/10.17605/OSF.IO/DESJ8 ); first submitted 9 August 2024.",
+      "doi": "10.1007/s12630-026-03242-z",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-21T23:53:01.878824+00:00",
+      "journal": "Canadian journal of anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-21",
+      "pmid": "43222125",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 55,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Defining preclinical sepsis research priorities for the Canadian National Preclinical Sepsis Platform: a collaborative nominal group technique exercise.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222125/"
     },
     "doi:10.1007/s12630-026-03243-y": {
       "abstract": "Achieving optimal sedation in the intensive care unit (ICU) is essential but challenging. Conventional sedation monitoring relies on subjective clinical scales that may be unreliable in patients who are deeply sedated or those with neurologic impairment. Processed electroencephalography (pEEG) provides a continuous, objective assessment of sedation depth and is widely adopted in perioperative care, yet its role in ICU settings is not well established. We aimed to map the current evidence on pEEG monitoring for sedation in adults with critical illness, evaluate its clinical utility, and identify knowledge gaps to inform future research. We conducted a scoping review following Preferred Reporting Items for Systematic Reviews and Meta-analyses Extension for Scoping Reviews guidelines. Eligible studies included adult patients in the ICU on invasive mechanical ventilation with pEEG monitoring, excluding procedural or perioperative sedation. We searched MEDLINE®, Embase®, APA PsycINFO®, and CENTRAL from 2000 to 2025. We synthesized data narratively across four themes: types of monitors, correlation with clinical scores, impact on medication use, and clinical outcomes. We included 43 studies. The Bispectral Index® was the most frequently studied monitor (79%). Correlation between pEEG and clinical sedation scales varied, especially at deeper sedation levels. Observational and randomized studies suggest that pEEG can improve sedative titration, particularly for propofol, but evidence of impact on clinical outcomes such as delirium, ICU stay, or mortality remains inconsistent. Benefits appear more pronounced in patients requiring prolonged deep sedation. Processed electroencephalography monitoring shows promise as an adjunct to traditional sedation assessment in ICU practice. Nevertheless, further high-quality studies are needed to clarify its role, standardize protocols, and assess its impact on clinical outcomes.",
@@ -47336,9 +47434,9 @@
       "online_date": "2026-12-18",
       "pmid": "43212174",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
+      "priority_score": 32,
       "publication_types": [
-        "Journal Article"
+        "Letter"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -117007,9 +117105,9 @@
       "online_date": "2026-12-17",
       "pmid": "43209969",
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
+      "priority_score": 22,
       "publication_types": [
-        "Journal Article"
+        "Letter"
       ],
       "requires_oncology_context": false,
       "research_types": [
