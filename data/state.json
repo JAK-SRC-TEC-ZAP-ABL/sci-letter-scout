@@ -1,7 +1,7 @@
 {
   "ai_calls_per_day": {},
   "crossref_cursor": 71,
-  "last_scan": "2026-12-21T23:53:02.032421+00:00",
+  "last_scan": "2026-12-22T04:33:49.333902+00:00",
   "notify_attempts_by_day": {},
   "seen": {
     "doi:10.1001/jama.2025.16073": {
@@ -112492,7 +112492,8 @@
       "priority_label": "阅读优先级，非研究缺陷或录用概率",
       "priority_score": 66,
       "publication_types": [
-        "Journal Article"
+        "Journal Article",
+        "Randomized Controlled Trial"
       ],
       "requires_oncology_context": false,
       "research_types": [
@@ -211080,7 +211081,7 @@
     "doi:10.1016/j.ygyno.2026.10.004"
   ],
   "source_health": {
-    "crossref": "partial:missing_issn:12",
+    "crossref": "error:RuntimeError",
     "pubmed": "ok"
   }
 }
