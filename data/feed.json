@@ -1,12 +1,85 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-26T07:20:42.788879+00:00",
+  "generated_at": "2026-12-26T14:20:03.726304+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Insulin-like growth factor 2 mRNA binding protein 1 (IGF2BP1) is an m6A reader protein that plays a crucial role in tumor immunity. However, its clinical significance in esophageal squamous cell carcinoma (ESCC) remains unclear. This study aimed to investigate the impact of IGF2BP1 expression on treatment response and prognosis in ESCC. IGF2BP1 expression was analyzed using tissue microarrays and immunohistochemistry in 186 ESCC patients treated between 2010 and 2017. High IGF2BP1 expression correlated with advanced pathological nodal/pathological metastasis stages, recurrence, and poor clinical outcomes (all p < 0.05). Overall survival (OS) and progression-free survival (PFS) were significantly reduced in the high expression group. Notably, IGF2BP1 overexpression was associated with poor response to platinum+5-fluorouracil/paclitaxel chemotherapy (OS: 25.7 months vs. 73.6 months, p = 0.004; 23.7 months vs. 54.6 months, p = 0.007). IGF2BP1 was an independent prognostic factor (OS: hazard ratio [HR] = 3.016, p < 0.001; PFS: HR = 1.782, p = 0.003). A novel prognostic nomogram incorporating IGF2BP1 expression showed excellent calibration and clinical utility. IGF2BP1 is an independent prognostic biomarker and chemotherapy efficacy predictor in ESCC, offering individualized therapeutic guidance.",
+      "doi": "10.1002/cam4.71930",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.638048+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43242240",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "IGF2BP1 Overexpression Indicates Poor Efficacy of Postoperative Chemotherapy for Esophageal Squamous Cell Carcinoma.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242240/"
+    },
+    {
+      "abstract": "Cervical cancer is the fourth most common cancer among women worldwide, yet survival data remain scarce in underrepresented populations. This retrospective cohort study examined 161 patients treated at Ain Shams University Hospital, Egypt, between 2015 and 2021. Kaplan-Meier analysis estimated a 3-year overall survival rate of 48.2% (95% CI, 32.6%-62.2%). Cox proportional hazards regression was performed, with a reduced model designated as the primary model for inference because of the limited number of deaths. Advanced FIGO stage was independently associated with a higher hazard of death (adjusted hazard ratio [AHR] per FIGO substage = 1.43, 95% CI, 1.14-1.80, p = 0.002), with categorical analysis identifying Stage IV as the principal contributor (AHR = 12.61, 95% CI, 3.41-46.65). Poorer ECOG performance status (AHR = 3.04, 95% CI, 1.90-4.87, p < 0.001) and pelvic pain (AHR = 2.10, 95% CI, 1.01-4.34, p = 0.046) were associated with higher mortality, whereas brachytherapy (AHR = 0.28, 95% CI, 0.12-0.70, p = 0.006) and concurrent chemotherapy (AHR = 0.19, 95% CI, 0.07-0.51, p < 0.001) were associated with lower mortality. Machine-learning survival models trained on Surveillance, Epidemiology, and End Results (SEER) data (n = 9669) were externally validated in the Egyptian cohort and The Cancer Genome Atlas (TCGA) cohort (n = 275). The models achieved C-indices of 0.826-0.839 in Egypt and 0.671-0.676 in TCGA. These findings provide an initial cervical cancer survival benchmark in Egypt and showcase the potential of routinely collected clinical variables in supporting cross-population risk stratification. Local recalibration may enhance their clinical utility in resource-limited settings.",
+      "doi": "10.1002/cam4.72609",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.638021+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43242113",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 51,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "machine_learning"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Cervical Cancer Survival in Egypt: Statistical Analysis and Machine Learning Models With Cross-Population Validation.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242113/"
+    },
+    {
+      "abstract": "Glioblastoma (GB) is the most common malignant primary brain tumor in adults and remains associated with poor survival despite multimodal treatment. One major obstacle to effective therapy is the complex and spatially heterogeneous interface between the systemic circulation and the tumor. During GB progression, the physiological blood-brain barrier (BBB) does not simply disappear but undergoes regional structural and molecular remodeling into a blood-tumor barrier (BTB). This narrative review synthesizes current evidence on the cellular and molecular mechanisms underlying BBB-to-BTB remodeling and examines their implications for tumor progression, treatment resistance, and therapeutic delivery. Alterations involving vascular endothelial growth factor, transforming growth factor-β, tight-junction proteins, aquaporins, matrix metalloproteinases, endothelial cells, pericytes, and astrocytic end-feet contribute to spatially heterogeneous barrier dysfunction. Importantly, increased vascular permeability in the tumor core does not necessarily translate into homogeneous or therapeutically adequate drug exposure, as infiltrative margins may retain BBB-like properties and drug distribution is additionally constrained by efflux transporters, abnormal perfusion, elevated interstitial pressure, and tumor heterogeneity. Emerging strategies to overcome these limitations include focused ultrasound-mediated barrier opening, convection-enhanced delivery, intra-arterial approaches, receptor-mediated transport, local drug delivery, and nanotechnology-based platforms. However, most BTB-directed molecular interventions remain preclinical, and even approaches that enhance drug penetration have not yet consistently demonstrated improved survival. Understanding the BTB as a spatially heterogeneous and dynamic component of the glioblastoma microenvironment may therefore provide a framework for integrating barrier biology with rational drug-delivery strategies.",
+      "doi": "10.1002/cam4.72553",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.638019+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43242215",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 51,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Blood-Brain to Blood-Tumor Barrier Remodeling in Glioblastoma: Mechanisms and Therapeutic Implications.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242215/"
+    },
     {
       "abstract": "To evaluate age-specific trends in cervical cancer incidence, post-diagnosis life expectancy (LE), loss of LE, and lifetime medical costs in Taiwan in the context of the historical screening policy. We conducted a nationwide cohort study by linking the Taiwan Cancer Registry (2007-2020) with National Health Insurance claims and death records, with follow-up through 2021. Women aged 20-89 diagnosed with cervical cancer were included. A semiparametric survival model was used to extrapolate post-diagnosis LE and loss-of-LE beyond observed follow-up. Lifetime medical costs were estimated from claims data. Outcomes were stratified by age group and disease extent (in situ vs. invasive). Among 60,549 patients, the overall cumulative incidence rate (CIR) for ages 20-89 years decreased from 4.09% in 2007 to 2.81% in 2020, corresponding to an annual percentage change (APC) of -3.13% (p < 0.0001). In contrast, significant increasing trends were observed among women aged 20-29 years (APC, 2.44%; p < 0.0001) and 30-39 years (APC, 2.35%; p < 0.0001). In the 20-29-year age group, the proportion of patients with a claims-recorded Pap smear before diagnosis was lower than that in older age groups, and 11.2% of all cervical cancer cases were invasive. For invasive cases aged 20-29, mean post-diagnosis LE was 42.8 years (95% CI: 39.29-45.79), with a loss-of-LE of 14.6 years (95% CI: 11.59-18.06). Although cost per life-year was low (US$1877; 95% CI: 1592-2124), the average lifetime cost was substantial (US$53,865; 95% CI: 45,260-61,829). During the period when publicly funded screening primarily targeted women aged ≥ 30 years, cervical cancer incidence increased among younger women, and invasive disease was associated with substantial loss of LE. These findings support the rationale for Taiwan's subsequent expansion of screening eligibility alongside HPV vaccination and targeted outreach.",
       "doi": "10.1002/cam4.72573",
@@ -102,6 +175,102 @@
       "tier": "specialist",
       "title": "Cardiovascular Outcomes Among Patients With B-Cell Malignancies in Primary Care in England: A Descriptive Cohort Study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43241611/"
+    },
+    {
+      "abstract": "Cervical carcinogenesis is associated with high-risk HPV infection and microbial dysbiosis. However, integrated analyses of the microbiome, antimicrobial resistance (AMR) genes, and viral co-infections across histologically defined disease stages are limited. A cross-sectional study of 150 cervical tissue specimens (n = 50 each, normal cervix, carcinoma in situ [CIS], and squamous cell carcinoma [SCC]) combined 16S rDNA sequencing, viral genotyping, culture-based methods, AMR gene profiling, and structural modeling (AMR subset, n = 25 per group) was performed. Disease progression was characterized by a transition from Lactobacillus-dominated communities in normal samples to the enrichment of Proteobacteria in CIS and SCC, with Klebsiella pneumoniae predominating in CIS and Stenotrophomonas maltophilia in SCC. Alpha diversity significantly increased with disease stage. Tetracycline resistance genes (tetM/tetQ) predominated in normal samples, whereas macrolide (macB) and aminoglycoside resistance genes (strB and ant(6)-Ia) were enriched in CIS and SCC, respectively. Structural modeling predicted that erm(CD) mutations alter SAM binding, whereas mac(A) mutations were predicted to affect ATP-bound mac(B) interaction. HPV45 was detected most frequently in CIS and HPV16 in SCC, with an increase in HPV-HBV-EBV co-infection across disease stages. These findings demonstrate stage-associated differences in microbial composition, AMR gene burden, and viral co-infection patterns across cervical carcinogenesis stages, with implications for infection surveillance and reproductive health management.",
+      "doi": "10.1002/ijc.70874",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.637980+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-25",
+      "pmid": "43242266",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Microbiome and Antimicrobial Resistance Gene Signatures Across Stages of Cervical Carcinogenesis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242266/"
+    },
+    {
+      "abstract": "Histopathological diagnosis of atypical endometrial hyperplasia (AEH) and endometrial cancer (EC), increasingly supplemented by immunohistochemical (IHC) assessment of PTEN, PAX2 and nuclear β-catenin (BCAT), is subjective and performs inconsistently. We compared the diagnostic performance of combined PTEN-PAX2-BCAT IHC and WID-qEC, a DNA methylation-based classifier originally developed to detect EC from cervicovaginal samples, for classifying endometrial pathology, and assessed whether Lynch syndrome (LS) status modifies either test's performance. From 84 women, 216 endometrial samples (normal, n = 111; endometrial hyperplasia without atypia [EH], n = 12; AEH, n = 43; EC, n = 50) underwent paired WID-qEC methylation testing and combined PTEN-PAX2-BCAT IHC scoring, compared across diagnostic categories and by LS status (No-LS/no indication to test, n = 36; LS, n = 48), with diagnostic accuracy assessed by receiver operating characteristic (ROC) curve analysis, including patient-level and cluster-adjusted sensitivity analyses. WID-qEC methylation levels increased with the severity of endometrial pathology, whereas combined IHC scores were higher in AEH/EC than normal but did not discriminate between EH, AEH and EC. WID-qEC significantly outperformed IHC for discriminating EC/AEH from Normal/EH (AUC 0.88 [95% CI: 0.81-0.94] vs. 0.71 [0.64-0.80]), EC alone (0.93 vs. 0.72) and AEH alone (0.82 vs. 0.70). This advantage persisted with and without LS and was most pronounced in women without LS, where WID-qEC discriminated EC from Normal/EH with an AUC of 1.00 (IHC: 0.79), although this subgroup was small. WID-qEC, an operator-independent DNA methylation classifier, discriminates EC and atypical hyperplasia from benign endometrium in endometrial tissue more accurately than combined PTEN-PAX2-BCAT IHC, irrespective of LS status.",
+      "doi": "10.1002/ijc.70891",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.637977+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-25",
+      "pmid": "43242284",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "The WID-qEC DNA Methylation Classifier Outperforms PTEN-PAX2-BCAT Immunohistochemistry for the Classification of Endometrial Pathology, Irrespective of Lynch Syndrome Status.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242284/"
+    },
+    {
+      "abstract": "The nuclear receptor coactivator NCOA3 is a known driver of breast cancer progression. However, its role in the modulation of adjuvant breast cancer treatment remains unclear. We investigated whether tumor-specific NCOA3 protein levels impact prognosis of breast cancer patients treated with different types of adjuvant treatments. Questionnaires and patient charts were used to gather clinicopathological data of patients enrolled in the BCBlood cohort (2002-2012) in Sweden and followed until 2023. Tumor-specific NCOA3 levels were annotated on tissue microarrays (n = 888) and categorized as low, intermediate, or high. Protein levels were then evaluated in relation to patient prognosis and adjuvant treatments in univariable and multivariable survival analyses. Generally, low tumor-specific NCOA3 intensity was associated with poor prognosis. Patients with NCOA3low tumors presented with a twofold risk for breast cancer events and distant metastasis at 10 years. In interaction analyses, lower NCOA3 also conferred increased risks for both distant metastasis and death at 10 years for chemotherapy- and radiotherapy-treated patients, suggesting that these treatments might not be as beneficial to carriers of NCOA3low tumors. Conversely, chemonaïve patients with NCOA3high tumors had worse prognosis when not treated with tamoxifen. Considering the effects of NCOA3 levels on radiotherapy, cell studies were performed with MCF-7 and T-47D cells transfected with siNCOA3 and subjected to irradiation. Clonogenic assay of tumor cells did not affect radiosensitivity in vitro, suggesting that factors outside the tumor cells play a role, for example, the tumor microenvironment. Tumor NCOA3 levels appear to predict treatment rather than be prognostic and merit further studies.",
+      "doi": "10.1002/ijc.70897",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.637938+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-25",
+      "pmid": "43242281",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Nuclear Receptor Coactivator 3 (NCOA3) Levels in Human Breast Cancer: Good or Bad? Data From a Population-Based Swedish Cohort and In Vitro Experiments.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242281/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1002/pan.70381",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-26T14:20:03.637894+00:00",
+      "journal": "Paediatric anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-25",
+      "pmid": "43242169",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 47,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Anesthesia for Spring Cranioplasty for Sagittal Craniosynostosis. A Single Center Retrospective Cohort Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242169/"
     },
     {
       "abstract": "",
@@ -2190,7 +2359,7 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233897/"
     },
     {
-      "abstract": "Non-Hodgkin lymphomas are generally resistant to immune checkpoint blockade. Intratumoral (IT) delivery of agents offers a strategy to augment anti-lymphoma T-cell responses. Vidutolimod is a Toll-like receptor 9 (TLR9) agonist consisting of a CpG oligodeoxynucleotide encapsulated within a Qβ virus-like particle (VLP). In this Phase I study, 14 patients with relapsed or refractory lymphoma received intratumoral vidutolimod and systemic pembrolizumab. 9 patients had clinical evidence for immune activation manifesting as chills/rigors and fever. Most events resolved within hours with supportive care alone. Objective responses were observed in 4 of 8 patients with follicular lymphoma and 2 of 3 with T-cell lymphoma, with no dose-dependent differences in toxicity or efficacy. Patients who failed to generate an anti-Qβ response against the Qβ VLP due to B cell depletion had no evidence for immune activation and no therapeutic response. Patients with disease regression showed a modest increase in intratumoral T-cell infiltration. This study demonstrates a manageable safety profile, preliminary efficacy and provides important insight into the role generation of anti-Qβ plays in this antitumor activity.",
+      "abstract": "Abstract Non-Hodgkin lymphomas are generally resistant to immune checkpoint blockade. Intratumoral (IT) delivery of agents offers a strategy to augment anti-lymphoma T-cell responses. Vidutolimod is a Toll-like receptor 9 (TLR9) agonist consisting of a CpG oligodeoxynucleotide encapsulated within a Qβ virus-like particle (VLP). In this Phase I study, 14 patients with relapsed or refractory lymphoma received intratumoral vidutolimod and systemic pembrolizumab. 9 patients had clinical evidence for immune activation manifesting as chills/rigors and fever. Most events resolved within hours with supportive care alone. Objective responses were observed in 4 of 8 patients with follicular lymphoma and 2 of 3 with T-cell lymphoma, with no dose-dependent differences in toxicity or efficacy. Patients who failed to generate an anti-Qβ response against the Qβ VLP due to B cell depletion had no evidence for immune activation and no therapeutic response. Patients with disease regression showed a modest increase in intratumoral T-cell infiltration. This study demonstrates a manageable safety profile, preliminary efficacy and provides important insight into the role generation of anti-Qβ plays in this antitumor activity.",
       "doi": "10.1158/2326-6066.CIR-26-0696",
       "evidence_level": "metadata_or_abstract_only",
       "first_detected": "2026-12-24T09:32:00.688438+00:00",
@@ -4148,142 +4317,6 @@
       "tier": "core",
       "title": "Clinical and Immunologic Effects of Combined IL-6 and PD-1 Blockade in Patients with Metastatic Pancreatic Ductal Adenocarcinoma",
       "url": "https://doi.org/10.1158/1078-0432.ccr-26-2645"
-    },
-    {
-      "abstract": "Abstract Purpose: The rapid expansion of early-phase oncology trials necessitates flexible, robust toxicity monitoring. We evaluated the Bayesian Optimal Phase 2 (BOP2) design framework for safety monitoring in these settings. Methods: We assessed the operating characteristics of the BOP2 design, which utilizes an information-dependent, adaptive Bayesian cutoff to manage uncertainty across varying stages of trial accrual. Using extensive simulations and two clinical case studies, we compared the performance of BOP2 against conventional empirical toxicity monitoring rules. Results: The BOP2 design consistently achieved target stopping probabilities when true toxicity rates were unacceptably high, while significantly reducing the risk of prematurely terminating safe trials compared to empirical rules. The clinical case studies illustrated that the design’s model-assisted nature allows for seamless implementation via simple, pre-tabulated decision boundaries. Conclusions: The BOP2 design provides a robust, regulatory-aligned, and clinically interpretable framework for toxicity monitoring. Its flexibility regarding interim monitoring schedules, ease of interpretation, and robust operating characteristics make it an ideal tool for modern oncology drug development, protecting patients while maintaining trial efficiency.",
-      "doi": "10.1158/1078-0432.ccr-26-2584",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-25T15:58:44.959300+00:00",
-      "journal": "Clinical Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "crossref",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Bayesian Toxicity Monitoring Designs for Early Phase Clinical Trials",
-      "url": "https://doi.org/10.1158/1078-0432.ccr-26-2584"
-    },
-    {
-      "abstract": "Abstract The surgical margin is the primary site of glioblastoma recurrence, yet its molecular features remain poorly characterized. We performed histology-guided sampling and single-cell spatial transcriptomics of surgical margin and adjacent recurrent tumor regions, with matched primary tumors from 40 patients. The surgical margin constituted a distinct wound-healing microenvironment in the posttreatment setting. We also identified malignant states with pronounced mesenchymal transcriptomic and histologic features that were enriched at the surgical margin and defined a “stromal” subtype. Patients who transitioned to this subtype at recurrence were characterized by early TP53 alteration, sustained proliferation during adjuvant temozolomide (TMZ) treatment, and shorter survival. Conversely, patients with TP53 wild-type tumors recurring during TMZ treatment transitioned toward the mesenchymal subtype, with increased p53 pathway activity and reduced proliferation. Functional validation showed that TP53 loss of function increased TMZ resistance in a patient-derived glioblastoma model. Our findings identify distinct glioblastoma recurrence trajectories linked to genomic context, treatment exposure, and clinical outcomes. Significance: This study identifies distinct spatiotemporal patterns of glioblastoma recurrence associated with treatment exposure and the genomic context of the tumor. These findings provide a framework for understanding how tumor-intrinsic features and treatment are associated with recurrence heterogeneity and treatment response.",
-      "doi": "10.1158/2159-8290.cd-25-2302",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T21:43:01.269213+00:00",
-      "journal": "Cancer Discovery",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "requires_oncology_context": false,
-      "research_types": [
-        "single_cell"
-      ],
-      "source": "crossref",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Genomic Alterations and Treatment Define Spatiotemporal Patterns of Glioblastoma Recurrence",
-      "url": "https://doi.org/10.1158/2159-8290.cd-25-2302"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.canlet.2026.219054",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-23T11:00:38.524237+00:00",
-      "journal": "Cancer Letters",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "pmid": "43228034",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 43,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Letter to the Editor on: \"MDK+ cancer-associated fibroblasts promote immunotherapy resistance through mitochondrial reprogramming in breast cancer\".",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228034/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1093/neuonc/noag326",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-23T11:00:38.524208+00:00",
-      "journal": "Neuro-Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "pmid": "43228897",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 47,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Is Fractionated Preoperative Stereotactic Radiotherapy Ready for Integration into the Management of Operable Brain Metastases?",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228897/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s41416-026-03672-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-23T11:00:38.524203+00:00",
-      "journal": "British Journal of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "pmid": "43228873",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Correction: LAMB3 drives gastric cancer progression through SAMD4A-mediated degradation of PHLPP2 mRNA leading to sustained PI3K-Akt activation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228873/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1038/s41416-026-03680-y",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-23T11:00:38.524201+00:00",
-      "journal": "British Journal of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-22",
-      "pmid": "43228874",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 50,
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Correction: Dual metabolic reprogramming by ONC201/TIC10 and 2-Deoxyglucose induces energy depletion and synergistic anti-cancer activity in glioblastoma.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43228874/"
     },
     {
       "abstract": "",
@@ -7205,30 +7238,6 @@
       "tier": "specialist",
       "title": "Bridging the Impossible: The Evolution of Pediatric Cardiac Anesthesia amid an Emerging Surgical Solution for a Once-fatal Cardiac Defect.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43199418/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1097/ALN.0000000000006438",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-15T08:21:57.916218+00:00",
-      "journal": "Anesthesiology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-11",
-      "pmid": "43185931",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 37,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Postoperative Opioid Prescribing Patterns and Opioid Use Disorder Incidence after Major Surgery.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43185931/"
     }
   ],
   "schema_version": "0.3",
