@@ -1,12 +1,280 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2026-12-28T03:22:44.482287+00:00",
+  "generated_at": "2026-12-28T11:59:20.157039+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Compared to NSUN2, NSUN7 remains poorly characterized. During its investigation in nasopharyngeal carcinoma (NPC), preliminary RNA-seq unexpectedly showed NSUN7 broadly modulates cancer cell-intrinsic immune and inflammatory gene expression, prompting exploration of its role in tumor cell-autonomous immunity and inflammation. The effects of NSUN7 on NPC cell growth were assessed in vitro. RNA-seq of NSUN7-overexpressing and -knockdown NPC cells was performed. Gene Set Enrichment Analysis (GSEA), Gene Ontology (GO), and KEGG analyses were conducted on differentially expressed genes (DEGs). Key findings were validated using quantitative RT-PCR (qRT-PCR) and secreted protein measurements. Our study showed that NSUN7 negatively controlled NPC cell proliferation in vitro. GSEA, GO, and KEGG analysis demonstrated that a huge number of genes from these DEGs in NSUN7- versus vector-expressing NPC cells, or shNSUN7- versus shSCR-expressing NPC cells were predominantly enriched in multiple inflammatory signaling pathways, including tumor necrosis factor (TNF), interferon (IFN), interleukin (IL), and MHC Class I pathways. NSUN7 positively regulated the expression of TNFSF10 and TNFSF14, while negatively modulating that of TNFSF9 and TNFRSF12A in NPC cells. Consistent with RNA-seq data, these results from qRT-PCR provided strong evidence that NSUN7 broadly negatively modulated the expression of IFN-stimulated genes and IL-regulated genes in NPC cells. Conversely, qRT-PCR revealed NSUN7 positively modulated the expression of MHC Class I molecules in NPC cells. Furthermore, NSUN7 negatively regulated the production of IL-6, IL1A, IL1B, TNFSF9, IFIT1, IFIT2, and ISG20 by NPC cells. Our study provides the first evidence that NSUN7 functions as a master regulator of tumor cell-intrinsic inflammation by coordinately modulating the expression of TNF, IFN, and IL-related genes, and MHC Class I molecules in cancer cells. This work thereby identifies a novel link between NSUN7 and cancer cell-autonomous immunity, underscoring its role in cancer pathogenesis.",
+      "doi": "10.1002/cam4.72293",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.008010+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43244055",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244055/"
+    },
+    {
+      "abstract": "Well-calibrated breast cancer (BC) risk prediction models inform decisions about screening initiation, screening frequency, and aid in identifying high-risk women for preventive interventions. We compared performance metrics of several popular BC risk prediction models developed for US and UK populations in German women, some incorporating a polygenic risk score (PRS). We assessed the US National Cancer Institute's (NCI's) Breast Cancer Risk Assessment Tool (BCRAT), the NCI's BCmod (adding potentially modifiable risk factors to BCRAT), CanRisk (Boadicea) with and without PRS and the IBIS model with and without PRS, in N = 3869 German women from the population-based KORA cohort. Predictors were updated at follow-up questionnaires. During a median follow-up of 21.1 years, 180 invasive BCs occurred. Calibration, assessed by the expected-to-observed (E/O) ratio for 5-year risk predictions, was 1.16 (95% confidence interval: 0.94-1.44), 1.24 (1.00-1.55), 1.00 (0.81-1.23), 0.94 (0.76-1.17), 1.18 (0.95-1.46) and 1.17 (0.95-1.45) for BCRAT, BCmod, CanRisk without and with PRS, and IBIS without and with PRS, respectively. Discriminatory accuracy measured by age-adjusted areas under the receiver operating characteristic curve (AUCs) was 0.66 (0.58-0.73), 0.62 (0.55-0.69), 0.64 (0.58-0.70), 0.67 (0.61-0.74), 0.69 (0.62-0.75) and 0.68 (0.62-0.75), for BCRAT, BCmod, CanRisk without and with PRS, and IBIS without and with PRS models, respectively. In this comparison, all models except BCmod had adequate calibration for 5-year predictions, and BCRAT and IBIS demonstrated the highest discriminatory performance among the evaluated models without PRS. Adding PRS improved discrimination for 5-year predictions of CanRisk but not for IBIS.",
+      "doi": "10.1002/cam4.72583",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.008006+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43244422",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 43,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Evaluating Breast Cancer Risk Prediction Models in a Population-Based Cohort of German Women.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244422/"
+    },
+    {
+      "abstract": "Hepatocellular carcinoma (HCC) is a leading cause of cancer-related deaths worldwide. Cardiac metastasis from HCC is rare and complicates diagnosis and management. To describe the clinical features, anatomical extent and outcome of HCC with documented intracardiac involvement and, separately, with tumor thrombus confined to the inferior vena cava (IVC), and to estimate mortality at fixed time points and the case fatality rate (CFR). PubMed, Scopus, and Embase were searched, with citation and manual searching. Mortality at 6 and 12 months was estimated by Kaplan-Meier analysis. The CFR was pooled with random-effects models, and the effect of missing vital status was bounded. A total of 474 studies described 3256 patients: 663 (20.4%) with documented intracardiac involvement and 2577 (79.1%) with IVC-only thrombus. Mean age was 58.7 ± 14.4 years (567 of 581 individually described patients); 89.7% were male. Vital status was not reported for 1621 patients (49.8%; 28.5% with intracardiac involvement). With intracardiac involvement (260 patients), Kaplan-Meier mortality was 49.7% (95% CI 43.7-56.2) at 6 months and 61.1% (95% CI 54.9-67.4) at 12 months, versus 19.0% (95% CI 12.8-27.6) and 28.9% (95% CI 21.3-38.6) with IVC-only thrombus (118 patients). Of the intracardiac patients with a linkable outcome, 74.7% (292/391) had died at the last report (44.0%-85.1% if all others were alive or dead). The pooled CFR, without a fixed time horizon, was 0.88 (95% CI 0.81-0.94; I2 92%). Intracardiac extension of HCC carries a high short-term mortality, with about half of the reported patients dead within 6 months; IVC-only thrombus has a markedly better reported course. Because outcome data are missing for half of the reported patients and follow-up is not standardized, the pooled case fatality is descriptive, and prospective registries with standardized follow-up are needed.",
+      "doi": "10.1002/cam4.72582",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007987+00:00",
+      "journal": "Cancer Medicine",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43244029",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 51,
+      "publication_types": [
+        "Journal Article",
+        "Systematic Review",
+        "Meta-Analysis"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "meta_analysis"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Intracardiac Extension and Inferior Vena Cava Tumor Thrombus in Hepatocellular Carcinoma: A Systematic Review and Meta-Analysis.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244029/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1016/j.jclinane.2026.112418",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007949+00:00",
+      "journal": "Journal of clinical anesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-28",
+      "pmid": "43243990",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Editorial"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Am I a good anesthesiologist? Learning from patients' recovery.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243990/"
+    },
+    {
+      "abstract": "",
+      "doi": "10.1111/anae.70512",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007943+00:00",
+      "journal": "Anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-28",
+      "pmid": "43244530",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 32,
+      "publication_types": [
+        "Letter"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "Glucagon-like peptide-1 receptor agonists and anaesthesia: translating emerging evidence into practical peri-operative care.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244530/"
+    },
+    {
+      "abstract": "We examined trends in cancer incidence among people with HIV (PWH) from 2004 to 2024 in the multicenter Spanish CoRIS cohort. Cancers were classified as AIDS-defining, non-AIDS-defining virus-associated, and non-virus-associated. We estimated crude incidence rates and cumulative incidence at Age 75 years, accounting for competing risks, overall and by calendar periods (2004-2009, 2010-2014, 2015-2019, 2020-2024). Adjusted incidence rate ratios for calendar period were estimated using Poisson regression models. Among 20,264 PWH (median age 35.2 years; 85.8% men), 984 cancers were diagnosed over 145,732 person-years (incidence rate: 6.75 per 1000 PY). Of these, 40.2% were AIDS-defining, 16.6% virus-associated non-AIDS-defining, and 42.8% non-virus-associated. Median age at diagnosis increased from 42.1 (2004-2009) to 54.0 years (2020-2024). Incidence rates declined (11.6-5.0 per 1000 PY), particularly for AIDS-defining (7.5-1.4) and virus-associated cancers (1.67-0.78), while non-virus-associated rates remained stable. Adjusted analyses showed attenuation, reflecting changes in cohort composition, including aging, improved immune status, and higher viral suppression. Cumulative incidence at Age 75, accounting for competing risks, declined from 40.0% to 29.9%, with similar patterns for AIDS-defining and modest declines for virus-associated cancers. In contrast, non-virus-associated cancers increased (8.2% in 2004-2009 to 20.9% in 2010-2014) and remained elevated. In summary, cancer risk declined over two decades, driven by reductions in virus-related cancers, but the burden remains high, with non-virus-associated cancers now predominating and occurring at older ages.",
+      "doi": "10.1002/ijc.70881",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007969+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43244433",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Long-Term Trends in Cancer Incidence Among People With HIV in Spain: A Cohort Study (2004-2024).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244433/"
+    },
+    {
+      "abstract": "Persons with albinism (PWA) have an inherited genetic condition characterized by absent or reduced melanin in the skin, making them highly susceptible to ultraviolet (UV) radiation-induced keratinocyte skin cancers, particularly cutaneous squamous and basal cell carcinomas. The highest prevalence of albinism, based on available data, occurs in countries across sub-Saharan Africa, where PWA face intersecting health, social and human rights inequities not independent of their excess skin cancer mortality. Despite this significant disease burden, the evidence base required to guide optimal skin cancer control strategies for PWA remains limited. To address this gap, the WHO's International Agency for Research on Cancer and relevant stakeholders, including albinism associations, cancer registries, non-governmental organisations, dermatology societies and clinical experts, undertook discussions aimed at identifying research needs and proposed studies to address these needs. Prioritized studies were required to have a high impact on community health and advocacy, as well as be feasible to conduct within a short-to-medium term timeframe. In the present article, we summarize the rationale, proposed research opportunities and study designs for the resulting five priority research areas that were identified for PWA: (1) essential epidemiological and demographic data; (2) individual determinants of skin cancer risk, including UV exposure and photo-protection; (3) evaluation of skin cancer screening programme performance; (4) survival studies and (5) policy reviews to identify opportunities and gaps across primary, secondary and tertiary prevention. Continued collaboration and dedicated funding are vital to delivering this research agenda and translating findings into improved health outcomes.",
+      "doi": "10.1002/ijc.70896",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007965+00:00",
+      "journal": "International Journal of Cancer",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43244473",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 58,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Research Opportunities for Skin Cancer Control in Persons With Albinism in Africa.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244473/"
+    },
+    {
+      "abstract": "Glycosylation reprogramming has emerged as a pivotal mechanism in ovarian cancer (OC) pathogenesis, yet its integrative role across tumor-intrinsic signaling, microenvironmental remodeling, and therapeutic resistance requires further elucidation. This review offers a mechanistic overview of how N-glycosylation, O-glycosylation, and O-GlcNAcylation coordinately regulate receptor signaling, cellular plasticity, and immune interactions. We emphasize the role of glycosylation as the dynamic regulatory interface controlling key oncogenic pathways, including EGFR, PI3K-AKT, Wnt/β-catenin, and Notch, while simultaneously facilitating immune evasion through altering checkpoint proteins and glycan-mediated cell recognition. Importantly, we propose a conceptual model wherein glycosylation serves as a molecular bridge connecting metabolic rewiring to adaptive signaling and therapeutic resistance. Emerging translational strategies targeting aberrant glycans - such as antibody-drug conjugates, chimeric antigen receptor T-cell therapies, and glycosylation inhibitors - are discussed as promising approaches to overcoming current therapeutic limitations. Together, these insights underscore glycosylation as a fundamental regulatory hub in OC, offering new opportunities for biomarker discovery and precision oncology. © 2026 The Pathological Society of Great Britain and Ireland.",
+      "doi": "10.1002/path.70159",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007953+00:00",
+      "journal": "The Journal of Pathology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43244427",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": true,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Glycosylation reprogramming in ovarian cancer: mechanisms, functional consequences, and therapeutic opportunities.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244427/"
+    },
+    {
+      "abstract": "Dysregulated ubiquitination contributes to breast cancer (BC) progression and therapeutic resistance; however, the clinical significance of the F-box protein FBXL6 remains unclear. This study aimed to characterize the prognostic and biological roles of FBXL6 and explore its potential for therapeutic stratification in BC. Transcriptomic and clinical data from TCGA-BRCA and GSE20685 were used to establish and validate a ubiquitination-related prognostic signature. Bulk and single-cell transcriptomic analyses were performed to investigate FBXL6-associated pathways, immune characteristics, cellular distribution, and intercellular communication. Functional assays evaluated the effects of FBXL6 knockdown on BC cell proliferation, migration, and cell-cycle progression. Drug sensitivity prediction and molecular docking were conducted to identify potential therapeutic vulnerabilities. The ubiquitination-related prognostic model showed robust predictive performance across independent cohorts. FBXL6 was significantly upregulated in BC and associated with reduced immune infiltration and activation of cell-cycle and DNA damage response programs. Single-cell analysis revealed epithelial cells as the major FBXL6-expressing population and identified FBXL6-dependent alterations in tumor cell communication. FBXL6 silencing inhibited BC cell proliferation and migration while inducing S-phase accumulation. Pharmacogenomic analyses indicated that FBXL6 expression was associated with differential sensitivity to cell-cycle- and DNA damage response-targeting agents, particularly CDK4/6 and ATR-CHK1-WEE1 pathway inhibitors. Docking analyses provided preliminary evidence supporting potential interactions between FBXL6 and representative compounds. FBXL6 may serve as a prognostic biomarker and therapeutic stratification indicator in BC by linking ubiquitination dysregulation with tumor immunity, cell-cycle control, and drug response. Further mechanistic and clinical validation is warranted.",
+      "doi": "10.1016/j.tranon.2026.103185",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007929+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43243682",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "single_cell"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Integrated characterization of FBXL6 reveals a cell-cycle- and DNA damage response-associated breast cancer phenotype with prognostic and therapeutic relevance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243682/"
+    },
+    {
+      "abstract": "While the immune system plays a pivotal role in combating cancer, tumor cells employ diverse strategies to suppress immune function within the local tumor microenvironment. One prominent mechanism involves the release of extracellular vesicles (EVs), which are increasingly recognized as key mediators of intercellular crosstalk between cancer and immune cells. Concurrently, advances in immunometabolism have established cellular energetics as a central regulator of immune cell fate and effector function. As a distinct vehicle for cellular reprogramming, tumor-derived EVs can alter immune cell metabolism and thereby impair anti-tumor immunity. In this review, we examine notable mechanisms by which EVs modulate immune cell metabolism, encompassing both bioactive cargo transfer and surface receptor signaling. Finally, we discuss emerging therapeutic opportunities and future research directions at the intersection of EV biology and immunometabolism to prevent tumor-induced metabolic dysfunction in immune cells.",
+      "doi": "10.1016/j.canlet.2026.219067",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007922+00:00",
+      "journal": "Cancer Letters",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43243820",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "Modulation of immunometabolism by cancer-derived extracellular vesicles.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243820/"
+    },
+    {
+      "abstract": "Preoperative anxiety is common in children undergoing surgery and has been associated with distress and negative behavioral change. We evaluated whether a preoperative activity package combining coloring with augmented reality (AR) visualization is associated with lower preoperative anxiety in children and their parents. This prospective non-randomized study enrolled 51 children aged 4-11 scheduled for elective surgery and their parents. Behavioral anxiety was analyzed in 48 children (Study Group [SG], n = 24; Control Group [CG], n = 24), and 39 (SG, n = 18; CG, n = 21) provided sufficient saliva for cortisol analysis. Children in the SG participated in a structured preoperative activity consisting of coloring followed by viewing their artwork through an AR application, while children in the CG received routine preoperative care without an additional engagement activity. Children's anxiety was assessed using the Modified Yale Preoperative Anxiety Scale (mYPAS), and parental anxiety using the State-Trait Anxiety Inventory (STAI). Saliva samples were collected before and after the activity in the SG and before and after a waiting period in the CG. The SG showed significantly lower standardized total mYPAS scores than the CG (median 23.33 vs. 30.00; p < 0.001, r = 0.56). In exploratory domain analyses, emotional expressivity, vocalization, and activity scores were lower in the SG after Holm-Bonferroni adjustment. Parental state and trait anxiety did not differ significantly between groups. Salivary cortisol decreased significantly within the SG (p = 0.011) but not the CG; however, the between-group difference in change was not significant (p = 0.255). The findings suggest that the use of a preoperative engagement activity combining coloring with AR may be associated with lower observed behavioral anxiety in children. The physiological findings were inconclusive, as the between-group difference in salivary cortisol change was not significant. However, given the non-randomized design and limited sample size, further studies are needed to better define the role of such interventions in pediatric perioperative care.",
+      "doi": "10.1002/pan.70379",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2026-12-28T11:59:20.007892+00:00",
+      "journal": "Paediatric anaesthesia",
+      "letter_eligibility": "unverified",
+      "online_date": "2026-12-27",
+      "pmid": "43244128",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 63,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "clinical_trial"
+      ],
+      "source": "pubmed",
+      "specialty": "anesthesiology",
+      "tier": "specialist",
+      "title": "A Preoperative Activity Package Including Coloring and Augmented Reality for Anxiety in Children: A Prospective Study.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43244128/"
+    },
     {
       "abstract": "",
       "doi": "10.1002/ctm2.70975",
@@ -4101,56 +4369,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43233280/"
     },
     {
-      "abstract": "Most of the world population carries the gastric pathogen Helicobacter pylori. Fortunately, most individuals experience no symptoms, but chronic inflammatory infection can develop into severe gastric disease, including duodenal ulcers and gastric cancer. Here, we report on a protective humoral immune mechanism in which naturally induced IgG antibodies in serum can reduce the attachment of H. pylori to the gastric mucosa. These antibodies blocked the binding of the BabA attachment protein (BabA) by mimicking the ABO blood group glycans, which are BabA's gastric mucosal ligand. Functional in vitro tests showed that these blocking antibodies interfered with the H. pylori Cag type IV secretion system and provided full protection against cell translocation of the cytotoxin-associated gene A protein and its oncogenic hummingbird phenotype. Functional in vivo tests showed that intravenous administration of these antibodies in mice with chronic H. pylori infection can cure their chronic gastritis. Moreover, we found that low levels of BabA-blocking antibodies were a global risk factor for duodenal ulcer disease and gastric cancer development. Together, these results suggest an important role for the humoral immune system in responding to H. pylori infection by producing blocking antibodies and thus protecting against gastric disease and cancer.",
-      "doi": "10.1126/scitranslmed.adx0302",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481982+00:00",
-      "journal": "Science Translational Medicine",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233281",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 69,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "cross",
-      "title": "Attachment-blocking antibodies protect against gastric disease caused by Helicobacter pylori.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233281/"
-    },
-    {
-      "abstract": "Purpose Immune checkpoint inhibitors (ICIs) have improved outcomes in GI cancers but may cause immune-related adverse events (irAEs) that compromise treatment safety, especially grade 3 to 5 irAEs (severe irAEs). However, the incidence and risk factors of severe irAEs in GI cancers remain poorly defined. Methods Patients with advanced GI cancers receiving ICIs at the Department of Gastroenterology, Peking University Cancer Hospital (PUCH) between January 1, 2016, and April 30, 2022, were enrolled in the development cohort to construct a prediction model for severe irAEs. Patients treated at the same institution from May 1, 2022, to February 25, 2024, were assigned to the validation I cohort, and those enrolled in the ORIENT-15 clinical trial were allocated to the validation II cohort. Final predictors were selected through univariable logistic regression and least absolute shrinkage and selection operator feature selection using data from four dimensions. Multivariable logistic regression was subsequently used to construct the final model. The model was validated by leave-one-out cross-validation, temporal validation, and external validation. Results Study cohorts: 1,293 in the development cohort, 288 in the validation I cohort, and 295 in the validation II cohort. Any-grade irAEs occurred in 38.96% (616/1,581) of cases, with severe irAEs occurring in 10.56% (167/1,581) within the patients from PUCH. The final model for predicting severe irAEs included nine predictors, achieving an AUC of 0.781 in the development cohort, 0.730 in the validation I cohort, and 0.717 in the validation II cohort. Risk stratification analysis demonstrated an 8- to 11-fold increase in the cumulative incidence of severe irAEs in the high-risk group. Finally, an easy-to-use online tool was developed. Conclusion The newly developed model offers physicians a precise and effective prediction tool for severe irAEs in patients with GI cancer, thereby contributing to the management of immunotherapy.",
-      "doi": "10.1200/PO-26-00146",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481971+00:00",
-      "journal": "JCO Precision Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233427",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article",
-        "Validation Study"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial",
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Development and Validation of a Clinical Model for Predicting Immune-Related Toxicities in Patients With Gastrointestinal Cancer.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233427/"
-    },
-    {
       "abstract": "",
       "doi": "10.1007/s12630-026-03257-6",
       "evidence_level": "metadata_or_abstract_only",
@@ -4175,54 +4393,6 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231348/"
     },
     {
-      "abstract": "Importance Patients with locoregionally advanced nasopharyngeal carcinoma (LA-NPC) and a suboptimal response to induction chemotherapy (IC) remain at high risk of disease progression despite IC plus concurrent chemoradiotherapy (CCRT). Objective To evaluate the efficacy and safety of adjuvant sintilimab plus capecitabine compared with capecitabine alone in patients with LA-NPC and suboptimal response to IC. Design, Setting, and Participants This open-label phase 2 randomized clinical trial enrolled patients aged 18 to 70 years (no prior anticancer therapy at registration before IC) with stage II to IVA (excluding T2N0) nonkeratinizing LA-NPC and a suboptimal response to IC, defined as detectable Epstein-Barr virus DNA and/or stable or progressive disease after IC. After CCRT, eligible patients were randomized 1:1 to receive adjuvant sintilimab plus capecitabine or capecitabine alone. Patients were randomized between May 17, 2022, and October 20, 2023, and follow-up is ongoing. Data for this trial were analyzed from March to July 2026. Interventions Patients received either sintilimab, 200 mg, intravenously on days 1 and 14 after randomization, then every 3 weeks beginning 28 days after CCRT, for 10 cycles in total, plus capecitabine, 1000 mg/m 2 , orally twice daily on days 1 to 14 every 3 weeks, for 8 cycles, or capecitabine alone using the same schedule. Main Outcomes and Measures The primary end point was 2-year progression-free survival (PFS) in the intention-to-treat population. Safety was assessed in participants receiving at least 1 assigned dose. Results Among 150 randomized patients (median [IQR] age, 46 [37-52] years; 106 [70.7%] male), 76 were assigned to sintilimab plus capecitabine and 74 to capecitabine alone. At a median (IQR) follow-up of 41.0 (35.3-44.0) months, the 2-year PFS rate was 88.2% (90% CI, 80.4%-93.0%) in the sintilimab-capecitabine group and 87.8% (90% CI, 79.9%-92.8%) in the capecitabine group (stratified hazard ratio, 0.87; 90% CI, 0.44-1.72; P = .77). The safety analyses included 74 patients in the sintilimab-capecitabine group and 71 in the capecitabine group, with the most common grade 3 or higher acute adverse events among patients being neutropenia (9 [12%] vs 4 [6%]), hand-foot syndrome (6 [8%] vs 7 [10%]), and anemia (6 [8%] vs 6 [8%]). Two patients in the sintilimab-capecitabine group experienced grade 3 immune-mediated myocarditis, and no treatment-related deaths occurred. Conclusions and Relevance In this randomized clinical trial, adding adjuvant sintilimab to capecitabine did not result in a statistically significant improvement in PFS among patients with LA-NPC who had suboptimal IC response; however, limited events and wide confidence intervals preclude excluding a clinically meaningful benefit. Trial Registration ClinicalTrials.gov Identifier: NCT05201859",
-      "doi": "10.1001/jamaoncol.2026.5486",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481947+00:00",
-      "journal": "JAMA Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43231476",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Adjuvant Sintilimab-Capecitabine vs Capecitabine Alone in Locoregionally Advanced Nasopharyngeal Carcinoma: A Randomized Clinical Trial.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43231476/"
-    },
-    {
-      "abstract": "Abstract Spatial transcriptomics technologies preserve tissue organization but are limited by restricted gene coverage and high experimental costs, constraining downstream analyses and large-scale studies. Here, we developed TransGCN, a spatial gene expression imputation framework that jointly models global gene-to-gene dependency structure and local spatial cellular context to infer unmeasured transcripts. TransGCN integrated transformer-based neighborhood modeling with graph convolutional learning informed by biologically derived gene-gene networks learned from over 400,000 transcriptomic samples. Across independent benchmarks spanning multiple tissue types and major spatial transcriptomics platforms, TransGCN consistently achieved higher gene and cell-level concordance with experimentally measured expression than existing imputation approaches while preserving spatial organization and avoiding excessive smoothing. TransGCN additionally provided a Monte Carlo-based variance score that quantified model responsiveness in imputed genes, enabling principled gene ranking and filtering for downstream analysis. By expanding effective marker gene coverage without additional experimental burden, TransGCN enhances the resolution, reliability, and practical utility of spatial transcriptomics data.",
-      "doi": "10.1158/0008-5472.CAN-26-3010",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481944+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233008",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "single_cell"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "The TransGCN Framework Combines Hybrid Transformer-Graph Convolutional Network Modeling with Monte Carlo Variability for Spatial Transcriptomics Imputation.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233008/"
-    },
-    {
       "abstract": "Patients who meet criteria for death by neurologic criteria (DNC) on clinical examination occasionally have ancillary investigation evidence of preserved supratentorial blood flow/perfusion and absent infratentorial blood flow/perfusion, a condition referred to as the isolated brainstem death (IBSD) construct. Our objective was to investigate the association between infratentorial stroke and IBSD among patients at risk of DNC. We conducted a secondary analysis of the INDex study, a multicentre prospective cohort study evaluating the diagnostic accuracy of computed tomography (CT) perfusion and CT angiography as ancillary investigations for DNC conducted in 15 intensive care units across Canada. Consecutive adult patients with brain injury, a Glasgow Coma Scale score of 3, and an unconfounded clinical neurologic examination underwent a standardized DNC clinical evaluation and a brain CT perfusion scan with CT angiography reconstructions. Infratentorial stroke was defined as an infarct or hemorrhage located primarily in the cerebellum and/or brainstem. The diagnostic criteria for IBSD were a clinical examination consistent with DNC and either preserved 1) supratentorial blood flow despite absent infratentorial flow (IBSD-F) or 2) supratentorial perfusion despite absent infratentorial perfusion (IBSD-P). Among 333 enrolled patients, 282 were included (median [interquartile range] age, 60 [47-69] yr; 133 [47%] female). Twenty-eight (10%) participants had an infratentorial stroke. The respective prevalence of IBSD-F was 12% (95% confidence interval [CI], 9 to 17) and of IBSD-P was 4% (95% CI, 2 to 6). Infratentorial stroke was associated with IBSD-F (adjusted odds ratio [aOR], 2.51; 95% CI, 1.52 to 4.13) and IBSD-P (aOR, 7.18; 95% CI, 2.97 to 17.38). Infratentorial stroke is a risk factor for IBSD and may guide further research to determine the clinical significance of preserved supratentorial flow and perfusion in patients who fulfill criteria for DNC on clinical examination.",
       "doi": "10.1007/s12630-026-03240-1",
       "evidence_level": "metadata_or_abstract_only",
@@ -4245,102 +4415,6 @@
       "tier": "specialist",
       "title": "Association of infratentorial stroke with the isolated brainstem death construct in patients at risk of death by neurologic criteria: a secondary analysis of the INDex multicentre prospective cohort study.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43231349/"
-    },
-    {
-      "abstract": "Abstract Bone metastasis is a frequent and debilitating complication of breast cancer. Current therapeutic strategies that primarily target RANKL-dependent osteoclast activation provide incomplete clinical benefit, indicating the presence of additional tumor–bone signaling mechanisms sustaining osteolytic disease. Here, we identified osteolysin, a microprotein encoded by the pseudogene TPM3P9 and secreted by breast cancer cells, as a key mediator of bone-tropic progression. Elevated osteolysin expression was associated with clinical bone metastasis. Enforced expression or systemic administration of osteolysin induced osteolytic lesions and amplified a self-sustaining tumor–osteoclast vicious cycle through a RANKL-independent mechanism, thereby limiting the efficacy of anti-RANKL therapy in experimental models. Mechanistically, osteolysin directly stabilized ARP2/3-mediated branched actin networks in osteoclasts, promoting osteoclastogenesis and bone resorption. The RBM46–EIF4G1 complex selectively recruited ribosomes to TPM3P9 RNA to enable osteolysin synthesis. Notably, pharmacological disruption of this translational complex suppressed osteolysin production and markedly attenuated breast cancer bone metastasis in vivo. Collectively, these findings uncover a RANKL-independent tumor–bone signaling axis and establish microprotein translation as a therapeutically actionable vulnerability in breast cancer bone metastasis.",
-      "doi": "10.1158/0008-5472.CAN-26-2596",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481939+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233010",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Osteolysin Drives a Therapeutically Targetable RANKL-Independent Tumor-Osteoclast Signaling Axis that Promotes Breast Cancer Bone Metastasis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233010/"
-    },
-    {
-      "abstract": "Abstract The BRAFV600E mutation is a key driver event across multiple malignancies. Accumulating evidence shows metabolic reprogramming is critical for sustaining malignant phenotypes and therapeutic resistance in BRAF mutant tumors, highlighting the need to elucidate the intrinsic mechanisms by which BRAFV600E mediates metabolic reprogramming and tumorigenesis. Here, we identified proline dehydrogenase (PRODH) as a core metabolic driver in BRAFV600E mutant tumors. PRODH was aberrantly overexpressed in diverse BRAFV600E mutant malignancies and correlated significantly with advanced tumor stage, metastatic progression, and poor patient prognosis. Mechanistically, BRAF–ERK signaling transcriptionally activated PRODH through the transcription factor ATF4. PRODH-catalyzed proline catabolism remodeled the histone H3K27ac acetylation landscape, thereby enhancing cancer stem cell properties. Critically, PRODH-induced proline depletion in the tumor microenvironment prompted metabolic competition with CD8⁺ T cells that rely on SLC6A20 for proline uptake. This competition impaired glutathione biosynthesis that induced T-cell ferroptosis and drove T-cell dysfunction through ROS–PPARG-mediated CD36 upregulation and subsequent oxidized lipid accumulation. Engineered CAR-T cells co-expressing SLC6A20 exhibited markedly enhanced antitumor efficacy and prolonged survival of tumor-bearing mice across multiple preclinical solid tumor models. These findings establish PRODH-driven proline metabolism as a dual regulatory node that maintains cancer stemness and promotes immune evasion, providing rationale for combined therapies targeting metabolism–immune crosstalk in BRAFV600E mutant cancers.",
-      "doi": "10.1158/0008-5472.CAN-26-1255",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481936+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233067",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Metabolic Competition for Proline Between Tumor and CD8⁺ T Cells Drives Immune Dysfunction in BRAFV600E Mutant Cancers.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233067/"
-    },
-    {
-      "abstract": "Abstract The Kirsten rat sarcoma (KRAS) gene is the most frequently mutated oncogene in colorectal cancer (CRC). Previous work characterized two activating mutations in KRAS, A59T and A59E, that show impaired BRAF dimerization. These alleles of KRAS are enriched in CRCs with genetic alterations in genes that regulate MAPK signaling (e.g. EGFR, NF1). Here, using a conditional mouse model (KrasLSL-A59E), we showed that, despite its inability to universally activate RAF kinases, KRASA59E disturbed colonic epithelial homeostasis and decreased mouse survival in a colon tumor model. KrasLSL-A59E cooperated with conditional knockout of Nf1 at multiple levels. Consistent with cooperation and clinical observations, KRASA59E neither promoted EGF independence of organoid growth nor conferred intrinsic resistance to EGFR inhibition. Together, these results provide a deeper understanding of the role of RAF isoforms in KRAS mutant CRC and argue for the use of anti-EGFR therapies against some Ala59 mutants of KRAS.",
-      "doi": "10.1158/0008-5472.CAN-25-4791",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481932+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233227",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "RAS Pathway Mutations Cooperate in Colonic Tumorigenesis.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233227/"
-    },
-    {
-      "abstract": "Abstract Risdiplam is FDA-approved for spinal muscular atrophy (SMA) where it targets SMN2 pre-mRNA splicing. Herein, we detailed the unexpected on-target activity and mechanism of risdiplam in cancer. Integrated transcriptomic and proteomic analysis of cancer cell lines demonstrated that risdiplam potently modulated mRNA splicing preferences at clinically relevant exposures and promoted the inclusion of a subset of cassette exons. Mechanistically, the exon inclusion promoted by risdiplam required an atypical motif directly upstream of the 5’-splice site that precludes recognition by the U1 snRNA. Consistent with this mechanism of action, the splicing phenotype of risdiplam could be recapitulated by forward-engineered U1 snRNAs with increasing complementarity to the atypical risdiplam-favored exons. Risdiplam affected numerous poison exons (PEs) within genes important for cancer cell survival, including the critical myeloid transcription factor MYB. Validation on endogenous MYB, as well as PE splicing reporters, confirmed risdiplam promoted PE inclusion into MYB mRNA and caused protein downregulation. Lastly, across a panel of tumor models, risdiplam elicited antiproliferative activity in vitro and in vivo, which correlated with MYB dependency. This study highlights the potential for small molecule modulators of pre-mRNA splicing to directly target oncogenic transcription factors such as MYB. Leveraging these mechanistic design principles and risdiplam as a model chemotype could facilitate drug discovery efforts aimed at driving potency and selectivity towards specific therapeutically relevant splice junctions.",
-      "doi": "10.1158/0008-5472.CAN-26-0928",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-24T02:49:29.481929+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-23",
-      "pmid": "43233230",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Risdiplam Targets Splicing of Oncogenic Transcription Factors to Elicit Antitumor Activity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43233230/"
     },
     {
       "abstract": "Summary Introduction Glucagon‐like peptide‐1 receptor agonists are used increasingly for the treatment of type 2 diabetes mellitus and obesity, but delay gastric emptying. Residual gastric content may persist despite pre‐operative fasting, with increased risk of pulmonary aspiration during anaesthesia. We evaluated the association between glucagon‐like peptide‐1 receptor agonist use and gastric ultrasonography findings in fasted patients, focusing on the prevalence of increased residual gastric content; composition of gastric content; and gastric volume. Methods We searched databases for studies evaluating gastric ultrasonography in surgical or non‐surgical patients receiving glucagon‐like peptide‐1 receptor agonists after fasting according to study protocols or applicable guidelines. Meta‐analyses were performed using fixed‐effects or random‐effects models as appropriate, and the certainty of evidence was assessed using the GRADE approach. Results Eleven observational studies comprising 1738 patients were selected: six prospective observational studies; three cross‐sectional studies; one case–control study; and one single‐arm retrospective observational study. Ten studies comprising 1422 patients contributed to the quantitative meta‐analysis, while one was included in the qualitative synthesis only. Glucagon‐like peptide‐1 receptor agonist use was associated with increased residual gastric content (risk ratio 3.03, 95%CI 1.70–5.42, p < 0.001), particularly solid gastric content (risk ratio 2.57, 95%CI 1.46–4.51, p = 0.001) and alteration of the anaesthetic plan (risk ratio 3.49, 95%CI 1.79–6.81, p < 0.001). No statistically significant differences were observed in the presence of clear gastric liquid ≥ 1.5 ml.kg ‐1 ; total or weight‐adjusted gastric volume; or incidence of Perlas grade > 1. Discussion Our findings suggest that glucagon‐like peptide‐1 receptor agonist use is associated with increased residual gastric content after fasting, especially solid gastric content. We recommend that standardised pre‐operative gastric ultrasonography should be considered to guide clinical decisions for safe anaesthetic care for this patient group.",
@@ -7170,78 +7244,6 @@
       "tier": "specialist",
       "title": "Reason for Removal of Percutaneous Central Venous Catheters in the Pediatric Population: A Retrospective Review From a Quaternary Pediatric Center.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43184392/"
-    },
-    {
-      "abstract": "Multiple national reports have shown that socio-economic deprivation is associated with increased maternal morbidity and mortality. General anaesthesia for caesarean birth is associated with greater maternal morbidity than regional anaesthesia, but its use across differing levels of residential area deprivation is unknown. This study aimed to examine the association between residential area deprivation and the use of general anaesthesia across all caesarean births, planned and unplanned caesarean births, and White and non-White ethnic groups. This was a population-based study of all caesarean births in Scotland between 1 January 2009 and 23 October 2020. Residential area deprivation was measured using the Scottish Index of Multiple Deprivation. Associations between deprivation and general anaesthesia for caesarean births were obtained using Poisson regression modelling. An exploratory analysis modelled the interaction of White compared to non-White ethnicity. We included 179,562 parturients of whom 82,687 (46.0%) had a planned and 96,875 (54.0%) had an unplanned caesarean birth. General anaesthesia was performed in 11,438 (6.4%) of all caesarean births. Women from the most deprived areas were 59% more likely to receive a general anaesthetic compared with women in the least deprived areas (RR 1.59, 95%CI 1.59-1.61). When planned and unplanned caesarean births were considered separately, women living in the most, compared with the least, deprived areas were more likely to receive a general anaesthetic for planned (RR 1.60, 95%CI 1.32-1.95) and unplanned (RR 1.47, 95%CI 1.34-1.62) caesarean births. There was no statistical difference between White and non-White ethnic groups (p = 0.13). Residential area deprivation is associated with a higher use of general anaesthesia across all planned and unplanned caesarean births. This relationship cannot be fully explained by ethnicity. Further work is needed to understand and address the causes for these disparities.",
-      "doi": "10.1111/anae.70473",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-15T08:21:57.916116+00:00",
-      "journal": "Anaesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-14",
-      "pmid": "43186643",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 55,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Socio-economic disadvantage and general anaesthesia for caesarean birth in Scotland: a population-based study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43186643/"
-    },
-    {
-      "abstract": "There are limited pharmacologic interventions in adult patients with septic shock. Therapeutic plasma exchange (TPE) in these patients is theorized to remove multiple toxic mediators, including endotoxins, activated complement, proinflammatory cytokines, and pro-coagulant factors, but evidence is lacking. We aimed to determine the maximum tolerated dose (MTD) for TPE and describe the safety, feasibility, and preliminary clinical efficacy signs to inform future large-scale studies. We conducted a prospective, single-centre, open-label, nonrandomized phase 1 dose-escalation study using the rule-based 3 + 3 algorithm, between November 2020 and December 2023. Our primary findings profiled the frequency and specifics of adverse events (AEs) and operational errors (OEs). In addition, we recorded the dynamics of vasopressor support and hemodynamic parameters before, during, and after TPE. We enrolled 17 patients who were included in the final analysis. Sixteen patients received TPE. No AEs were observed at a dose of 100% plasma volume exchanged (PVE), one AE was observed at a dose of 125% PVE, and one AE was observed at a dose of 150% PVE. We classified AEs as mild to moderate. We observed three OEs during the study. We also found a significant increase in systolic blood pressure and mean arterial pressure after TPE in patients who survived and who did not experience an AE, while norepinephrine infusion requirements decreased. On the basis of standard stopping rules for phase 1 clinical trials, this dose-escalation study found an MTD of 125% PVE for TPE in adults with septic shock. These findings will help inform future, large, randomized control trials of TPE in septic shock. ClinicalTrials.gov ( NCT04057872 ); first submitted 2 August 2019.",
-      "doi": "10.1007/s12630-026-03252-x",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-15T08:21:57.916109+00:00",
-      "journal": "Canadian journal of anesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-14",
-      "pmid": "43184879",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "clinical_trial"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Therapeutic plasma exchange in adults with septic shock: an open-label, nonrandomized, phase 1 dose-escalation study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43184879/"
-    },
-    {
-      "abstract": "Acute traumatic subdural hematoma (tSDH) frequently occurs following low-velocity trauma in older adults, especially in patients with frailty experiencing autonomous decline. In this context, tSDH may represent a sentinel end-of-life lesion, similarly to hip fracture. Consequently, we aimed to examine the association between tSDH and mortality among older adults with moderate to severe traumatic brain injury (TBI). We conducted a retrospective cohort study using the Quebec Trauma Registry. We included all patients aged 65 yr and older with moderate to severe TBI between 2013 and 2019. Our primary outcome was in-hospital mortality. Secondary outcomes were intensive care unit (ICU) mortality, 30-day mortality, length of hospital and ICU stay, duration of mechanical ventilation, and discharge destination. We used propensity-score weighted regression analyses to evaluate the association between tSDH and all outcomes. Among 1,435 older adults with a moderate or severe TBI (mean [standard deviation] age, 79 [8] yr, 38.6% female), 1,087 (75.4%) were diagnosed with a tSDH. A total of 748 patients died in hospital (51.1%), including 577 (53.1%) of those with a tSDH and 171 (49.1%) of those without a tSDH. Propensity-score weighted analyses showed no significant association between presence of a tSDH and in-hospital mortality (adjusted risk reduction [aRR], 0.85; 95% confidence interval [CI], 0.70 to 1.05), 30-day mortality (51.1% vs 48.6%; aRR, 0.82; 95% CI, 0.67 to 1.01), length of hospital stay (adjusted hazard ratio-1 [1/aHR], 0.82; 95% CI, 0.58 to 1.15), or duration of mechanical ventilation (1/aHR, 0.96; 95% CI, 0.67 to 1.37). Isolated tSDHs were associated with lower mortality rates and lower durations of hospital stay and mechanical ventilation. In this retrospective Canadian pan-provincial cohort study, we did not observe that tSDH was an indicator of end of life in older adults with moderate to severe TBI. Nevertheless, we observed a very high mortality in this population, regardless of the mechanism of injury and the type of injury. Our findings confirm that age and the severity of TBI lesions are likely the main end-of-life indicators in this population rather than the presence of a tSDH.",
-      "doi": "10.1007/s12630-026-03244-x",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-15T08:21:57.916103+00:00",
-      "journal": "Canadian journal of anesthesia",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-14",
-      "pmid": "43184880",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 63,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "anesthesiology",
-      "tier": "specialist",
-      "title": "Acute traumatic subdural hematoma in older adults as an indicator of end-of-life: a multicentre retrospective cohort study.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43184880/"
     }
   ],
   "schema_version": "0.3",
