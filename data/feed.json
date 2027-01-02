@@ -1,12 +1,133 @@
 {
   "ai_status": "disabled",
-  "generated_at": "2027-01-02T00:38:59.037633+00:00",
+  "generated_at": "2027-01-02T07:11:05.383837+00:00",
   "harmony_push_status": "not_configured",
   "journal_counts": {
     "anesthesiology": 13,
     "oncology": 100
   },
   "papers": [
+    {
+      "abstract": "Prognostic tools in chronic lymphocytic leukemia (CLL) are often extrapolated beyond their original endpoints. We distinguish treatment-need prediction from treatment indication, prognostic association from differential treatment benefit, and measurable residual disease (MRD) prediction from trial-level surrogacy. We examine regimen-specific outcomes, longitudinal MRD, acquired resistance and host vulnerability within a four-landmark framework spanning surveillance, treatment selection, response and relapse. Dynamic models such as CIRI2-CLL illustrate the potential of updating risk after limited-duration therapy. Clinical implementation requires external calibration, competing-risk assessment and evidence that decisions improve patient-important outcomes.",
+      "doi": "10.1002/hon.70322",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2027-01-02T07:11:05.271299+00:00",
+      "journal": "Hematological Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43265735",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 40,
+      "publication_types": [
+        "Journal Article",
+        "Review"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Beyond Baseline Risk: Rethinking Prognostic Stratification in Chronic Lymphocytic Leukemia in the Era of Targeted Therapies.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265735/"
+    },
+    {
+      "abstract": "Whether ferro-aging adds information about venetoclax response beyond established transcriptional programs is unclear. Using public acute myeloid leukemia (AML) datasets, we examined a fixed 95-gene ferro-aging score in relation to ex vivo resistance, BCL-XL-oriented functional measures and clinical response. Higher scores were associated with ex vivo venetoclax resistance in two nonoverlapping Beat AML wave strata (standardized coefficients 0.3267 and 0.4390; complete drug-family BH q = 0.00133 and 2.893 × 10-7). After lineage and BCL2-family adjustment, the coefficients were -0.1108 and -0.0309, with incremental in-sample R2 of 0.00367 and 0.000259. Attenuation persisted after exclusion of five shared genes and across scoring and patient-influence checks. Post hoc fixed-model cross-wave evaluation showed no clear error reduction from adding ferro-aging. Fully adjusted external IC50 estimates were imprecise or sensitive to repeated-assay handling. None of 30 functional-model alternatives met BH q < 0.05. Among 142 venetoclax/azacitidine-treated patients, age/sex-adjusted odds ratios for non-CR/CRi within two cycles were 1.17 (95% CI 0.77-1.79) and 0.56 (0.20-1.17) in the two cohorts. In complementary genotype analyses, R882-associated heme findings varied across patient cohorts and genetic models. Ferro-aging was associated with ex vivo resistance, but its additional information beyond lineage and BCL2-family programs was limited across the two Beat AML wave strata. Its functional basis and clinical predictive value remain unresolved.",
+      "doi": "10.1002/hon.70314",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2027-01-02T07:11:05.271296+00:00",
+      "journal": "Hematological Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43265747",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 40,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Ferro-Aging and Ex Vivo Venetoclax Resistance in AML: Limited Incremental Information Beyond Lineage and BCL2-Family Programs.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265747/"
+    },
+    {
+      "abstract": "To identify clinical and immunological factors associated with poor response to first-line therapy in pediatric Langerhans cell histiocytosis (LCH). We retrospectively analyzed 54 pediatric patients with LCH treated from December 2018 to March 2024, stratifying them into the favorable response group (FRG) and poor response group (PRG). Baseline clinical characteristics and peripheral immune profiles obtained at initial hospitalization were compared to explore candidate predictors of first-line treatment response. The PRG comprised 42.6% of patients and had higher baseline rates of otorrhea and liver involvement. Immunologically, the PRG showed elevated sIL-2R, IL-6, IgG, and ESR levels. Lymphocyte profiling revealed increased B-cell counts and CD20+/lymphocyte ratios, alongside decreased total T-cell, CD8+ T-cell, and Th17 proportions. ROC and correlation analyses suggested that otorrhea, IL-6, IgG, ESR, and selected lymphocyte subsets may help identify patients at higher risk of poor response, although single-marker AUC values were modest. Notably, otorrhea correlated positively with IL-6 and B-cell indices but inversely with Th17 cells. Elevated IL-6, IgG, ESR, and aberrant B/T-cell subsets were associated with poor therapeutic outcomes in this pediatric LCH cohort. Elevated IL-6 was associated with otorrhea and reduced first-line treatment response, suggesting that patients presenting with otorrhea may warrant closer monitoring and careful risk assessment. These exploratory findings support early immune profiling for risk stratification and identify IL-6 and B-cell dysregulation as candidate pathways for future mechanistic and multicentre validation.",
+      "doi": "10.1002/hon.70319",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2027-01-02T07:11:05.271293+00:00",
+      "journal": "Hematological Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": null,
+      "pmid": "43265748",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 40,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "Elevated IL-6 and B-Cell Dysregulation Associated With Poor Response to First-Line Therapy in Pediatric Langerhans Cell Histiocytosis: Otorrhea as a Clinical Sentinel of Immune-Mediated Treatment Resistance.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265748/"
+    },
+    {
+      "abstract": "American College of Radiology Kidney Imaging Reporting and Data System version 2027 is a new evidence-based system endorsed by the American College of Radiology for immediate clinical use that stratifies renal masses on computed tomography and magnetic resonance imaging by their likelihood of becoming locally invasive or metastatic rather than their likelihood of being cancer.",
+      "doi": "10.1016/j.eururo.2026.09.026",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2027-01-02T07:11:05.271289+00:00",
+      "journal": "European Urology",
+      "letter_eligibility": "unverified",
+      "online_date": "2027-01-01",
+      "pmid": "43265733",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 40,
+      "publication_types": [
+        "Editorial"
+      ],
+      "requires_oncology_context": true,
+      "research_types": [
+        "other"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "specialist",
+      "title": "American College of Radiology Kidney Imaging Reporting and Data System Version 2027: Addressing an Urgent Need in Renal Mass Evaluation and Management.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265733/"
+    },
+    {
+      "abstract": "This study aims to investigate the clinical significance, functional roles, and molecular mechanisms of abnormal IGF2BP3 expression in colorectal cancer through in vivo and in vitro experiments. In this study, transcriptomic profiles and corresponding clinical metadata of 433 patients with colorectal cancer were integrated from the TCGA database. Differential expression analysis of IGF2BP3 in CRC was conducted using the \"limma\" package, and its correlation with patient survival was determined through the \"survival\" and \"survminer\" packages. The observed expression trends were further confirmed in clinical cohorts via qPCR and Western blotting. To explore the oncogenic role of IGF2BP3, we performed RNAi-mediated knockdown in CRC cell lines (HT-29 and DLD-1) and characterized the resulting changes in cell proliferation progression using CCK-8, colony formation, and flow cytometric assays. The in vivo oncogenic potential of IGF2BP3 was further assessed using a stable knockdown xenograft model in nude mice. To uncover the underlying molecular mechanisms, transcriptomic profiling via RNA-seq was utilized to identify downregulated targets following IGF2BP3 silencing, with the regulatory axes and involved signaling cascades subsequently validated through integrated experimental approaches. RNA sequencing, RNA immunoprecipitation, actinomycin D chase, and HSPE1 re-expression were used to examine the relationship between IGF2BP3 and HSPE1. Clinical specimen analysis revealed significantly elevated IGF2BP3 expression in colorectal cancer tissues, which was associated with poor patient prognosis. Exploratory bioinformatic analyses suggested potential associations between IGF2BP3 expression and selected immune-related genes. Functional assays demonstrated that IGF2BP3 knockdown significantly inhibited CRC cell proliferation, while stable IGF2BP3 knockdown suppressed tumor growth in vivo. GO and KEGG enrichment analyses identified biological processes and signaling pathways associated with IGF2BP3 expression. Furthermore, HSPE1 overexpression partially reversed the inhibitory effects of IGF2BP3 knockdown on CRC cell proliferation. IGF2BP3 may promote colorectal cancer progression by regulating HSPE1 expression and may serve as a potential prognostic biomarker and therapeutic target for colorectal cancer.",
+      "doi": "10.1016/j.tranon.2026.103189",
+      "evidence_level": "metadata_or_abstract_only",
+      "first_detected": "2027-01-02T07:11:05.271157+00:00",
+      "journal": "Translational Oncology",
+      "letter_eligibility": "unverified",
+      "online_date": "2027-01-01",
+      "pmid": "43265587",
+      "priority_label": "阅读优先级，非研究缺陷或录用概率",
+      "priority_score": 66,
+      "publication_types": [
+        "Journal Article"
+      ],
+      "requires_oncology_context": false,
+      "research_types": [
+        "mechanism"
+      ],
+      "source": "pubmed",
+      "specialty": "oncology",
+      "tier": "oncology",
+      "title": "IGF2BP3 facilitates colorectal cancer progression through positive regulation of HSPE1 expression.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43265587/"
+    },
     {
       "abstract": "Sustained measurable residual disease (MRD) negativity confers additional benefit in multiple myeloma (MM) outcomes, but the prognostic significance of its duration, particularly in high-risk disease, and the biological determinants of durable MRD control remain incompletely understood. We retrospectively analyzed 1,802 patients with newly diagnosed MM who underwent tumor gene expression profiling (GEP), including 1,300 with MRD assessments. Time-dependent Cox regression and restricted cubic spline analyses were used to evaluate the prognostic impact of sustained MRD negativity. Longitudinal tumor GEP was analyzed to characterize transcriptional features associated with durable MRD control. The association between MRD-negative duration and progression-free survival (PFS) was nonlinear (P<0.001), with the greatest reduction in hazard occurring during approximately the first 24 months and diminishing incremental benefit thereafter. However, high-risk patients retained a higher predicted PFS hazard than standard-risk patients throughout up to 60 months of sustained MRD negativity. Longitudinal tumor GEP revealed that the capacity for durable MRD control was associated with distinct transcriptional states at baseline. Patients who subsequently maintained longer MRD negativity exhibited lower tumor proliferative activity, even relative to standard-risk patients with the same MRD trajectory, together with greater immune and inflammatory signaling both at baseline and after treatment. Despite substantial treatment-associated transcriptional remodeling, high-risk tumors remained transcriptionally distinct from standard-risk disease, indicating that treatment did not fully normalize the high-risk phenotype. Sustained MRD negativity provides duration-dependent prognostic benefit in MM, with the greatest incremental benefit occurring within the first 24 months. Baseline and longitudinal transcriptional features associated with durable MRD control provide biological insights into the attainment and maintenance of sustained MRD negativity, particularly in high-risk disease.",
       "doi": "10.1182/blood.2026036437",
@@ -4001,127 +4122,6 @@
       "tier": "oncology",
       "title": "Drug repurposing identifies topiramate as an EPAS1/HIF-2α-dependent modulator of CTL differentiation and tumor cytotoxicity.",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43253018/"
-    },
-    {
-      "abstract": "Metastasis drives up to 90% of cancer-related deaths, and the liver is among the most frequent metastatic sites. Despite advances such as immune checkpoint inhibitors, patients with liver metastases (LM) experience significantly poorer outcomes. Once viewed as locally immunosuppressive niches, LM are now recognized as dominant drivers of systemic tumor immune tolerance, yet how hepatic lesions disable antitumor immunity at distant sites remains unclear. In Science, Pan and colleagues identify an unexpected role for recruited hematopoietic stem cells, showing across multiomic profiling, murine models, and human cohorts that LM co-opts conserved adult hepatic extramedullary hematopoiesis to activate glucocorticoid signaling and broad immunosuppression. Kupffer cells secrete CCL7 to recruit CCR1⁺ bone marrow-derived HSCs into the periportal niche, where they are reprogrammed into Muc13⁺ LM-associated HSCs. Driven by CREB, LM-HSCs adopt a myeloid-biased fate generating ANXA1⁺CKAP4⁺HSD11B1⁺ immature neutrophils that regenerate active GC locally, driving GC receptor occupancy at Pdcd1, Havcr2, and Tigit and inducing anergy in CD8⁺ T and natural killer cells. This Spotlight frames their findings within glucocorticoid biology, metastasis-directed immunotherapy, and uncoupling ICI efficacy from toxicity to break immune tolerance, while outlining biomarker, timing, and safety strategies for clinical translation.",
-      "doi": "10.1158/0008-5472.CAN-26-5356",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-29T20:31:06.847859+00:00",
-      "journal": "Cancer Research",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-29",
-      "pmid": "43252897",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "Hepatic Glucocorticoids Bridge Tissue Repair, Hematopoiesis, and Tumor Immunity.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43252897/"
-    },
-    {
-      "abstract": "There was an error in the original publication [...].",
-      "doi": "10.3390/cancers0004756140",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-31T17:50:07.291295+00:00",
-      "journal": "Cancers",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-28",
-      "pmid": "43262103",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 66,
-      "publication_types": [
-        "Published Erratum"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "meta_analysis"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "oncology",
-      "title": "Correction: Chowdhury et al. Impact of Molecular Testing on Surgical Decision-Making in Indeterminate Thyroid Nodules: A Systematic Review and Meta-Analysis of Recent Advancements. Cancers 2025, 17, 1156.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43262103/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.euo.2026.11.027",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-30T08:36:43.464771+00:00",
-      "journal": "European Urology Oncology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-28",
-      "pmid": "43251351",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Re: Shapiro DD, Roadman DF, Master VA, et al. Risk-dependent benefit of adjuvant pembrolizumab in high-risk clear cell renal cell carcinoma: a multi-institutional study. Eur Urol Oncol. In press. https://doi.org/10.1016/j.euo.2026.08.004. Re: Sordelli F, Basile G, Roussel E, et al. Adjuvant pembrolizumab for surgically treated clear cell renal cell carcinoma: results from a UK tertiary renal cancer network. Eur Urol Oncol. In press. https://doi.org/10.1016/j.euo.2026.09.002.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43251351/"
-    },
-    {
-      "abstract": "",
-      "doi": "10.1016/j.eururo.2026.11.023",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-30T08:36:43.464769+00:00",
-      "journal": "European Urology",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-28",
-      "pmid": "43251362",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 32,
-      "publication_types": [
-        "Letter"
-      ],
-      "requires_oncology_context": true,
-      "research_types": [
-        "other"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "specialist",
-      "title": "Tracking Changes in PSMA PET During Initial Therapy for Metastatic Hormone-sensitive Prostate Cancer: Results from PSMATrack.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43251362/"
-    },
-    {
-      "abstract": "In 1976, Morgan, Ruscetti, and Gallo described a soluble activity that selectively sustained the proliferation of human T lymphocytes in vitro as \"T cell growth factor\" (TCGF), later renamed interleukin-2 (IL-2). It was the first cytokine approved for the treatment of human cancer and the reagent that allowed ex vivo T cell expansion and thus adoptive cell therapy. 50 years later, IL-2 remains foundational to cancer immunotherapy. Studies also revealed that IL-2 has pleiotropic and even opposing actions, which present a major challenge for the field. The same cytokine that drives effector T, B, and natural killer cell proliferation is required for the development and stability of Foxp3+ regulatory T cells, the principal \"brakes\" on antitumor immunity that also help to control autoimmune disease. Moreover, IL-2 is the prototypic cytokine of the common cytokine receptor γ chain family of cytokines, which includes IL-4, IL-7, IL-9, IL-15, and IL-21. This perspective traces IL-2 from bench discovery to engineered therapeutics, situates it among its γc cytokine relatives, and considers the past performance and future promise of IL-2 in immunotherapy.",
-      "doi": "10.1136/jitc-2026-017423",
-      "evidence_level": "metadata_or_abstract_only",
-      "first_detected": "2026-12-30T08:36:43.464444+00:00",
-      "journal": "Journal for ImmunoTherapy of Cancer",
-      "letter_eligibility": "unverified",
-      "online_date": "2026-12-28",
-      "pmid": "43254398",
-      "priority_label": "阅读优先级，非研究缺陷或录用概率",
-      "priority_score": 74,
-      "publication_types": [
-        "Journal Article",
-        "Review"
-      ],
-      "requires_oncology_context": false,
-      "research_types": [
-        "mechanism"
-      ],
-      "source": "pubmed",
-      "specialty": "oncology",
-      "tier": "core",
-      "title": "T cell growth factor (TCGF) at its golden anniversary: the power of interleukin-2 (IL-2) and the common cytokine receptor γ chain (γc) family of cytokines.",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/43254398/"
     },
     {
       "abstract": "",
